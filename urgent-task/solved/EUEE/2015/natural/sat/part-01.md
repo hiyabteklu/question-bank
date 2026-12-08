@@ -268,7 +268,7 @@ Instruction: For questions 13 - 17, read the following text carefully and answer
 
 1 Historically, British adventurism, expansionism, as well as the slave trade and Christian evangelism led to the global spread of the English language and its diverse forms. It was commanded to become the medium of international communication as a legacy of the British colonialism and was chauvinistically described as ‘a window on the world’, if not the chosen tongue.
 
-2 As the influence of the British Empire **recedes**, however, English speakers around the globe are now left to **their** discretion. In the past, there was a great fascination among Indians for ‘pure language’. Several generations of Head Masters have spent their lives instilling in the minds of students that speaking the ‘Queen’s English’ was the ultimate in educational attainment. Nowadays, English is becoming more and more **monolithic**. In this scenario, the international standard variety of English will be the common factor that allows for mutual intelligibility among its Afro-Asian varieties.
+2 As the influence of the British Empire **recedes**, however, English speakers around the globe are now left to their discretion. In the past, there was a great fascination among Indians for ‘pure language’. Several generations of Head Masters have spent **their** lives instilling in the minds of students that speaking the ‘Queen’s English’ was the ultimate in educational attainment. Nowadays, English is becoming more and more **monolithic**. In this scenario, the international standard variety of English will be the common factor that allows for mutual intelligibility among its Afro-Asian varieties.
 
 ## Q13
 
@@ -320,9 +320,9 @@ D. colonial masters
 
 Answer: B
 
-A pronoun refers back to a noun, and the quickest check is to put each candidate in place of the pronoun and see which one gives a sensible sentence. The sentence reads "Several generations of Head Masters have spent their lives instilling in the minds of students ...". The plural noun right before the pronoun is Head Masters, and it is they who devoted their lives to teaching this idea. The passage places these Head Masters among Indians, so the option naming Indian Head Masters is correct.
+A pronoun refers back to a noun, and the quickest check is to put each candidate in place of the pronoun and see which one gives a sensible sentence. The sentence reads "Several generations of Head Masters have spent their lives instilling in the minds of students ...". The plural noun right before the pronoun is Head Masters, and they are the people who devoted their lives to teaching this idea. The passage places these Head Masters among Indians, so the option naming Indian Head Masters is correct.
 
-Note that the word printed in bold is the first *their*, which appears earlier in the paragraph in the phrase "left to their discretion". That one refers to English speakers around the globe. The question, however, quotes the reference in the Head Masters sentence, so the answer rests on that sentence.
+English speakers worldwide appear in an earlier sentence of the paragraph, where a different pronoun refers to them, so they are the wrong subject here. Native speakers and colonial masters are not mentioned as the people who spent their lives instilling anything.
 
 ## Q16
 
