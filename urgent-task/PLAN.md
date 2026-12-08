@@ -2,6 +2,12 @@
 
 Goal: 5,000+ questions solved and exported fast, with the least quota and the fewest GitHub writes.
 
+## Mandatory rule reload before every solving task
+
+At the start of **every new exam-solving task**, each agent must freshly fetch and read both `urgent-task/PLAN.md` and `urgent-task/SOLVE_PROMPT.md` from the current `main` branch in that same task. Do not rely on memory, a previous chat, a cached copy, a summary, or instructions copied into an earlier task. Read the complete current files before opening the exam sources or writing any solution. The solver must follow the current versions even if they differ from earlier tasks. If either file cannot be read, stop and tell the user; do not proceed from memory.
+
+This reload is mandatory even when the same agent solved another subject or another part moments earlier.
+
 ## Two steps per exam, not three
 
 1. **Solve** (`SOLVE_PROMPT.md`). One session reads the attached exam paper and writes question + answer + explanation in one pass. There is no separate transcription step anymore. If an older transcription already exists for the exam, it is used instead of the paper text.
@@ -27,6 +33,10 @@ Goal: 5,000+ questions solved and exported fast, with the least quota and the fe
 - Several agents (Claude, ChatGPT, AI Studio) may run at once. Each session works only in its own exam folder and writes only its own part files. Nobody edits shared files (`PLAN.md`, prompts, `TASKS.md`, `EXAM_MAP.md`, `HANDOFF.md`) during a run, so pushes never collide.
 - If a push fails because the file changed (sha mismatch), fetch the new sha once and retry once. Never loop.
 - Never delete, move or rename anything.
+
+## Explanation quality is not a quota target
+
+Never shorten explanations merely to save tokens or fit more questions into one response. The output may be one file, but each question still needs the teaching depth required by SOLVE_PROMPT.md. A short explanation is acceptable only when the underlying idea genuinely needs little explanation. A bare answer justification, synonym substitution, or restatement of the passage is not a solution.
 
 ## Quota rules for every agent
 
