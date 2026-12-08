@@ -2,246 +2,246 @@ status: complete (Q21-Q40)
 
 # EUEE 2018 social economics, part 02
 
-Source: Economics_Hybrid_A.pdf
+Source: ESSLCE_2018_Economics_Booklet_499_With_Explanations-v7.docx
 End of paper: no
-Notes: Typos are kept as printed. The numbers Q34 to Q40 are used again later in the paper for different questions (see parts 03 and 04).
+Notes: none
 
 ## Q21
 
-The firm and industry are one and the same under
+Among the following statements, which one is correct about the limitation of Human Development Index (HDI)?
 
-A. Perfect completion
+A. It assigns weights to certain factors that have equal trade-offs.
 
-B. Duopoly
+B. It correlates factors that are more common in developing economies.
 
-C. Oligopoly
+C. It takes into account factors such as inequality and poverty.
 
-D. Monopoly
+D. The values of the factors that make up the HDI are limited between 0 and 2.
 
 ## Q22
 
-Green GDP is different from an increase in GDP in terms of _____
+In which one of the following Millennium Development Goal, that Ethiopia made significant progress?
 
-A. Attain equitable distribution of income
+A. Eradicating extreme poverty and hunger
 
-B. Economic welfare for a long period time
+B. Ensuring environmental sustainability
 
-C. sustainable use of natural environment
+C. Improving maternal health
 
-D. All of the above.
+D. Developing a global partnership for development
 
 ## Q23
 
-One of the following is an example of normative economics statement.
+Which one of the following is correct about the relationship between the Millennium Development Goals and the Sustainable Development Goals?
 
-A. Higher income tax leads to lower consumption
+A. Millennium development goals are less ambitious and narrow, compared to sustainable development goals.
 
-B. Government should provide a tax holiday for investors who invest in manufacturing
+B. Millennium development goals include affordable and clean energy as a goal which are not included in sustainable development goals.
 
-C. Inflation negatively affects the purchasing power of money.
+C. Millennium development goals exclude poverty reduction as a goal which are included in sustainable development goals.
 
-D. An increase in price leads to a decrease in quantity demanded
+D. Sustainable development goals are more universal in coverage compared to millennium development goals.
 
 ## Q24
 
-Consumption expenditures are a function of _____
+Which one of the following is separately categorized under the Sustainable Development Goals?
 
-A. Induced Consumption
+A. Reduce child mortality
 
-B. Real interest rate
+B. Responsible consumption and production
 
-C. Disposable income
+C. Combat HIV/AIDS, malaria and other diseases
 
-D. Autonomous Consumption
+D. Achieve universal primary education
 
 ## Q25
 
-Any point lying on PPC indicates__________
+Which one of the following is advantage of bi-modal agricultural strategy?
 
-A. Full utilization of resources
+A. It protects peasants from eviction.
 
-B. unattainable combination of goods
+B. It reduces poverty in the rural economy.
 
-C. inefficient utilization of resources
+C. It reduces outgoing migration from rural areas.
 
-D. minimum level of production
+D. It promotes large-scale diversification.
 
 ## Q26
 
-The major determinates of saving at the individual and national level is _____
+For a constant aggregate demand, if the shock in the economy shifts the aggregate supply curve to the left, what would be the possible cause?
 
-A. Level of unemployment
+A. Improvement in production technology
 
-B. Fiscal policy
+B. An increase in money supply, given the price level
 
-C. Level of income
+C. Increase in the amount of capital and labor
 
-D. Monetary policy
+D. An increase in price of factors of production
 
 ## Q27
 
-The demand curve of a peerfect competition is:-
+Which one of the following is the major feature of pure public goods?
 
-A. A down ward sloping line
+A. Rivalry in consumption and excludability
 
-B. A horizontal line
+B. Non rivalry in consumption and non-excludability
 
-C. A verticval line
+C. Non rivalry in consumption and excludability
 
-D. An in detedrminate curve
+D. Rivalry in consumption and non-excludability
 
 ## Q28
 
-What is the value of MPS when MPC is 0.4?
+Which one of the following is correct about the difference between pure private good and pure public goods?
 
-A. 0.4
+A. In pure private goods additional cost incurred by the additional person is zero.
 
-B. 0.6
+B. In pure public goods additional cost incurred by the additional person is positive.
 
-C. 1.4
+C. In pure private goods the benefits of using the good cannot be priced.
 
-D. 1.6
+D. In pure public goods the benefits of using the good cannot be priced.
 
 ## Q29
 
-A firm will always maximize profit or maximize lose when:-
+Which one of the following is correct about the characteristics of externality?
 
-A. $Mc=MR$
+A. Externalities are reciprocal in nature
 
-B. $P=Avc$
+B. Externalities can only be generated by consumers
 
-C. MC-curve is falling
+C. Externalities are rival and non-excludable
 
-D. $MC = \text{zero}$
+D. Externalities are the result of one person's action
 
 ## Q30
 
-APS continuous to increase as long as _____
+Suppose in a car market transaction, sellers take advantage of buyers because the sellers have better information about the dynamic of product quality and market price change of cars than the buyers. Which one of the following is the implication of such kind of asymmetric information?
 
-A. Consumption increase
+A. It results in efficient market equilibrium for involving parties.
 
-B. Interest rate increases
+B. It guarantees the same decision for the involving parties.
 
-C. income increases
+C. It creates an imbalance in power in transactions to involving parties.
 
-D. All of the above
+D. It helps all involving parties to have equal information about the good.
 
 ## Q31
 
-A firm shuts down its production if:
+Which one of the following statements is correct about product differentiation?
 
-A. $TR<VC$
+A. It is the characteristic of firms operating under perfectly competitive market structure.
 
-B. $TR/Q < VC$
+B. It shows that fancied differentiation occurs when there are differences in input use.
 
-C. $P < AVC$
+C. It shows that real differentiation occurs when there are differences in product specification.
 
-D. $TR = TC$
+D. It is one way that firms operating in a pure monopoly market can acquire market power.
 
 ## Q32
 
-Which one of the following **is a not** determinant of investment?
+Which one of the following statements is correct about collusive oligopoly?
 
-A. Profit expectation
+A. There are few dominant sellers selling only differentiated product.
 
-B. Corporate tax
+B. Cartel and price leadership are two alternative forms of competition.
 
-C. Rate of interest
+C. In collusive oligopoly firms determine the price of their product independently.
 
-D. Rate of unemployment
+D. In collusive oligopoly firms can set up a monopoly price on their product.
 
 ## Q33
 
-When total utility reaches its maximum point, __________.
+Which one of the following GDP measurement approaches captures government purchase and net export as its component?
 
-A. Marginal utility is negative
+A. The income approach
 
-B. Marginal utility is zero
+B. The expenditure approach
 
-C. Average utility reaches its minimum point.
+C. The value-added approach
 
-D. Marginal utility is positive
+D. The product approach
 
 ## Q34
 
-One of the following statements with respect to factors determining international trade is wrong?
+Suppose the planning expert wants to measure the GDP of the country using alternative approaches by including all the necessary components in each approach. Which one of the following statements is correct about the components of approaches?
 
-A. Unequal distribution of natural resources
+A. In expenditure approach, we add the returns of factors of production to measure GDP.
 
-B. No difference in demand
+B. The income approach of GDP accounting represents the demand for final goods and services.
 
-C. Unequal distribution of people
+C. In the product approach GDP is estimated by calculating the value added at each stage of production.
 
-D. Difference in demand
+D. Rent and profit payments are components of the value-added approach of measuring GDP.
 
 ## Q35
 
-Utility is best describe as
+Which one of the following is correct about nominal GDP and real GDP?
 
-A. Mixture of pleasure and pain
+A. Nominal GDP values goods and services at current price.
 
-B. The difference between marginal benefit & cost
+B. Nominal GDP is GDP adjusted for price changes.
 
-C. The enjoyment consumers drive from the choices they make on product.
+C. Real GDP values goods and services at current price.
 
-D. The difference between demand and supply
+D. Nominal is GDP computed using a base year price.
 
 ## Q36
 
-Which of the following **is not** a component of the Balance of payments?
+Which one of the following is correct about the major challenges of the agricultural sector in the Ethiopian economy?
 
-A. Capital account
+A. Increasing availability of marketing facilities
 
-B. Personal account
+B. Increasing adoption of modern agricultural practices
 
-C. Current account
+C. Increasing prices of agricultural outputs
 
-D. All of the above
+D. Increasing prices of agricultural inputs
 
 ## Q37
 
-Indifference curves are convex to the origin because the tow goods are:
+Which one of the following is correct about the contribution of the service sector in the Ethiopian Economy over the last two decades?
 
-A. perfect substitutes
+A. Its employment contribution is largest next to the industrial sector.
 
-B. perfect complementary goods
+B. Its large contribution to the GDP comes from government employment.
 
-C. Imperfect substitutes
+C. Its contribution to foreign exchange earning has been decreasing over time.
 
-D. imperfect complements
+D. Its achievements have been mainly reflected in areas of wholesale trade.
 
 ## Q38
 
-A decrease in the value of the currency of a country in terms of foreign currency
+Gemechu owns a sole proprietorship type of business and incurred a loss. Which one of the following could result in the sale of his private house if his business assets are not enough to cover the business liabilities?
 
-A. Makes its imports cheaper for local buyers
+A. Unlimited liability
 
-B. Makes its export costlier for foreign buyers
+B. Non-transferability of shares
 
-C. Makes its imports costlier for local buyers
+C. Not suitable for large scale operations
 
-D. Makes its exports cheaper for local buyers
+D. Limited managerial expertise
 
 ## Q39
 
-When a person consumes a product more and more, the extra of satisfaction will:
+Which one of the following statements is correct about the budget line?
 
-A. Remain constant
+A. It shows the optimal combination of two goods that the consumer can buy when his or her income changes.
 
-B. diminishes
+B. It shows the various combinations of two commodities which give equal satisfaction to the consumer.
 
-C. increase
+C. It shows different combinations of two goods that a consumer can buy with a given income at a given price.
 
-D. similar to the first
+D. It shows the locus of points representing various combinations of the two commodities purchased by the consumer.
 
 ## Q40
 
-The main components of aggregate demand include
+Which one of the following factors causes upward shift of the budget line?
 
-A. Net export demand $(X - M)$
+A. Increase in both income of the consumer and prices of commodities
 
-B. Gross private investment demand (Ig)
+B. Increase in income keeping the price of commodities unchanged
 
-C. Gov`t demand for goods and services (G)
+C. Decrease in income keeping the price of commodities unchanged
 
-D. All of the above
+D. Decrease in both income of the consumer and price of commodities
