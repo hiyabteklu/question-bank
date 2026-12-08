@@ -1,247 +1,256 @@
-status: complete (Q37-Q56 of the second numbering)
+status: complete (Q61-Q80)
 
 # EUEE 2018 social economics, part 04
 
-Source: Economics_Hybrid_A.pdf
+Source: ESSLCE_2018_Economics_Booklet_499_With_Explanations-v7.docx
 End of paper: no
-Notes: Numbers Q37 to Q56 repeat numbers already used in parts 02 and 03, for different questions. Typos are kept as printed.
+Notes: Q76 is printed as "L3" with no superscript formatting in the source; it may be a lost power. Kept as printed, check against the original exam paper. Q77 table is typed as a Markdown table. Q79 has "(K)" as printed.
 
-## Q37
+## Q61
 
-Which of the following is NOT a priority issue for the repositioning of Africa in the global arena?
+Which one of the following consumer protection argument states that it is a moral responsibility of the business to serve the interest of consumers?
 
-A. Democratic governance and peace.
+A. Consumer satisfaction
 
-B. Continental and regional integration.
+B. Social responsibility
 
-C. The return to colonial administrative structures.
+C. Principle of trusteeship
 
-D. Inclusive social and economic development.
+D. Principle of social justice
 
-## Q38
+## Q62
 
-What is the primary objective of a 'Structural Adjustment Program' in the context of Ethiopia's economy?
+If the economy is facing deficient demand, which one of the following fiscal policy should be applied?
 
-A. To prevent the commercialization of the agricultural sector.
+A. Increasing government expenditure
 
-B. To reduce the role of the government and increase the role of market forces.
+B. Increasing the tax rate
 
-C. To provide free seeds and fertilizers to all rural households.
+C. Increasing the discount rate
 
-D. To increase the role of the government in resource allocation.
+D. Increasing required reserve ratio
 
-## Q39
+## Q63
 
-Which of the following was a central pillar of the Derg's agricultural policy post-1974?
+Which one of the following is the objective of income policies?
 
-A. Promotion of a centrally planned economy and industry-led development.
+A. It can be used as substitute when expansionary fiscal and monetary policies fail to reduce the price level.
 
-B. Implementation of the Agricultural Development-Led Industrialization
+B. It can be used to increase money supply during inflation.
 
-C. The Derg shifted from a centrally planned where service was the lead sector.
+C. It can be used as substitute when expansionary fiscal and monetary policies fail to increase the price level.
 
-D. Discouraging foreign investment in commercial farming.
+D. It can be used to stabilize the price level during inflation.
 
-## Q40
+## Q64
 
-Which of the following best describes the primary natural constraint affecting Ethiopian agriculture in the highlands?
+Assume that the private manufacturing firm is paying a wage for a worker which is lower than their marginal productivity. What should be the possible solution to protect these workers from this unduly low pay?
 
-A. Heavy reliance on unpredictable rainfall patterns for crop and livestock production.
+A. Setting a price ceiling
 
-B. The presence of pests those are unique to the Ethiopian highlands.
+B. Setting a minimum wage
 
-C. Over-forestation leading to a lack of available grazing land.
+C. Setting income range
 
-D. The lack of fertile soil in high-altitude regions.
+D. Setting a profit ceiling
 
-## Q41
+## Q65
 
-Which of the following is NOT a primary focus area of macroeconomics?
+Which one of the following is correct about the pricing policy?
 
-A. International trade and inflation.
+A. A price ceiling keeps a price from falling below a particular level.
 
-B. The determination of the price for a single consumer good.
+B. A price ceiling provides unintended incentives causing a surplus in the market.
 
-C. Distribution of income and macroeconomic policies.
+C. A price floor must be higher than the equilibrium price in order to be effective.
 
-D. Economic growth and employment.
+D. A price floor is a maximum legal price below the equilibrium price.
 
-## Q42
+## Q66
 
-In developing countries, national income accounts often understate the actual production. What is a primary structural reason for this underestimation?
+Economic inequality is the disproportionate distribution of total national income among households. Which one of the following is correct about the alternative measurements of income inequality?
 
-A. Strict adherence to the rule of law which prevents informal trading.
+A. Kuznets ratio is a measure of the degree of inequality between high income and low- income groups in the country.
 
-B. The lack of international trade partners to verify export values.
+B. The Gini-coefficient value equals to zero implies perfect inequality.
 
-C. The prevalence of subsistence farming where output is consumed directly by the producer.
+C. The higher the value of Gini coefficient, the lower the inequality.
 
-D. The high cost of industrial pollution in rural areas.
+D. In the Lorenz curve if income distribution were perfectly unequal, it would be represented by the 45-degree line.
 
-## Q43
+## Q67
 
-An Ethiopian university graduate who spends three months searching for a job that matches their degree is experiencing which type of unemployment?
+Which one of the following is correct about the situation of global and regional poverty?
 
-A. Disguised unemployment
+A. There are clear indications that the conditions of global poverty has worsened over the past half century.
 
-B. Structural unemployment
+B. Extreme poverty remains wide spread in developing world in past decades.
 
-C. Cyclical unemployment
+C. Sub-Saharan Africa showed a remarkable achievement in eradicating poverty from 1950 to 2000.
 
-D. Frictional unemployment
+D. China has experienced virtually no rate of poverty reduction in the past decades.
 
-## Q44
+## Q68
 
-Which of the following best describes the Classical view regarding economic self-correction during a recession?
+Which one of the following is the main reason why women face poverty?
 
-A. The economy requires active fiscal intervention to shift aggregate demand.
+A. They have less access to education, formal sector employment and social security.
 
-B. Monetary expansion is the only way to restore full employment.
+B. They are more likely to obtain formal employment in private companies.
 
-C. Government spending is necessary to prevent a permanent decline in GDP.
+C. They have unlimited control over household income and resources.
 
-D. Flexible prices and wages allow the economy to adjust back to full employment naturally.
+D. They have equal access to the resources that are necessary to generate stable incomes.
 
-## Q45
+## Q69
 
-Based on the principles of the Keynesian model, which of the following is the primary reason why businesses decrease investment expenditure?
+Which one of the following is the objective of the third five-year plan (1968-1973) during the Imperial Period?
 
-A. They face reduced expectations of the profitability of investment.
+A. Developing strong infrastructure particularly in transportation and communication
 
-B. The government reduces its own spending.
+B. Accelerating agriculture development by promoting commercial agriculture
 
-C. Interest rates become too low.
+C. Diversifying of production and introduction of modern processing methods
 
-D. Wages become too flexible.
+D. Raising manufacturing and agro-industrial performance and expansion of educational opportunities
 
-## Q46
+## Q70
 
-Which of the following is categorized as an 'exogenous variable' affecting Ethiopia's Aggregate Demand?
+The 1974 revolution by Derg resulted in the establishment of a socialist state which aimed at the nationalization and restructuring of the Ethiopian economy. The regime changed the previous national development strategy placing emphasis on a centrally planned economy. Which one of the following is correct about the major changes?
 
-A. A sudden technological change that improves production efficiency.
+A. The agriculture-led development was deployed as the main development strategy.
 
-B. A change in the domestic personal income tax rate.
+B. The rural land and other productive assets were privatized, and land was distributed among farmers.
 
-C. The National Bank's decision to change the reserve requirement.
+C. The commercial farms were put under government control, and land tenancy was abolished.
 
-D. A change in the price of a loaf of bread in Addis Ababa.
+D. Rural lands are transferred to large manufacturers due shift to industry-led development policy.
 
-## Q47
+## Q71
 
-If the general price level in Ethiopia rises, why does the 'Real Balance Effect' lead to a decrease in the quantity demanded of real GDP?
+Which one of the following is correct about the optimum of the consumer under the cardinal utility theory?
 
-A. The nominal value of money holdings increases, leading to higher savings.
+A. The equilibrium is defined by the tangency of the indifference curve and the budget line.
 
-B. The purchasing power of monetary wealth declines, making households feels less wealthy.
+B. The equilibrium is defined by equality between the total utility and income of the consumer.
 
-C. Banks increase the interest rate to compensate for the higher prices.
+C. At equilibrium, the marginal utility from the commodity must be equal to the price of the commodity.
 
-D. Foreigners find Ethiopian goods cheaper and increase their purchases.
+D. At equilibrium, the total utility of the commodity must be equal to the price of the commodity.
 
-## Q48
+## Q72
 
-When the economy has significant unused resources, such as labor and capital, the aggregate supply curve is often depicted as horizontal. Why is this case?
+Which one of the following is correct about market demand and individual demand for a commodity?
 
-A. Prices are perfectly flexible and adjust instantly to changes in demand.
+A. Individual demand is the quantity of the commodity that a person is willing to buy based on his/her preference.
 
-B. The economy has high unemployment, allowing firms to hire more labor at the existing wage.
+B. Quantity demanded in the market at each price is the sum of the individual demands of all consumers at that price.
 
-C. Firms face increasing marginal costs as they expand production.
+C. Individual demand curve can be derived by taking horizontal summation of market demand curves.
 
-D. Firms are operating at full capacity and cannot increase output further.
+D. Market demand is the horizontal summation of individual demand at a given income level.
 
-## Q49
+## Q73
 
-A negative supply shock, such as a severe drought affecting Ethiopian agriculture, would most likely lead to:
+Excess supply occurs in the market when:
 
-A. No change in output but a significant drop in the price level.
+A. quantity supplied exceeds quantity demanded.
 
-B. An increase in real GDP and a decrease in the price level.
+B. quantity demanded equals to quantity supplied.
 
-C. A decrease in real GDP and an increase in the price level.
+C. quantity supplied is less than quantity demanded.
 
-D. An increase in both real GDP and the price level.
+D. quantity demanded exceeds quantity supplied.
 
-## Q50
+## Q74
 
-In a situation of a 'Shortage' where quantity demanded exceeds quantity supplied, how does the price level respond to restore equilibrium?
+Which one of the following is correct about the effect of change in demand and supply on equilibrium price and quantity?
 
-A. The price level falls to make the goods more affordable for the excess demand.
+A. If supply is constant, an increase in demand will lead to decrease in price and increase in quantity.
 
-B. The price level fluctuates randomly until it hits the natural rate of output.
+B. If supply is constant, an increase in demand will lead to increase in both the equilibrium price and quantity.
 
-C. The price level rises, causing a decrease in consumption and an increase in production.
+C. If demand is constant, a decrease in supply lead to increase both price and quantity.
 
-D. The price level remains static while firms wait for government intervention.
+D. If demand is constant, an increase in supply lead to increase in price and decrease in quantity.
 
-## Q51
+## Q75
 
-In the context of externalities, a 'subsidy' is most appropriate for a behavior that results in:
+Which one of the following is correct about capital side technical progress?
 
-A. Monopoly power.
+A. It increases the marginal Product of Labor more than marginal product of capital.
 
-B. Rent-seeking behavior
+B. It increases the marginal product of capital and the marginal product of labor equally.
 
-C. Negative externalities.
+C. It increases the marginal product of capital more than the marginal product of labor.
 
-D. Positive externalities
+D. It increases the marginal product of labor while the marginal product of capital is constant.
 
-## Q52
+*Items 76 to 80 are to be attempted by non-visually impaired candidates only.*
 
-Which of the following best describes the 'marginal cost' of allowing an additional consumer to enjoy a pure public good like national defense?
+## Q76
 
-A. It is high due to the difficulty of excluding non-payers.
+Given the following short run total production function (TP) where Labor(L) is the only variable input used in the production process: $TP = L3 - 3L$, if the firm wants to increase the amount of labor(L) used from 4 to 5, then which one of the following is the Marginal Product (MP) of extra unit of labor?
 
-B. It is determined by the individual's subjective valuation of the good.
+A. 80
 
-C. It is zero because the good is non-rivalrous in consumption.
+B. 52
 
-D. It is equal to the average cost of providing the good to the population.
+C. 58
 
-## Q53
+D. 32
 
-When a firm pollutes a river used by downstream farmers, the 'market mechanism' fails because:
+## Q77
 
-A. No compensation is made to the farmers through the price of the firm's product.
+Given the following numerical values of marginal and total utility derived from consumption of orange in the table below.
 
-B. The firm is producing a good that no one wants to buy.
+| Quantity Consumed (Q) | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total Utility (TU) | 0 | 13 | 24 | — | 37 | 38 | 38 | 37 | 34 | 30 |
+| Marginal Utility (MU) | — | 13 | 11 | 7 | 6 | 1 | 0 | -1 | -3 | -4 |
 
-C. The farmers are not working hard enough to filter the water themselves.
+Depending on the information provided in the table, what is the total utility of the 3rd unit of orange?
 
-D. The government has already set a price for the pollution that is too high.
+A. 36
 
-## Q54
+B. 31
 
-Which problem of asymmetric information describes the 'hidden action' that occurs after a contract is signed?
+C. 30
 
-A. Signalling
+D. 37
 
-B. Moral hazard
+## Q78
 
-C. Negative selection
+If the Real GDP of country "A" in the year 2023 is 19,550,000 dollar and in the year 2022 it was 18,600,000 dollar, then the real GDP growth in 2023 as compared to the previous year will be equal to:
 
-D. Screening
+A. 5.11 %
 
-## Q55
+B. 3.39 %
 
-If a shopkeeper adds stones to a bag of lentils to increase the weight, which malpractice has occurred?
+C. 6.55 %
 
-A. Inferior services.
+D. 4.86 %
 
-B. Sale of spurious goods.
+## Q79
 
-C. Sale of adulterated goods.
+In a hypothetical country, (K) the number of employed labor is 25 million and the number of unemployed labor is 5 million. Moreover, the total adult population of the country is given as 80 million. How much is the labor force participation rate?
 
-D. Misleading advertisement.
+A. 25.1 %
 
-## Q56
+B. 25 %
 
-In a country with a working-age population of 1,000,000 people, there are 600,000 individuals who are currently employed and 100,000 who are unemployed but actively seeking work. Based on this information, what is the labor force participation rate?
+C. 31.3 %
 
-A. 50%
+D. 37.5 %
 
-B. 60%
+## Q80
 
-C. 65%
+Given the budget equation as: $2X + 3Y = 60$ where Price of commodity X ($Px = 2$), Price of commodity Y ($Py = 3$), and income of the consumer ($M = 60$), then which one of the following is the slope of the budget line?
 
-D. 70%
+A. $3/2$
+
+B. $-3/2$
+
+C. $1/3$
+
+D. $-2/3$
