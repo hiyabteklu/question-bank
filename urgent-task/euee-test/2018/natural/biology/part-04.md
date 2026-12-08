@@ -215,7 +215,7 @@ During photosynthesis, oxygen is produced as a by-product in
 
 A. the thylakoid through reduction of NADPH.
 
-B. Calvin cycle by fixation of CO2.
+B. Calvin cycle by fixation of $CO_2$.
 
 C. photosystem II by reduction of water.
 
