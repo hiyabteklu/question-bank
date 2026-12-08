@@ -456,7 +456,7 @@ D. Really? I actually knew two of the judges.
 
 Answer: C
 
-Good news from a student calls for congratulations and pleasure, and C offers both. A questions the achievement, B states a fact that does not fit with "stood first" (a first-time participant is not mentioned) and D suggests a link with the judges that sounds unfair.
+Good news from a student calls for congratulations and pleasure, and C offers both. A questions the achievement, B talks about the school's history in the competition and does not react to the news, and D hints that the win may have come through the director's contacts, which sounds unfair.
 
 ## Q82
 
@@ -772,7 +772,7 @@ D. The anticipated rewards of the act
 
 Answer: B
 
-Paragraph 2 names three similarities: motivations or reasons, methods, and effects. A is the method, C is the motivation, and D, the reward expected from the act, fits motivations and effects. The people who do it (students in one case, politicians and others in the other) are different, and the passage does not claim they are similar, so B is the odd one out.
+Paragraph 2 names three similarities: motivations or reasons, methods, and effects. A is the method, C is the motivation, and D, the reward expected from the act, belongs with motivation and effects. The people who commit it (students in one case, politicians and others in the other) differ, and the passage does not claim they are alike, so B is the odd one out.
 
 ## Q99
 
@@ -820,7 +820,7 @@ D. To teach new behaviors to the cheaters
 
 Answer: A
 
-The last sentence of paragraph 3 says that all the sanctions and policies are there "to protect the academic community" and to teach students integrity for later careers. The first purpose is what A says. C changes the passage, which speaks of teaching students safety and integrity and not of protecting them, and B and D are not stated.
+The last sentence of paragraph 3 says that all the sanctions and policies exist to protect the academic community and to teach students integrity for their later careers. A matches the first of these purposes. C alters the passage, which speaks of teaching students safety and integrity, not of protecting them, and B and D are not stated.
 
 ## Q102
 
@@ -1124,7 +1124,7 @@ Broken glass leaves small broken pieces, and "fragments of glass" is the natural
 
 ## Q120
 
-As the company is new, we will need to ________________ some kind of ________________ to be distributed to the community around.
+As the company is new, we will need to produce some kind of ________________ to be distributed to the community around.
 
 A. poster
 
