@@ -149,7 +149,7 @@ D. become turgid due to net inflow of water from the external solution.
 
 Which of the following is correct regarding photorespiration? It is a process of
 
-A. balancing O2 and CO2 concentration in the cell.
+A. balancing $O_2$ and $CO_2$ concentration in the cell.
 
 B. oxidizing organic compounds to release CO2.
 
