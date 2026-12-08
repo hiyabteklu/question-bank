@@ -10,97 +10,97 @@ Notes: none
 
 What is the electronic configuration of an element with atomic number of 19, on the main energy levels?
 
-A. 2, 8, 7, 2
+a. 2, 8, 7, 2
 
-B. 2, 8, 9
+b. 2, 8, 9
 
-C. 2, 9, 8
+c. 2, 9, 8
 
-D. 2, 8, 8, 1
+d. 2, 8, 8, 1
 
 ## Q22
 
 Recently, Lake Tana was invaded by a surface water plant commonly known as "Emboch". Which one of the following describes this phenomenon?
 
-A. Industrial pollution
+a. Industrial pollution
 
-B. Water pollution
+b. Water pollution
 
-C. Soil pollution
+c. Soil pollution
 
-D. Air pollution
+d. Air pollution
 
 ## Q23
 
 Which one of the following philosophers believed that matter is NOT continuous?
 
-A. Plato
+a. Plato
 
-B. Democritus
+b. Democritus
 
-C. Empedocles
+c. Empedocles
 
-D. Aristotle
+d. Aristotle
 
 ## Q24
 
 Which of the following oxides has oxygen with negative one (-1) oxidation state in its molecule?
 
-A. Basic oxide
+a. Basic oxide
 
-B. Super oxide
+b. Super oxide
 
-C. Acidic oxide
+c. Acidic oxide
 
-D. Peroxide
+d. Peroxide
 
 ## Q25
 
 Combustion of methane results in a release of heat. Which of the following statements describe these chemical phenomena? The release of heat is attributed to the energy change:
 
-A. due to the emission of light.
+a. due to the emission of light.
 
-B. that accompanies the reaction process.
+b. that accompanies the reaction process.
 
-C. that resists changes in the reaction process.
+c. that resists changes in the reaction process.
 
-D. due to the absorption of light.
+d. due to the absorption of light.
 
 ## Q26
 
 Which one of the following is a synthetic polymer?
 
-A. Teflon
+a. Teflon
 
-B. Enzymes
+b. Enzymes
 
-C. Starch
+c. Starch
 
-D. Cotton
+d. Cotton
 
 ## Q27
 
 Which one of the following is a polar covalent molecule?
 
-A. $CO_2$
+a. $CO_2$
 
-B. $CCl_4$
+b. $CCl_4$
 
-C. $CH_4$
+c. $CH_4$
 
-D. $SO_2$
+d. $SO_2$
 
 ## Q28
 
 Consider the following electrochemical reaction: $Cu(s) + 2Ce^{4+}(aq) \rightleftharpoons Cu^{2+}(aq) + 2Ce^{3+}(aq)$. Which of the following effects increases the cell potential of the reaction?
 
-A. Decreasing concentration of $Cu(s)$
+a. Decreasing concentration of $Cu(s)$
 
-B. Increasing concentration of $Cu^{2+}$
+b. Increasing concentration of $Cu^{2+}$
 
-C. Increasing concentration of $Ce^{3+}$
+c. Increasing concentration of $Ce^{3+}$
 
-D. Increasing concentration of $Ce^{4+}$
+d. Increasing concentration of $Ce^{4+}$
 
 ## Q29
 
@@ -108,85 +108,85 @@ In this schematic diagram, what are the compounds represented by letters A, B an
 
 [IMAGE: Q29 figure - schematic industrial process showing sulphur combustion, sulfur dioxide conversion, sulfur trioxide, concentrated sulfuric acid, oleum, water, and storage tank, with labels A, B, and C]
 
-A. $SO_2$, $H_2SO_4$ and $SO_4^{2-}$
+a. $SO_2$, $H_2SO_4$ and $SO_4^{2-}$
 
-B. $SO_3$, $SO_2$ and $H_2SO_4$
+b. $SO_3$, $SO_2$ and $H_2SO_4$
 
-C. $SO_2$, $SO_3$ and $H_2SO_4$
+c. $SO_2$, $SO_3$ and $H_2SO_4$
 
-D. $SO_2$, $H_2SO_4$ and $SO_3$
+d. $SO_2$, $H_2SO_4$ and $SO_3$
 
 ## Q30
 
 Which one of the following is an alloy of 87% copper, 10% tin and 3% zinc?
 
-A. Solder
+a. Solder
 
-B. Gun metal
+b. Gun metal
 
-C. Bronze
+c. Bronze
 
-D. Gold alloys
+d. Gold alloys
 
 ## Q31
 
 What is the pH of a solution when the concentration of hydroxide ion is $1.0 \times 10^{-9}$ M?
 
-A. 5
+a. 5
 
-B. 1.8
+b. 1.8
 
-C. 9
+c. 9
 
-D. 7
+d. 7
 
 ## Q32
 
 A chemistry teacher designed to fill three similar balloons with three different gases to compare the rate of diffusion of the gases. He/she filled the first balloon with helium gas, the second with hydrogen gas and the third with oxygen gas. Which balloon do you think fill first?
 
-A. Second balloon
+a. Second balloon
 
-B. Third balloon
+b. Third balloon
 
-C. First balloon
+c. First balloon
 
-D. First and second balloon fills equal
+d. First and second balloon fills equal
 
 ## Q33
 
 Oxygen reacts with sulfur to form sulfur dioxide. Experimentally, it was formed that the total mass of the reactants (oxygen and sulfur) is equal to the mass of the product (sulfur dioxide). Which of the following laws illustrate this experiment? The law of:
 
-A. constant composition
+a. constant composition
 
-B. conservation of mass
+b. conservation of mass
 
-C. multiple proportions
+c. multiple proportions
 
-D. definite proportions
+d. definite proportions
 
 ## Q34
 
 Which of the following is formed from the combinations of two or more substances with at least two visible phases?
 
-A. Heterogeneous mixture
+a. Heterogeneous mixture
 
-B. Compound
+b. Compound
 
-C. Homogeneous mixture
+c. Homogeneous mixture
 
-D. Solution
+d. Solution
 
 ## Q35
 
 If a 50 cm3 sample of gas exerts a pressure of 60.0 kPa at 35 degrees C, what volume will it occupy at STP (0 degrees C and 1 atm) in cm3? (1 atm = 101.325 kPa)
 
-A. 226.86
+a. 226.86
 
-B. 234.0
+b. 234.0
 
-C. 26.24
+c. 26.24
 
-D. 265.0
+d. 265.0
 
 ## Q36
 
@@ -194,58 +194,58 @@ The following polymer is prepared by condensation polymerization. What are the m
 
 $[-O-CH_2-CH_2-O-CO-C_6H_4-CO-]_n$
 
-A. Adipic acid and hexamethylene diamine
+a. Adipic acid and hexamethylene diamine
 
-B. Ethylene glycol and terephthalic acid
+b. Ethylene glycol and terephthalic acid
 
-C. Ethylene glycol and adipic acid
+c. Ethylene glycol and adipic acid
 
-D. Terephthalic acid and hexamethylene diamine
+d. Terephthalic acid and hexamethylene diamine
 
 ## Q37
 
 Which of the following is the molecular formula of 2-hexanol?
 
-A. $CH_3CH_2CH_2CH_2CH(OH)CH_3$
+a. $CH_3CH_2CH_2CH_2CH(OH)CH_3$
 
-B. $CH_3CH_2CH_2CH_2C(OH)_2CH_3$
+b. $CH_3CH_2CH_2CH_2C(OH)_2CH_3$
 
-C. $CH_3CH_2CH_2C(OH)_2CH_2CH_3$
+c. $CH_3CH_2CH_2C(OH)_2CH_2CH_3$
 
-D. $CH_3CH_2CH_2CH_2CH_2CH_2OH$
+d. $CH_3CH_2CH_2CH_2CH_2CH_2OH$
 
 ## Q38
 
 Crystalline solids are classified as covalent, ionic, molecular and metallic crystals. Which of the following is an example of a metallic crystal?
 
-A. Diamond
+a. Diamond
 
-B. Gold
+b. Gold
 
-C. KCl
+c. KCl
 
-D. CaCO3
+d. CaCO3
 
 ## Q39
 
 A Grade-12 student is allowed to set-up a Zn-Cu cell containing 1.0 M $ZnSO_4$ solution and 1.0 M $CuSO_4$ solution to measure a cell potential using voltameter. What will be the reading of the voltameter for his/her experiment?
 
-A. 0.34 V
+a. 0.34 V
 
-B. 0.76 V
+b. 0.76 V
 
-C. 0.42 V
+c. 0.42 V
 
-D. 1.1 V
+d. 1.1 V
 
 ## Q40
 
 Which of the following factors does NOT affect preferential discharge?
 
-A. Nature of ions
+a. Nature of ions
 
-B. Nature of electrodes
+b. Nature of electrodes
 
-C. Thickness of the electrodes
+c. Thickness of the electrodes
 
-D. Concentration of ions
+d. Concentration of ions
