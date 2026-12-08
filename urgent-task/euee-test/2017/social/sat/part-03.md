@@ -144,7 +144,7 @@ D. The average speed of the driver for the whole distance was 165 km/hr.
 
 ## Q47
 
-Which one of the following is the total surface area (in cm^2) of a regular triangular pyramid whose lateral surfaces are equilateral triangles of side length 10 cm each?
+Which one of the following is the total surface area (in $\\text{cm}^2$) of a regular triangular pyramid whose lateral surfaces are equilateral triangles of side length 10 cm each?
 
 A. $75\sqrt{3}$
 
@@ -208,7 +208,7 @@ D. 9, 4 and 6
 
 ## Q52
 
-Four persons M, N, T and P work together to complete the same task. If M, N and T worked (2/7), (1/7) and (2/9) of the task respectively, and P completed the remaining part of the task, then what is the part of task that P completed more than T?
+Four persons M, N, T and P work together to complete the same task. If M, N and T worked ($\\frac{2}{7}$), ($\\frac{1}{7}$) and ($\\frac{2}{9}$) of the task respectively, and P completed the remaining part of the task, then what is the part of task that P completed more than T?
 
 A. $\frac{22}{63}$
 
