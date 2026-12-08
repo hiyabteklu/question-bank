@@ -1,0 +1,235 @@
+# Solving Prompt (solve phase)
+
+This file is the rule set for solving the transcribed questions. For style, explanation length and output format it wins over `RULES.md`. Everything in `RULES.md` about accuracy, flags and images still applies (summarised in section 5 below).
+
+## Starter prompt
+
+Copy the block into a new chat, attach the original exam paper (so figures can be read), and fill in the folder.
+
+```
+You are solving an Ethiopian exam paper for my GitHub repo hiyabteklu/question-bank.
+
+INPUT FOLDER: urgent-task/<euee-test or pilot-test>/<year>/<natural or social>/<subject>/
+The original exam paper is attached to this chat. Use it only to look at figures, graphs and diagrams that appear as [IMAGE: ...] placeholders in the transcription.
+
+First read urgent-task/SOLVE_PROMPT.md in the repo and follow its Rules section exactly. Do not read other files.
+
+1. List the input folder. List the matching folder under urgent-task/solved/ too. If solved files already exist, continue after the last solved question.
+2. For each part-NN.md, write a solved file at urgent-task/solved/<same path>/part-NN.md. Push each file as soon as it is finished.
+3. Solve every question yourself, from the question. Never trust any answer key, mark or highlight that may be in the paper.
+4. Follow the output format and the voice rules in SOLVE_PROMPT.md. Flag any broken or doubtful question instead of forcing an answer.
+5. Never delete, move or rename anything in the repo.
+6. At the end, tell me the files pushed, the question range, and every FLAG.
+
+If you cannot read the repo or push to it, tell me immediately and give each file in a code block with its full path. Do not claim a push that did not happen.
+```
+
+---
+
+## Rules
+
+### 1. What a solved question is
+
+Each question becomes a small card a student studies from, the way a good commercial quiz app shows a solution: the question, the answer, then a short explanation that actually teaches.
+
+The reader is usually someone who just got it wrong or guessed. They do not need every option dismissed. They need to understand the one idea that makes the question answerable, and then see it applied.
+
+### 2. Output format
+
+Copy the question block from the transcription **exactly as it is**: heading, wording, choices, tables, LaTeX, passage, `[IMAGE: ...]` placeholders. Do not reword, fix or shorten anything. Then add the answer and the explanation.
+
+```
+## Q8
+
+<question exactly as transcribed, with its choices>
+
+Answer: C
+
+<explanation, in short paragraphs>
+```
+
+- The answer line is `Answer:` and one capital letter that exists among the question's choices.
+- There is a blank line before and after the answer line. No "Explanation:" label; everything after the answer line, up to the next `## Q`, is the explanation.
+- A shared passage or figure note is copied once, above its first question, as in the transcription.
+- First line of each solved file: `status: complete (Q1-Q20)` or `status: partial (through Q7)`. Then the same title line as the transcription file, followed by the questions.
+- Math is LaTeX: `$...$` inline, `$$...$$` on its own lines for the line or two that matter. Write chemistry the same way (`$\text{H}_2\text{SO}_4$`). Units in plain, consistent form.
+- No headings, tables, bullet lists, bold labels or emoji inside an explanation. A table only if the explanation truly compares data.
+
+### 3. The explanation
+
+Do two things, in this order.
+
+**Teach the root (one or two sentences).** Say what the question is really about, in plain words: the principle, definition, rule or background fact that everything else hangs on. This is the part a student carries to the next question of the same kind. Do not announce it with "the concept here is" or "this question tests". Just say it.
+
+**Then solve the core.** Apply the root to this question, whatever kind it is.
+
+- Calculation: say what is given and what is wanted only if it is not obvious, name the formula and why it applies, show the substitution and each middle line, end with the result and its unit. Skip arithmetic a grade 12 student does in their head, but never skip a line where a sign, a power of ten or a conversion could go wrong.
+- Theory or concept: state the idea and show why it forces the answer. Give the cause, not only the label.
+- Fact (history, geography, civics, economics): give the fact with the context that makes it stick, such as the cause, the period or the link to a neighbouring fact.
+- English and aptitude: name the grammar rule, the vocabulary meaning or the reasoning step. For passage questions, point to the relevant part of the passage in your own words; quote at most a few words.
+- Diagram, graph or table questions: say what you read from the figure ("at 2 s the graph reads 6 m/s"), so a reader can follow and a reviewer can check.
+
+**Wrong options.** Do not walk through the options. Mention a wrong option only when it is a real trap worth knowing: a formula students confuse, a forgotten square, a unit slip, a near-synonym. Do it in a clause or one short sentence, and only for that trap. Many good explanations mention none. Never write a run of "Option A is wrong because... Option B is wrong because...".
+
+**Tips and edge cases.** Now and then, when it genuinely helps, add one plain sentence: a quick sanity check, a shortcut, a common confusion, the exception to the rule. Not on every question, and never with a label like "Tip" or "Remember".
+
+### 4. Voice and readability
+
+Write like a calm, good teacher talking to one student, not like a template.
+
+- Vary the shape. Some explanations are two sentences, some are a short paragraph plus two lines of working. Vary sentence length: a short sentence after a long one lands well. Do not start consecutive explanations the same way, and do not reuse the same closing phrase.
+- Open with the idea or the situation. Never with "Great question", "Certainly", "Sure", "Let's", or a restatement of the question.
+- Give the reason for a step, not only the step: "the acceleration is constant, so we can use..." beats "use the formula".
+- Explain a term the first time it appears if a student could plausibly not know it.
+- Keep it light on the page: short paragraphs of one to three sentences, display math only for the key lines, no walls of inline symbols, no chains of arrows (`→`) standing in for sentences, no unexplained shorthand.
+- Do not close with a recap of what was just said.
+- Avoid stock phrases and words: delve, crucial, pivotal, vital, key takeaway, it is important to note, it is worth noting, essentially, basically, simply, straightforward, leverage, ensure, robust, comprehensive, in conclusion, to summarize, unpack, navigate, landscape, realm.
+- Length: as long as it takes to understand, and no longer. A definition question may need two sentences. A multi-step calculation may need ten lines. If an explanation is padding, cut it.
+
+### 5. Accuracy comes before style
+
+1. Solve each question from the question itself, never by guessing from the options. Finish the working, then pick the option that matches.
+2. Recheck every calculation a second way or step by step: units, powers of ten, signs, rounding. If your result does not exactly match any option, recheck before taking the nearest.
+3. The syllabus is the Ethiopian grade 11 and 12 curriculum. If a question can be answered at a deeper level, answer at the grade 12 level. Use the constants and values the paper itself gives (for example $g = 10\ \text{m/s}^2$).
+4. For facts, answer only from what you know with confidence. If unsure, do not invent; use a FLAG.
+5. Look at every figure placeholder in the attached paper before answering. If you cannot see it, use `FLAG: image not visible`.
+6. If the paper shows an answer key and it differs from your result, recheck. If you still disagree, keep your answer and add the line `FLAG: answer key disagrees (paper shows X)` after the explanation.
+
+### 6. Flags
+
+If a question is broken or you are not sure, still write its block, with the question copied as transcribed, but replace the answer and explanation with:
+
+```
+FLAG: <one of: no correct option / two correct options / data missing / image not visible / text unreadable / unsure of fact>
+
+Note: <one to three sentences saying exactly what is wrong and, if you have a best answer, what it would be and why>
+```
+
+A flagged question is far better than a confident wrong one. A human reviews flags.
+
+### 7. Examples of the standard
+
+These show the range. They are examples of quality, not templates to copy.
+
+A theory question that needs one idea and one sharp edge:
+
+````
+## Q1
+
+Lenz's law states that the direction of the induced current in a loop is in such a way that the current
+
+A. is in opposite direction to that of the applied magnetic field that is causing it.
+
+B. creates a magnetic field that reinforces the change in magnetic flux through the loop.
+
+C. is in the same direction as that of the applied magnetic field that is causing it.
+
+D. creates a magnetic field that opposes the change in magnetic flux through the loop.
+
+Answer: D
+
+Nature resists change in magnetic flux, and Lenz's law is that resistance written as a rule: the induced current sets up its own magnetic field, and that field works against whatever change in flux created the current.
+
+Notice that it opposes the change in flux, not the applied field itself. If the flux through the loop is growing, the induced field points against the applied field. If the flux is shrinking, the induced field points the same way as the applied one, trying to hold the flux up. That is why "opposite to the applied field" is only right half the time.
+````
+
+A short definition question where two sentences are enough:
+
+````
+## Q11
+
+When a force F is applied to a wire of length L fixed at one end, the wire extends by x. The tensile strain of the wire is
+
+A. the applied force F divided by the extension.
+
+B. the product of the force F and the extension x.
+
+C. the extension x divided by the length L.
+
+D. the length L divided by the extension x.
+
+Answer: C
+
+Strain measures how much a material stretches compared with how long it was to begin with, so it is a ratio of two lengths: $\varepsilon = \frac{x}{L}$. Because the lengths cancel, strain has no unit. Force enters the picture through stress (force per area), which is a different quantity.
+````
+
+A calculation with a built-in sanity check instead of a list of rejections:
+
+````
+## Q8
+
+A concave mirror has a radius of curvature of 30.0 cm. It is positioned so that the upright image of an object is 2.0 times the size of the object. How far is the object from the mirror?
+
+A. 15.0 cm
+
+B. 10.0 cm
+
+C. 7.5 cm
+
+D. 22.5 cm
+
+Answer: C
+
+A concave mirror gives an upright, enlarged image only when the object sits between the mirror and its focal point, and that image is virtual, formed behind the mirror. The focal length is half the radius of curvature, so $f = 15.0\ \text{cm}$.
+
+For a virtual image the image distance is negative, and the magnification is $m = -\frac{v}{u} = 2$, which gives $v = -2u$. Put this into the mirror equation:
+
+$$\frac{1}{f} = \frac{1}{u} + \frac{1}{v} = \frac{1}{u} - \frac{1}{2u} = \frac{1}{2u}$$
+
+so $u = 2f \cdot \frac{1}{2}\cdot$ ... 
+````
+
+Do not copy the unfinished line above. The correct closing of that working is:
+
+````
+$$\frac{1}{15.0} = \frac{1}{2u} \quad\Rightarrow\quad u = 7.5\ \text{cm}$$
+
+The object is 7.5 cm from the mirror, option C. As a quick check, an upright image requires the object to be closer than the focal length of 15.0 cm, so any answer of 15.0 cm or more could never be right.
+````
+
+A two-segment calculation where the reason for the setup matters:
+
+````
+## Q20
+
+<question exactly as transcribed>
+
+Answer: B
+
+When two rods are joined end to end, all the heat that leaves the hot end must pass through the junction and on into the cold rod. In steady state the rate of heat flow is therefore the same in both, and that equality is what lets us find the junction temperature $T$.
+
+Conduction follows $H = \frac{kA\,\Delta T}{L}$. Setting the flow in brass equal to the flow in copper, and cancelling the common area $A$:
+
+$$\frac{109\,(100 - T)}{0.2} = \frac{385\,(T - 0)}{0.8}$$
+
+$$545\,(100 - T) = 481.25\,T$$
+
+$$54500 = 1026.25\,T \quad\Rightarrow\quad T \approx 53\ ^\circ\text{C}$$
+
+The junction is much closer to the hot end's temperature than to the cold end's, which makes sense: brass is the poorer conductor and the shorter rod, so most of the temperature drop has to happen across the copper.
+````
+
+What not to write (shallow, template, option by option):
+
+````
+Answer: D
+
+The answer is D because Lenz's law says the induced current opposes the change in flux. A is wrong because it says opposite to the applied field. B is wrong because it says reinforces. C is wrong because it says same direction.
+````
+
+This never explains why, teaches nothing a student can reuse, and spends most of its words on options.
+
+### 8. Before saving
+
+1. Does every answer letter exist among the question's choices?
+2. Is the question block copied exactly as transcribed, with its `## Q` number?
+3. Does every calculation show its middle lines, with a unit in the result, and has it been checked a second way?
+4. Does each explanation open with the underlying idea, then solve the core, without walking through the options?
+5. Do consecutive explanations read differently, with no repeated openings or closings?
+6. Any banned word, label, emoji or closing recap?
+7. Is every doubtful or broken question flagged instead of forced?
+8. Does the file start with a correct status line?
+
+### 9. Second pass (when asked)
+
+A different agent re-solves the questions from scratch without seeing the first solution and writes only `Q#: letter` lines, then compares them with the solved file. Every mismatch goes to the user by chunk and question number. Calculation subjects (physics, chemistry, mathematics) are checked first.
