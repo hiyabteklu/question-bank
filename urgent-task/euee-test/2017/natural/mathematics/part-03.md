@@ -1,6 +1,6 @@
 status: complete (Q41-Q60)
 
-# EUEE 2017 natural mathematics, part 03
+# ESSLCE 2017 natural mathematics, part 03
 
 Source: ESSLCE_2017_Mathematics_Booklet_295.docx
 End of paper: yes
