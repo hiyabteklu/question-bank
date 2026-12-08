@@ -4,7 +4,7 @@ status: complete (Q1-Q20)
 
 Source: ESSLCE_2016_English_Exam-Natural.docx
 End of paper: no
-Notes: The source docx has no embedded images or equation objects. All 400 choice lines in the whole docx are formatted the same (bold label only), so formatting shows nothing about any choice. The docx puts the heading "I. DOING THE EXAMINATION:" in the general directions with no text under it; it is kept as printed. The blank lines in the dialogues stand for the blank space printed in the paper and are typed as ________. Q8 has two blanks in the sentence and two in the reply, and each choice has two parts separated by " / ", as printed. Q6 keeps "US" and "Could you repeat that, please?" as printed. Q12 keeps "Neither don't I." as printed. No image placeholders in this part.
+Notes: The source docx has no embedded images or equation objects. All 400 choice lines in the whole docx are formatted the same (bold label only), so formatting shows nothing about any choice. The docx puts the heading "I. DOING THE EXAMINATION:" in the general directions with no text under it; it is kept as printed. Blanks are written ________ as in the docx. Q8 has one blank in the sentence and one in the reply, and each choice has two parts separated by " / ", as printed. Q6 keeps "US" and "Could you repeat that, please?" as printed. Q12 keeps "Neither don't I." as printed. No image placeholders in this part.
 
 EDUCATIONAL ASSESSMENT AND EXAMINATIONS SERVICE (EAES)
 ETHIOPIAN SECONDARY SCHOOL LEAVING CERTIFICATE EXAMINATION (ESSLCE)
