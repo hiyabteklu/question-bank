@@ -4,7 +4,7 @@ status: complete (Q60-Q82)
 
 Source: ESSLCE_2016_English_Exam-Natural.docx
 End of paper: no
-Notes: The source docx has no embedded images. This file holds Q60-Q82 (23 questions) so that Reading Passage II stays with all its questions Q60-Q68. Q69-Q74: the instructions say each sentence has an underlined word or phrase, but the docx has no underline (or any other mark) in these sentences, so the underlined part cannot be identified. Each of these six questions has an [UNCLEAR] line for this reason. Q75 and Q76 keep the printed form "Clean: Dirty; Controlled: ________". Q65 choices keep "American children abused today and will abuse others" as printed. Q72 keeps "alienated" and Q73 keeps "synergy" as printed in the sentences/choices. The two parts headed "IV." (Vocabulary and Writing) both carry the number IV in the docx, as printed; the docx also has no heading text for choices. No image placeholders in this part.
+Notes: The source docx has no embedded images. This file holds Q60-Q82 (23 questions) so that Reading Passage II stays with all its questions Q60-Q68. Q69-Q74: the instructions say each sentence has an underlined word or phrase, but the docx has no underline (or any other mark) in these sentences, so the underlined part cannot be identified. Each of these six questions has an [UNCLEAR] line for this reason. Q75 and Q76 keep the printed form "Clean: Dirty; Controlled: ________". Q65 choice A keeps "American children abused today and will abuse others" as printed. In the docx the headings "III. COMPREHENSION" (before Q49) and the later "IV. VOCABULARY" and "IV. WRITING" are numbered as printed, so the number IV appears twice. No image placeholders in this part.
 
 Section Three: Reading Passage II
 
