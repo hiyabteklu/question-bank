@@ -201,7 +201,7 @@ In the presence of oxygen, the cell theoretically yields approximately 36-38 ATP
 
 A. is the sole stage where glucose is directly converted into ATP through substrate level phosphorylation.
 
-B. uses the stored potential energy of NADH and FADH2 to create proton gradient that drives ATP synthase.
+B. uses the stored potential energy of $NADH$ and $FADH_2$ to create proton gradient that drives ATP synthase.
 
 C. occurs in the cytosol where there is more space to produce ATP abundantly.
 
