@@ -332,13 +332,15 @@ A. $\frac{(x-2)^2}{9}+\frac{y^2}{4}=1$
 
 B. $\frac{x^2}{9}+\frac{y^2}{4}=1$
 
-C. $\frac{(x+1)^2}{9}+\frac{y^2}{4}=1$
+C. $\frac{(x+1)^2}{9/4}+y^2=1$
 
 D. $\frac{(x+1)^2}{9}+\frac{(y+2)^2}{4}=1$
 
 Answer: C
 
-The centre $(h,k)$ appears in the equation as $(x-h)^2$ and $(y-k)^2$. A centre at $(-1,0)$ therefore requires $(x+1)^2$ and $y^2$. The horizontal major axis places the larger denominator, 9, under the x-term, matching C.
+The centre $(h,k)$ appears in the equation as $(x-h)^2$ and $(y-k)^2$. A centre at $(-1,0)$ therefore requires $(x+1)^2$ and $y^2$. The major-axis length is 3, so its semi-axis is $a=3/2$; the minor-axis length is 2, so $b=1$. The correct equation is $\frac{(x+1)^2}{(3/2)^2}+\frac{y^2}{1^2}=1$, which is the repaired form of C.
+
+FIXED: Option C was printed with denominators 9 and 4. They were changed to $9/4$ and 1 because the stated major and minor axis lengths are 3 and 2, so the semi-axis squares must be $9/4$ and 1.
 
 ## Q20
 
