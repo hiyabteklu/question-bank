@@ -1,27 +1,29 @@
-# Solving Prompt (solve phase)
+# Solving Prompt (one pass: read the paper, write questions + solutions)
 
-This file is the rule set for solving the transcribed questions. For style, explanation length and output format it wins over `RULES.md`. Everything in `RULES.md` about accuracy, flags and images still applies (summarised in section 5 below).
+This file is the rule set for solving. `urgent-task/PLAN.md` wins over it; this file wins over `RULES.md` and `TRANSCRIBE.md`. There is no separate transcription step: the solver copies each question from the paper and solves it in the same pass.
 
 ## Starter prompt
 
-Copy the block into a new chat, attach the original exam paper (so figures can be read), and fill in the folder.
+Copy the block into a new chat, attach the exam paper, and fill in the folder and the part.
 
 ```
 You are solving an Ethiopian exam paper for my GitHub repo hiyabteklu/question-bank.
 
-INPUT FOLDER: urgent-task/<euee-test or pilot-test>/<year>/<natural or social>/<subject>/
-The original exam paper is attached to this chat. Use it only to look at figures, graphs and diagrams that appear as [IMAGE: ...] placeholders in the transcription.
+EXAM: <euee-test or pilot-test>/<year>/<natural or social>/<subject>
+PART: <1 or 2>
+The exam paper is attached to this chat.
 
-First read urgent-task/SOLVE_PROMPT.md in the repo and follow its Rules section exactly. Do not read other files.
+First read urgent-task/SOLVE_PROMPT.md in the repo and follow its Rules exactly. Do not read any other file.
 
-1. List the input folder. List the matching folder under urgent-task/solved/ too. If solved files already exist, continue after the last solved question.
-2. For each part-NN.md, write a solved file at urgent-task/solved/<same path>/part-NN.md. Push each file as soon as it is finished.
-3. Solve every question yourself, from the question. Never trust any answer key, mark or highlight that may be in the paper.
-4. Follow the output format and the voice rules in SOLVE_PROMPT.md. Flag any broken or doubtful question instead of forcing an answer.
-5. Never delete, move or rename anything in the repo.
-6. At the end, tell me the files pushed, the question range, and every FLAG.
+1. Output file: urgent-task/solved/<EXAM>/part-0<PART>.md. If it exists with status: partial, continue after its last question.
+2. If urgent-task/<EXAM>/ already holds transcribed part files, copy the questions from them. Otherwise copy them from the attached paper, following Rules section 2.
+3. Part 1 is the first half of the questions, part 2 the second half (100 questions: Q1-Q50 and Q51-Q100). Never separate a passage or shared directions from their questions; move the boundary a few questions instead.
+4. Solve every question yourself. Never trust any answer key, tick, mark or highlight on the paper.
+5. Push the file once, when the part is complete. Push early with status: partial only if your session may run out, and at most once.
+6. Write only your own part file. Never edit any other file, and never delete, move or rename anything.
+7. At the end, reply in a few lines: the file pushed, the question range, and every FLAG with its question number. Nothing else.
 
-If you cannot read the repo or push to it, tell me immediately and give each file in a code block with its full path. Do not claim a push that did not happen.
+If you cannot read the repo or push to it, tell me immediately and give the file in a code block with its full path. Do not claim a push that did not happen.
 ```
 
 ---
@@ -36,22 +38,40 @@ The reader is usually someone who just got it wrong or guessed. They do not need
 
 ### 2. Output format
 
-Copy the question block from the transcription **exactly as it is**: heading, wording, choices, tables, LaTeX, passage, `[IMAGE: ...]` placeholders. Do not reword, fix or shorten anything. Then add the answer and the explanation.
+The file is the exam as printed plus solutions. It is later exported to Word exactly as written, so it holds nothing that is not on the paper except the answers, explanations and notes.
 
 ```
+status: complete (Q1-Q50)
+
+<part 1 only: exam header and general directions, exactly as printed>
+
+## SECTION
+
+<section title, directions or shared passage, exactly as printed>
+
 ## Q8
 
-<question exactly as transcribed, with its choices>
+<question exactly as printed, with its choices>
 
 Answer: C
 
 <explanation, in short paragraphs>
 ```
 
-- The answer line is `Answer:` and one capital letter that exists among the question's choices.
-- There is a blank line before and after the answer line. No "Explanation:" label; everything after the answer line, up to the next `## Q`, is the explanation.
-- A shared passage or figure note is copied once, above its first question, as in the transcription.
-- First line of each solved file: `status: complete (Q1-Q20)` or `status: partial (through Q7)`. Then the same title line as the transcription file, followed by the questions.
+Copying the question:
+
+- Same wording, numbering, order, choice labels and instructions as the paper. Do not fix typos or mistakes, do not reword or shorten.
+- Each choice on its own line, with a blank line between choices.
+- Drop answer keys, ticks, marks and highlights, and drop watermarks, adverts, booklet headers repeated on every page, footers and page numbers.
+- Section titles, directions and passages that sit between questions go in a `## SECTION` block, placed above the first question they belong to. The exam's own header and general directions go at the top of part 1, as plain lines.
+- A figure, graph, diagram, map or picture: write `[IMAGE: Qn pP]` on its own line in its exact place, where P is the page of the attached file it is on. For a figure that is a choice: `A. [IMAGE: Qn pP]`. Nothing else in the placeholder. Tables are typed as Markdown tables, not placeholders.
+- Math and chemistry in LaTeX (`$...$` inline, `$$...$$` on its own lines), including equations printed as pictures. Check the rendered page, because text extraction loses powers, subscripts and symbols.
+- Anything you cannot read with certainty: `[UNCLEAR: ...]`. Never guess.
+
+Solutions:
+
+- First line of the file: `status: complete (Q1-Q50)` or `status: partial (through Q27)`. No other title or heading lines.
+- The answer line is `Answer:` and one capital letter that exists among the question's choices, with a blank line before and after. No "Explanation:" label; everything after the answer line, up to the next `## Q` or `## SECTION`, is the explanation.
 - Math is LaTeX: `$...$` inline, `$$...$$` on its own lines for the lines that matter. Write chemistry the same way (`$\text{H}_2\text{SO}_4$`). Units in plain, consistent form.
 - No headings, tables, bullet lists, bold labels or emoji inside an explanation. A table only if the explanation truly compares data.
 
@@ -102,12 +122,12 @@ Write like a calm, good teacher talking to one student, not like a template.
 2. Recheck every calculation a second way or step by step: units, powers of ten, signs, rounding. If your result does not exactly match any option, recheck before taking the nearest.
 3. The syllabus is the Ethiopian grade 11 and 12 curriculum. If a question can be answered at a deeper level, answer at the grade 12 level. Use the constants and values the paper itself gives (for example $g = 10\ \text{m/s}^2$).
 4. For facts, answer only from what you know with confidence. If unsure, do not invent; use a FLAG.
-5. Look at every figure placeholder in the attached paper before answering. If you cannot see it, use `FLAG: image not visible`.
+5. Look at every figure in the attached paper before answering. If you cannot see it, use `FLAG: image not visible`.
 6. If the paper shows an answer key and it differs from your result, recheck. If you still disagree, keep your answer and add the line `FLAG: answer key disagrees (paper shows X)` after the explanation.
 
 ### 6. Flags
 
-If a question is broken or you are not sure, still write its block, with the question copied as transcribed, but replace the answer and explanation with:
+If a question is broken or you are not sure, still write its block, with the question copied as printed, but replace the answer and explanation with:
 
 ```
 FLAG: <one of: no correct option / two correct options / data missing / image not visible / text unreadable / unsure of fact>
@@ -244,7 +264,7 @@ This never explains why, teaches nothing a student can reuse, and spends most of
 ### 8. Before saving
 
 1. Does every answer letter exist among the question's choices?
-2. Is the question block copied exactly as transcribed, with its `## Q` number?
+2. Is every question copied exactly as printed, under its `## Q` number, with directions and passages in `## SECTION` blocks and every figure as `[IMAGE: Qn pP]`?
 3. Does every calculation show its middle lines, with a unit in the result, and has it been checked a second way?
 4. Does each explanation open with the underlying idea, then solve the core, without walking through the options?
 5. For multi-step calculations, does the teach section explain the principle, what the formula means and when it holds, and the plan, before the numbers start?
@@ -252,7 +272,7 @@ This never explains why, teaches nothing a student can reuse, and spends most of
 7. Do consecutive explanations read differently, with no repeated openings or closings?
 8. Any banned word, label, emoji or closing recap?
 9. Is every doubtful or broken question flagged instead of forced?
-10. Does the file start with a correct status line?
+10. Does the file start with a correct status line, with no other title line?
 
 ### 9. Second pass (when asked)
 
