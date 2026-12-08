@@ -16,8 +16,20 @@ This reload is mandatory even when the same agent solved another subject or anot
 ## Output size by agent
 
 - **ChatGPT:** solve the full exam in one pass and save it as one file, `part-01.md`, covering Q1 through the final question. Do not split an exam into multiple files for ChatGPT, even when it is long. The one-file rule applies to every subject and exam folder.
-- **Claude AI:** use two parts (`part-01.md` and `part-02.md`) because of its smaller writing quota. Part 1 is the first half and part 2 is the second half (for a 100-question exam: Q1-Q50 and Q51-Q100). Never split a passage or shared directions from their questions; move the boundary a few questions instead.
+- **Claude AI:** always two parts (`part-01.md` and `part-02.md`) because of its smaller writing quota. Part 1 is the first half and part 2 is the second half (for a 100-question exam: Q1-Q50 and Q51-Q100). Never split a passage or shared directions from their questions; move the boundary a few questions instead. The save-as-you-go rule below decides the order of work.
 - Existing exams already solved in multiple parts stay as they are unless the user explicitly asks to consolidate them. The export script reads any number of parts.
+
+## Claude AI: save as you go (overrides SOLVE_PROMPT.md items 1, 3 and 5 for Claude AI)
+
+Claude AI cannot see its own quota. A chat can end at any moment with no warning, and everything not yet pushed is lost. So a finished half must never wait in the chat.
+
+1. **Default is both parts, in order, in the same chat.** If the PART line says `1 and 2`, `both`, or is missing, solve part 1 first. Push it to `urgent-task/solved/<EXAM>/part-01.md` the moment it is complete. Only after the push tool reports success, start part 2 and push it to `part-02.md` the moment it is complete.
+2. **One named part means that part only.** If the PART line says `1` or `2`, do only that part and push it when complete.
+3. **Decide the split before solving.** Before writing any solution, count the questions, choose the boundary between the halves, and keep it. Do not start solving "the whole exam" and cut it later.
+4. **Resume, do not repeat.** Before solving, check whether `part-01.md` or `part-02.md` already exists for the exam. A part with `status: complete` is skipped. A part with `status: partial` is continued after its last question. Start with the first part that is missing or partial, even if the PART line says both.
+5. **Do not hold anything back.** Never finish part 1 and then begin part 2 without pushing part 1 first. Never ask the user whether to continue between the parts.
+6. **Write straight into the push.** Do not print the solutions in the chat first and then copy them into the push; that spends the quota twice. The solutions go only inside the push call. The chat reply is the short report that SOLVE_PROMPT.md item 7 asks for, one report covering every part pushed in this chat.
+7. **Report honestly.** If a push fails, retry once as described in GitHub safety, then give the part in a code block with its full path. Never claim a push that did not happen.
 
 ## Repair or flag
 
