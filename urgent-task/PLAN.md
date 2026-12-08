@@ -7,11 +7,11 @@ Goal: 5,000+ questions solved and exported fast, with the least quota and the fe
 1. **Solve** (`SOLVE_PROMPT.md`). One session reads the attached exam paper and writes question + answer + explanation in one pass. There is no separate transcription step anymore. If an older transcription already exists for the exam, it is used instead of the paper text.
 2. **Export** (`EXPORT_PROMPT.md`). One short session turns the solved files into a .docx, inserting figures cropped from the paper uploaded in that chat. It runs the ready script `export_docx.js` and never reads or rewrites the solutions.
 
-## Two parts per exam
+## Output size by agent
 
-- `part-01.md` = first half of the questions, `part-02.md` = second half (for a 100-question exam: Q1-Q50 and Q51-Q100). Never split a passage or a section's shared directions from their questions; move the boundary a few questions instead.
-- One part (40-60 questions) is sized for one free-usage session.
-- Exams already solved in 5 parts stay as they are. Do not merge or redo them; the export script reads any number of parts.
+- **ChatGPT:** solve the full exam in one pass and save it as one file, `part-01.md`, covering Q1 through the final question. Do not split an exam into multiple files for ChatGPT, even when it is long. The one-file rule applies to every subject and exam folder.
+- **Claude AI:** use two parts (`part-01.md` and `part-02.md`) because of its smaller writing quota. Part 1 is the first half and part 2 is the second half (for a 100-question exam: Q1-Q50 and Q51-Q100). Never split a passage or shared directions from their questions; move the boundary a few questions instead.
+- Existing exams already solved in multiple parts stay as they are unless the user explicitly asks to consolidate them. The export script reads any number of parts.
 
 ## Repair or flag
 
