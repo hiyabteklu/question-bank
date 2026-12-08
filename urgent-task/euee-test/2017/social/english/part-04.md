@@ -6,6 +6,10 @@ Source: ESSLCE_2017_English_2nd_Round_Booklet_211.docx
 End of paper: yes
 Notes: Last question in the docx is Q100. Items 26-34 are missing from the docx (see part-02), so the paper as supplied has 91 items, not the 100 printed on its cover line. Q79 and Q80 print misspelt words on purpose (catastrophi, impateint, unconcscious, enormuos); copied exactly. In Q81-Q94 and Q96-Q100 the dialogue is one paragraph with the speakers' names inline, as in the docx.
 
+Section Five: Paragraph Writing (Items 76 - 78)
+
+Instructions: Questions 76 - 78 are related to types of paragraph writing. Choose the best answer (A - D) for each question.
+
 ## Q76
 
 The paragraph below is taken from a piece of writing that is most likely __________. 'I have a fresh memory of my childhood experience. I traced my history back to my childhood. I was a son of a poor family. I kept a herd of cows in the field. I had to walk a lot of miles to fetch water for my parents. I collected firewood used for cooking meals.'
@@ -17,10 +21,6 @@ B. descriptive
 C. expository
 
 D. narrative
-
-Section Five: Paragraph Writing (Items 76 - 78)
-
-Instructions: Questions 76 - 78 are related to types of paragraph writing. Choose the best answer (A - D) for each question.
 
 ## Q77
 
