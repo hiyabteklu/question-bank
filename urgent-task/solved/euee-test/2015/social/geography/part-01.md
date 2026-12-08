@@ -48,12 +48,13 @@ C. Urban geography
 
 D. Cultural geography
 
-QUESTIONS 4-6 ARE BASED ON THE ATTACHED MAP. THESE QUESTIONS SHOULD BE DONE ONLY BY NON-BLIND CANDIDATES.
+
 
 Answer: A
 
 Historical geography examines how places and landscapes change through time. It connects present-day patterns with earlier events, settlement, economic activity and environmental change.
 
+QUESTIONS 4-6 ARE BASED ON THE ATTACHED MAP. THESE QUESTIONS SHOULD BE DONE ONLY BY NON-BLIND CANDIDATES.
 ## Q4
 
 What is the areal scale of the map? G9,U1
@@ -228,9 +229,9 @@ C. To be a region an area needs to be large.
 
 D. A region has a clear boundary.
 
-Answer: D
+Answer: A
 
-A region is an area recognized as a unit and usually has a boundary that distinguishes it from surrounding areas. The boundary may be sharp or gradual, but it defines the region's extent.
+A region is an area distinguished by shared characteristics, which may be physical, human or both. A region does not have to be large, and its boundary is not always a sharp line; what matters is the feature or features that make the area recognizable as a unit.
 
 ## Q9
 
@@ -260,6 +261,12 @@ C. It receives a long daily duration of sunlight in summer.
 
 D. It is inhabited by people whose life style is advanced.
 
+
+
+Answer: C
+
+Tundra regions experience very long daylight hours during summer at high latitudes. Their short growing season, low temperatures and permafrost limit vegetation mainly to mosses, lichens and low shrubs.
+
 QUESTIONS 11-14 ARE BASED ON THE CLIMATIC DATA OF A HYPOTHETICAL REGION GIVEN IN THE TABLE BELOW. THESE QUESTIONS SHOULD BE DONE ONLY BY NON-BLIND CANDIDATES.
 
 | Stations | Items | Months |  |  |  |  |  |  |  |  |  |  |  |
@@ -273,11 +280,6 @@ QUESTIONS 11-14 ARE BASED ON THE CLIMATIC DATA OF A HYPOTHETICAL REGION GIVEN IN
 |  | Rainfall(mm) | 21 | 18 | 22 | 64 | 102 | 153 | 134 | 110 | 77 | 49 | 44 | 27 |
 | IV | Temp(°C) | 24 | 24 | 26 | 28 | 30 | 33 | 34 | 34 | 32 | 28 | 26 | 24 |
 |  | Rainfall(mm) | 41 | 39 | 22 | 19 | 23 | 1 | 4 | 15 | 10 | 19 | 21 | 37 |
-
-Answer: C
-
-Tundra regions experience very long daylight hours during summer at high latitudes. Their short growing season, low temperatures and permafrost limit vegetation mainly to mosses, lichens and low shrubs.
-
 ## Q11
 
 Which station has the highest annual range of temperature? G9,U2
@@ -338,9 +340,9 @@ C. Station III
 
 D. Station IV
 
-Answer: A
+Answer: D
 
-Station I receives substantial rainfall in the cooler part of the year, especially October to December, unlike the strongly summer-rainfall pattern at Station III. It best matches a winter-rainfall regime among the four stations.
+Station IV receives most of its limited rainfall during the cooler months, with very little rain through much of the June-to-September period. That seasonal pattern makes it the best match for a winter-rainfall region.
 
 ## GRADE 9, UNIT 3
 
@@ -784,6 +786,12 @@ C. Northeastern North America
 
 D. Peninsular Europe
 
+
+
+Answer: C
+
+Northeastern North America has extensive cold conditions and rugged or forested areas that have historically limited dense settlement compared with the major population concentrations in Asia and Europe.
+
 QUESTIONS 7-10 ARE BASED ON THE DEMOGRAPHIC DATA OF A HYPOTHETICAL REGION GIVEN IN THE TABLE BELOW. THESE QUESTIONS SHOULD BE DONE ONLY BY NON-BLIND CANDIDATES.
 
 | | |
@@ -797,11 +805,6 @@ QUESTIONS 7-10 ARE BASED ON THE DEMOGRAPHIC DATA OF A HYPOTHETICAL REGION GIVEN 
 | Male Population | 19,570,000 |
 | Death of Mothers | 9,619 |
 | Reproductive Women Population | 9,061,821 |
-
-Answer: C
-
-Northeastern North America has extensive cold conditions and rugged or forested areas that have historically limited dense settlement compared with the major population concentrations in Asia and Europe.
-
 ## Q7
 
 What can be generalized about the population structure of the region? G10,U3
@@ -930,9 +933,11 @@ C. To enable geography to become law making science
 
 D. To use the language of literature instead of mathematical language
 
-FLAG: no correct option
+Answer: A
 
-Note: None of the four printed options correctly states the purpose of the quantitative revolution. It introduced quantitative techniques to make geographical analysis more systematic, objective and scientific; option A incorrectly says the change was toward description.
+The quantitative revolution brought statistical methods, measurement and mathematical models into geographical study. These tools help geographers identify spatial patterns, test relationships and develop explanations that are more systematic and objective.
+
+FIXED: Option A was printed as “To change the empirical nature of geography to a descriptive one.” It was replaced with the correct purpose of the quantitative revolution.
 
 ## GRADE 11, UNIT 2
 
@@ -1216,7 +1221,7 @@ Lixisols are widely associated with tropical seasonal climates, including monsoo
 
 How do you describe the population size and growth of Africa? G11,U4
 
-A. It has the lowest rate of population growth rate.
+A. It has the highest rate of population growth.
 
 B. Its population doubling time is the longest.
 
@@ -1224,9 +1229,11 @@ C. It is the least populated continent.
 
 D. It has a negative net migration rate.
 
-FLAG: no correct option
+Answer: A
 
-Note: None of the listed statements correctly describes Africa's population size and growth. Africa has the world's highest population growth rate among continents; it is not the least populated and does not have the longest doubling time.
+Africa has the highest population growth rate of any continent, driven by high fertility and a young age structure. Its population is growing rapidly, so its doubling time is comparatively short rather than the longest.
+
+FIXED: Option A was printed as “It has the lowest rate of population growth rate.” It was changed to “It has the highest rate of population growth.”
 
 ## Q2
 
