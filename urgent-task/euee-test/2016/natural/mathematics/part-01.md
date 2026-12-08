@@ -4,7 +4,7 @@ status: complete (Q1-Q20)
 
 Source: ESSLCE_Mathematics_2016_Natural_Science_Questions-v3.docx
 End of paper: no
-Notes: The paper has 60 questions and 6 embedded figures (Q4, Q8, Q13, Q26, Q39, Q60); each has a placeholder in its place. Powers and subscripts come from the docx text; all math is typed in LaTeX. No equation is a picture. No choice has bold, colour or any other mark, so nothing shows a correct choice. Typos kept as printed, for example Q10 "each students" and Q16 "p and q ... with truth values true and false respectively". Image placeholders in this part: 3 (Q4, Q8, Q13).
+Notes: The paper has 60 questions and 6 embedded figures (Q4, Q8, Q13, Q26, Q39, Q60); each has a placeholder in its place. Powers and subscripts come from the docx text; all math is typed in LaTeX. No equation is a picture. No choice has bold, colour or any other mark, so nothing shows a correct choice. Wording kept as printed, for example Q10 "each students" and Q14 choice A "Let f is a non-constant polynomial". Image placeholders in this part: 3 (Q4, Q8, Q13).
 
 ETHIOPIAN SECONDARY SCHOOL LEAVING CERTIFICATE EXAMINATION (ESSLCE)
 
