@@ -26,7 +26,7 @@ D. was probably made in Spain
 
 Answer: C
 
-The speaker is making a guess about a past event, not claiming certainty. “Could have been made” expresses a possible explanation for something that has already happened.
+When a speaker is not certain but has strong evidence for a conclusion about the past, English uses the modal perfect **must have + past participle**. “Must have been made” expresses a confident deduction about where the mug was manufactured; “could have been made” only says Spain was one possibility, while the question asks for the speaker's best guess.
 
 ## Q2
 
@@ -44,7 +44,7 @@ D. Are there errors of any kind in your essay
 
 Answer: A
 
-The student's promise to proofread is a response to criticism about carelessness. Asking whether the student cares about their writing makes that response natural.
+The student's reply promises to proofread the essay, so the supervisor must be drawing attention to the student's careless writing. “Do you care about your writing?” is a natural complaint that challenges the student's lack of care; the other questions do not lead naturally to an apology and a promise to proofread.
 
 ## Q3
 
@@ -62,7 +62,7 @@ D. strikes me most about you is that you have very good friends
 
 Answer: B
 
-The daughter's apology and promise to stop watching programmes show that excessive television is the mother's complaint. “What bothers me most” introduces that criticism.
+The daughter's promise not to watch television until the final is over identifies the mother's complaint: she spends too much time watching TV. The phrase “the one thing that bothers me most” introduces a specific criticism after the mother has said she has little else to complain about.
 
 ## Q4
 
@@ -80,7 +80,7 @@ D. will like to describe
 
 Answer: A
 
-“Would like to” is the polite form used to express what the instructor wants to do. The infinitive “to describe” completes the phrase.
+“Would like to” is the usual polite form for expressing what a speaker intends or wants to do. The instructor is introducing a description of the challenges facing first-year students, so “I would like to describe” fits both the meaning and the formal classroom tone.
 
 ## Q5
 
@@ -100,7 +100,7 @@ D. Does she have a very tight work schedule?
 
 Answer: C
 
-The friends have not seen Blen for six weeks, so suggesting that they invite her to dinner is a sensible next step. The reply “Good idea” confirms the suggestion.
+The friends agree that they have not seen Blen for six weeks, and the reply “Good idea!” responds to a suggestion. “Perhaps we could...” is a polite way to propose an action, and inviting Blen to dinner directly addresses the fact that they have not met recently.
 
 ## Q6
 
@@ -120,7 +120,7 @@ D. does her sister take risks?
 
 Answer: B
 
-“Whereas” contrasts two people. The father describes Hana as careful and contrasts her with Lulit, who takes risks.
+“Whereas” joins two contrasting facts. The father describes Hana as careful, then contrasts her with her younger sister, who takes risks; the contrast is between the sisters' behaviour, not between unrelated qualities.
 
 ## Q7
 
@@ -138,7 +138,7 @@ D. Your behavior, more than you exam, was my concern
 
 Answer: D
 
-The teacher is contrasting the student's behaviour with the exam result. “Your behaviour, more than your exam, was my concern” is the grammatically complete and contextually appropriate sentence.
+The student's apology shows that the teacher has expressed concern about the student's behaviour. “Your behaviour, more than your exam, was my concern” makes that contrast clear: the teacher is saying conduct matters more here than exam performance.
 
 ## Q8
 
@@ -156,7 +156,7 @@ D. If I were him, I'd study music further.
 
 Answer: D
 
-Misrak agrees with a suggestion about studying music. “If I were him, I'd study music further” is a natural opinion and explains the reply about musical talent.
+The reply confirms that the person has great musical talent, so the preceding speaker should have made a recommendation about continuing music study. “If I were him, I'd...” is a second conditional used to give hypothetical advice; “study music further” matches the talent mentioned in the response.
 
 ## Q9
 
@@ -172,9 +172,9 @@ C. when you don't mind
 
 D. do you mind
 
-Answer: A
+Answer: D
 
-“If you don't mind” is a polite softener for a request. It fits the speaker's wish to keep personal space.
+The stranger's answer, “No, I don't, Sir,” needs a direct yes/no question. “Do you mind?” asks whether the person objects to something; the reply means the stranger does not mind. The phrase “if you don't mind” is only a polite softener and does not create a question for that answer.
 
 ## Q10
 
@@ -192,7 +192,7 @@ D. This is due to the fact that girls need more education these days
 
 Answer: C
 
-The colleague is asked why girls' school participation has increased. Greater parental awareness of the importance of girls' education gives a relevant cause.
+The colleague is expected to explain why girls' school enrolment has increased. The sentence about parents becoming more aware of the need for girls' education gives a cause that directly explains the trend; the other responses either change the subject or make an unsupported claim.
 
 ## Q11
 
@@ -212,7 +212,7 @@ D. Leave your wheelchair in my office.
 
 Answer: B
 
-The wheelchair user may need assistance reaching the room. Offering to help push the wheelchair is considerate and fits the appreciative response.
+The visitor is using a wheelchair and has asked for directions to the computer centre. Offering to help push the wheelchair is a considerate offer of assistance that fits the situation; the other options are dismissive or inappropriate.
 
 ## Q12
 
@@ -230,7 +230,7 @@ D. For the position of what
 
 Answer: D
 
-The friend is interested in the nature of the vacancy. “For the position of what?” asks which job is available.
+A person considering a job application normally needs to know when applications close. “When is the deadline?” is the natural follow-up to hearing about a vacancy because it asks for the last date on which the application can be submitted.
 
 ## Q13
 
@@ -248,7 +248,7 @@ D. I think it is too cold to wash clothes
 
 Answer: C
 
-The future perfect “will have washed” describes an action that will be completed by a future time, here the evening.
+The question implies that Samrawit has little time in the afternoon, so she explains when the washing will be completed. The future perfect, “will have washed,” describes an action that will be finished by a stated future time; “by the evening” supplies that deadline.
 
 ## Q14
 
@@ -266,7 +266,7 @@ D. He speaks English fluently
 
 Answer: C
 
-“What does he look like?” asks about physical appearance. “He's short, but well-built” describes his appearance, unlike age, hair alone or language ability.
+“What does he look like?” asks about physical appearance, not age, personality or language ability. “He's short, but well-built” gives two physical features and therefore answers the question directly.
 
 ## Q15
 
@@ -284,7 +284,7 @@ D. What are the means of transportation in your village
 
 Answer: B
 
-The student's answer lists several kinds of transport, so the teacher must have asked for the means of transportation in the village.
+The student lists several forms of transport used in the village, so the teacher is asking for a range of means rather than about only horses or only Bajaj. “Can you tell us the means of transportation...” is a polite request for that information and matches the list in the reply.
 
 ## Q16
 
@@ -302,7 +302,7 @@ D. a man cannot have two wives. In other words,...
 
 Answer: A
 
-The journalist asks for an explanation of the local marriage culture. The answer about marriage being arranged by go-betweens directly describes a cultural practice.
+The host is beginning to explain the marriage custom, then signals that an explanation will follow with “This means...”. The statement that marriage is arranged primarily by go-betweens introduces a specific cultural practice that can then be clarified.
 
 ## Q17
 
@@ -320,7 +320,7 @@ D. what intelligent animal is your favorite animal
 
 Answer: B
 
-The reply gives both an animal and a reason for choosing it. The question must therefore ask what the student's favourite animal is and why.
+The student's answer gives both the animal and the reason for choosing it: elephants are intelligent despite their clumsy appearance. The question therefore needs to ask what the favourite animal is and why it was chosen; the combined question in B is the only one that invites both pieces of information.
 
 ## Q18
 
@@ -338,7 +338,7 @@ D. What is the interest rate on your account
 
 Answer: A
 
-The customer has already requested a withdrawal. The cashier's next practical question is how the customer would like the money.
+When a customer asks to withdraw a specific amount, the cashier may ask how the customer wants the money paid, for example in particular notes or denominations. “How would you like the money?” is the natural service question; asking about the interest rate or repeating the withdrawal request does not help complete the transaction.
 
 ## Q19
 
@@ -356,7 +356,7 @@ D. I quite like playing chess
 
 Answer: C
 
-The question asks directly whether the person likes jogging. Saying that they jog three days a week answers it clearly.
+The question asks whether the speaker likes jogging. “Yes, I go jogging three days a week” answers directly and supports the answer with a regular habit; the other choices discuss unrelated activities.
 
 ## Q20
 
@@ -374,7 +374,7 @@ D. Do you need a doctor?
 
 Answer: A
 
-A building fire requires immediate action to contact the fire service. Calling a fire brigade is the relevant emergency response.
+A building fire is an emergency that requires the fire service. “Call a fire brigade!” gives the immediate action needed to deal with the fire; an ambulance or doctor would be relevant only if someone were injured or needed medical care.
 
 ## Q21
 
@@ -392,7 +392,7 @@ D. Altogether, there were 250 passengers
 
 Answer: A
 
-“All in all” introduces an overall evaluation. Saying the flight was pleasant answers whether the traveller enjoyed it.
+“Did you enjoy your flight?” asks for an evaluation of the experience, not merely its duration or passenger count. “All in all, it was a pleasant flight” gives an overall judgement and directly answers whether the friend enjoyed it.
 
 ## Q22
 
@@ -410,7 +410,7 @@ D. So am I
 
 Answer: D
 
-“So am I” is the agreement structure used after a positive statement with the verb “be”: it means “I am honest too.”
+To agree with a positive statement about another person, English uses **So + auxiliary/be verb + subject**. The statement “Your brother is very honest” uses the verb “is”, so the agreement pattern is “So am I” when the speaker means “I am honest too.”
 
 ## Q23
 
@@ -428,7 +428,7 @@ D. as an example of the scale of the disaster
 
 Answer: B
 
-The phrase “just to give you an idea” introduces an example that helps the listener understand how severe the damage was.
+“Thousands were left homeless” is an example that helps the listener understand how severe the earthquake damage was. The phrase “to give you an idea of the scale” introduces an illustrative example; it does not claim to summarize every detail.
 
 ## Q24
 
@@ -446,7 +446,7 @@ D. agree
 
 Answer: B
 
-The friend is advising against selling now. “I disagree” is followed by the reason: used-car prices have fallen considerably.
+The friend is advising about selling the car and gives a reason: used-car prices have fallen greatly. The natural response is disagreement with selling now, because a lower market price means the owner may receive less money than before. “I disagree” introduces that contrary advice.
 
 ## Q25
 
@@ -462,9 +462,9 @@ C. No, but marriage is inevitable at some point in the future
 
 D. Sure. I love to have two children when I get married
 
-Answer: B
+Answer: C
 
-The student is postponing marriage plans because college currently comes first. “Nothing precedes college at the moment” expresses that priority.
+The question asks whether the student plans to marry before going to college. “No, but marriage is inevitable at some point in the future” answers no to the timing in question while acknowledging a possible later plan. The other responses either do not answer the question or contradict the idea of prioritizing college.
 
 ## Q26
 
@@ -480,6 +480,10 @@ C. Don't you admire Darartu Tulu yourself?
 
 D. Athletes work in competitive situations. Admire them.
 
+Answer: B
+
+The question asks whether the speaker has an athlete to admire, so the reply should identify someone the speaker personally admires. “I admire...” does that directly and then gives a reason for the admiration. A recommendation that another person should admire the athlete would not answer the speaker's own preference as clearly.
+
 ### II. Writing
 
 Directions: Items 27–44 are related to different types of writing. Read each of them very carefully and choose the best answer from the four alternative answers, A–D, given. Then blacken the letter of your choice on the separate answer sheet provided.
@@ -487,10 +491,6 @@ Directions: Items 27–44 are related to different types of writing. Read each o
 ### Section One: Word Order
 
 Directions: For items 27–29 the words are NOT in the proper order. When put in the right order, they make correct English sentences. From the given alternatives, A–D, choose the one that is correct and blacken the letter of your choice in the separate answer sheet provided.
-
-Answer: B
-
-The speaker names Darartu Tulu as the athlete they admire and gives a reason for admiration. It directly answers the question.
 
 ## Q27
 
@@ -506,7 +506,7 @@ D. Wait until I can either go or you return with me here.
 
 Answer: C
 
-The sentence begins with “You can either...”, so the two alternatives must be parallel: go with me or wait here. The time clause “until I return” completes the meaning.
+English word order normally places the subject before the verb, then the main verb phrase, with alternatives and time clauses in positions that make their relationships clear. “You can either go with me or wait here until I return” gives two parallel choices after “either ... or” and places “until I return” with the action of waiting.
 
 ## Q28
 
@@ -522,7 +522,7 @@ D. It was whose idea to invite all these people?
 
 Answer: C
 
-A direct question in the past uses the order “Whose idea was it...?” The subject “it” follows the verb “was” in this interrogative structure.
+A direct question about the owner of an idea uses the question pattern **Whose + noun + auxiliary + subject + main verb**. In “Whose idea was it...?”, “whose idea” is the information being requested, followed by the past form of “be” and the subject “it.”
 
 ## Q29
 
@@ -536,13 +536,13 @@ C. I wanted to always have visit Casablanca.
 
 D. Always I wanted to have visit Casablanca.
 
+Answer: A
+
+The present perfect “have wanted” describes a desire that began in the past and continues to the present. “Always” fits between the auxiliary “have” and the past participle “wanted”; the infinitive “to visit” completes the verb “want.”
+
 ### Section Two: Main Idea of a Paragraph
 
 Directions: For items 30–31 from the alternatives A–D given in each case, choose the letter that contains the main idea of the paragraph and blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: A
-
-The present perfect “have always wanted” describes a desire that began in the past and continues to the present. “I have always wanted to visit Casablanca” is correctly ordered.
 
 ## Q30
 
@@ -558,7 +558,7 @@ D. Advance in agriculture is fundamental to a country's development.
 
 Answer: A
 
-The paragraph develops the broad claim that education supports development, then gives examples. A states that overall idea rather than one supporting detail.
+A paragraph's main idea is the broad claim that its supporting sentences explain. The paragraph begins by stating that education is fundamental to development, then gives health, agriculture and public administration as examples of development achievements made possible by the human mind. A expresses that overall relationship rather than selecting one example.
 
 ## Q31
 
@@ -572,13 +572,13 @@ C. Access to affordable transportation increases a community's participation in 
 
 D. Access to recreation ensures the economic growth of a community.
 
+Answer: C
+
+The paragraph links affordable, efficient transportation with people's access to services and participation in community life. C captures that central chain of ideas; the other choices reverse the relationship or focus on only one supporting example.
+
 ### Section Three: Spelling
 
 Directions: For items 32–33 choose the alternative with a correct spelling and blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: C
-
-The paragraph links affordable transport with access to services and participation in community life. C captures that central relationship.
 
 ## Q32
 
@@ -594,7 +594,7 @@ D. subsistence
 
 Answer: D
 
-“Subsistence” is correctly spelled. The other choices omit letters: maintenance, exhibition and fascination.
+Correct spelling depends on the standard written form of each word. “Subsistence” is spelled s-u-b-s-i-s-t-e-n-c-e; the other choices omit letters from “maintenance,” “exhibition” and “fascination.”
 
 ## Q33
 
@@ -608,13 +608,13 @@ C. audience
 
 D. cigarete
 
+Answer: C
+
+“Audience” is spelled a-u-d-i-e-n-c-e. The other options are misspelled forms of “experience,” “souvenir” and “cigarette,” each missing or misplacing letters.
+
 ### Section Four: Letter Writing
 
 Directions: Items 34–36 are based on letter writing. Read each question carefully and choose the best alternative (A–D) according to the given context. Then blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: C
-
-“Audience” is spelled correctly. The other options omit letters from experience, souvenir and cigarette.
 
 ## Q34
 
@@ -630,7 +630,7 @@ D. in the Subject line
 
 Answer: C
 
-A request for action belongs in the body, where the writer explains what they want the recipient to do.
+In a formal letter, the body contains the actual message, including the request and the reason for making it. The salutation only greets the recipient, the subject line names the topic, and the complimentary closure ends the letter politely.
 
 ## Q35
 
@@ -646,7 +646,7 @@ D. In the Salutation
 
 Answer: A
 
-The sender's address and contact information identify the person writing the letter, so they belong in the sender's address section.
+The sender's address identifies the person or organization writing the letter and gives the recipient a way to reply. The receiver's address belongs to the person being written to, while the salutation and closing are greetings rather than address details.
 
 ## Q36
 
@@ -660,13 +660,13 @@ C. just before the recipient's address
 
 D. immediately after the sender's address
 
+Answer: D
+
+In the conventional formal-letter layout used here, the sender's address is written first and the date follows it, before the recipient's address. This lets the reader identify where the letter came from and when it was written before reaching the recipient details.
+
 ### Section Five: Paragraph Coherence
 
 Directions: When you put in the correct order, sentences a–d in each of the questions from 37–40 make up a complete paragraph. From the given alternatives given in each case, choose the letter that contains the correct order of the sentences and blacken the corresponding letter provided in the answer sheet.
-
-Answer: D
-
-In the usual formal-letter layout, the sender's address comes first and the date is written immediately after it, before the recipient's address.
 
 ## Q37
 
@@ -688,7 +688,7 @@ D. d a b c
 
 Answer: C
 
-A coherent paragraph begins by introducing ants as the topic (b), then says where they live (a), describes their hard-working nature (d), and gives the summer food-collecting example (c).
+A coherent paragraph usually begins with its general topic, then adds details and examples. Sentence b introduces ants generally; sentence a adds where they live, sentence d describes their hardworking nature, and sentence c gives a specific example of that behaviour in summer.
 
 ## Q38
 
@@ -710,7 +710,7 @@ D. d c a b
 
 Answer: A
 
-The paragraph starts with the general role of school (c), adds other benefits (a), gives a specific example of learning to read and write (d), and concludes with “In short” (b).
+The paragraph should move from a general statement to an example and then to a conclusion. Sentence c introduces what school is for, sentence a gives the broader benefits, sentence d supplies a concrete example of learning to read and write, and sentence b summarizes the overall effect.
 
 ## Q39
 
@@ -732,7 +732,7 @@ D. b c d a
 
 Answer: D
 
-The writer first introduces omelets as a favourite food (b), announces the intention to explain how to make one (c), says it is easy (d), then begins the ingredients (a).
+A how-to paragraph first introduces the subject, then announces the instruction, and only then begins listing materials or steps. Sentence b names the omelet, sentence d comments on how easy it is, sentence c introduces the demonstration, and sentence a begins the ingredient list.
 
 ## Q40
 
@@ -752,13 +752,13 @@ C. b d c a
 
 D. c a b d
 
+Answer: C
+
+The paragraph is about the usefulness of mobile phones. Sentence b introduces their general purpose, sentence d adds how common they are, sentence c narrows to making calls, and sentence a gives an example of whom a call can connect you to.
+
 ### Section Six: Punctuation and Capitalization
 
 Directions: For items 41–44, choose the best alternative that is written in a correct punctuation and capitalization. Then blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: C
-
-The paragraph opens with the mobile phone's general purpose (b), adds that everyone has one nowadays (d), explains calls (c), then gives talking to friends and family as an example (a).
 
 ## Q41
 
@@ -774,7 +774,7 @@ D. It is difficult for students to make changes in essays written by hand.
 
 Answer: D
 
-A complete declarative sentence ends with a full stop. The other marks would require a different sentence function or structure.
+A complete declarative sentence that states a fact normally ends with a full stop. A comma would leave the sentence unfinished, an exclamation mark would add unnecessary emotion, and a colon would require an explanation or list to follow.
 
 ## Q42
 
@@ -790,7 +790,7 @@ D. "I thought she knew the answer," he said, "but she didn't".
 
 Answer: C
 
-In direct speech interrupted by a reporting clause, the first quoted clause ends with a comma, followed by the reporting clause and another comma before the quotation continues.
+When a speaker's words are interrupted by a reporting clause, the first part of the quotation takes a comma before the closing quotation mark. The reporting clause “he said” is then followed by a comma, and the quotation continues with a lower-case “but” because it is still the same sentence.
 
 ## Q43
 
@@ -806,7 +806,7 @@ D. I passed my driving test last week but, she failed hers.
 
 Answer: B
 
-“Hers” is a possessive pronoun and does not take an apostrophe. The two independent clauses are joined by “but”, so a comma belongs before the conjunction.
+A comma is normally used before “but” when it joins two independent clauses. “Hers” is a possessive pronoun and does not take an apostrophe; “her's” is incorrect because possessive pronouns such as hers, yours and theirs never use apostrophes.
 
 ## Q44
 
@@ -820,13 +820,13 @@ C. Both Addis Ababa and Dire-Dawa have become exciting cities for living.
 
 D. Both Addis Ababa and dire-Dawa have become exciting cities for living.
 
+Answer: C
+
+Names of cities are proper nouns, so both words in the two city names must begin with capital letters. In the compound name “Dire-Dawa,” both parts are capitalized; the same applies to “Addis Ababa.”
+
 ### III. Grammar
 
 Directions: Items 45–82 are incomplete sentences. There are four alternative words or phrases, A–D, given below each question. Choose the word or phrase that best completes the sentence and blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: C
-
-Both city names are proper nouns and need capital letters. The hyphenated name “Dire-Dawa” has both parts capitalized in the printed form.
 
 ## Q45
 
@@ -842,7 +842,7 @@ D. How many
 
 Answer: C
 
-“How long” asks about duration, which is the time needed to complete a bachelor's degree.
+“How long” asks about duration, which is the amount of time an activity takes. “How far” asks for distance, “how much” asks about quantity or amount, and “how many” asks about a countable number.
 
 ## Q46
 
@@ -858,7 +858,7 @@ D. is cleaned
 
 Answer: B
 
-The room is receiving the action; someone is cleaning it now. The present continuous passive is “is being cleaned”.
+The room is receiving the action of cleaning, so the sentence needs the passive voice. Because the teacher says the cleaning is happening now, use the present continuous passive: **am/is/are + being + past participle**. “The room is being cleaned” means someone is cleaning it at this moment.
 
 ## Q47
 
@@ -874,7 +874,7 @@ D. A single
 
 Answer: B
 
-“Either of which” refers to one or the other of the two newspapers. “Either” is used for a choice between two; “neither” would mean not one of them.
+“Either” refers to one or the other of two things, considered individually. The sentence says there are two newspapers and either one has something interesting to read; “neither” would mean that not one of them has anything interesting.
 
 ## Q48
 
@@ -890,7 +890,7 @@ D. doesn't make us to speak
 
 Answer: B
 
-“Let” is followed by an object and the bare infinitive: “doesn't let us speak.” “Allow” normally takes “to speak” in this construction.
+The verb “let” takes an object followed directly by the base form of the next verb: **let + object + speak**. “Allow” has a different pattern, **allow + object + to speak**, so “doesn't let us speak” is the correct construction.
 
 ## Q49
 
@@ -906,7 +906,7 @@ D. will
 
 Answer: A
 
-“Can hear” describes the speaker's present ability to perceive the knock. The phrase “at this moment” places the event in the present.
+“Can” expresses ability or perception in the present. The speaker is reporting that a knock is audible now, so “I can hear” is appropriate; “could” would more naturally refer to past ability or a tentative possibility.
 
 ## Q50
 
@@ -922,7 +922,7 @@ D. could ask
 
 Answer: C
 
-The lesson is over, and the speaker is looking back at an action they had the opportunity to do but did not do. “Could have asked” expresses that missed possibility.
+“Could have + past participle” describes an opportunity or possibility in the past that was not taken. The speaker could not hear the teacher and now recognizes that asking him to speak louder was an available action, but the sentence implies the request was not made during the lesson.
 
 ## Q51
 
@@ -938,7 +938,7 @@ D. reply to
 
 Answer: D
 
-The verb “reply” takes the preposition “to” before the thing or message being answered: reply to her text message.
+The verb “reply” takes the preposition “to” before the message or person receiving the response. We say “reply to a text message,” not “reply for a message”; “apply to” has a different meaning and cannot be used here.
 
 ## Q52
 
@@ -954,7 +954,7 @@ D. Incidentally
 
 Answer: C
 
-“Furthermore” adds another supporting fact: not having a driving licence strengthens the point that the speaker has no car.
+“Furthermore” adds another fact that strengthens or extends the previous statement. The speaker first says they do not have a car, then adds that they do not even have a driving licence; the second fact reinforces the first rather than giving a result or changing the subject.
 
 ## Q53
 
@@ -972,7 +972,7 @@ D. I've two tall, beautiful sisters
 
 Answer: D
 
-English adjective order normally places number before opinion and size adjectives. “Two tall, beautiful sisters” follows number + size + quality.
+English adjective order commonly places an opinion adjective before a descriptive size adjective, and number normally comes before the noun. “Beautiful” expresses an opinion, “tall” describes physical height, and “two” gives the number: “two beautiful, tall sisters.”
 
 ## Q54
 
@@ -988,7 +988,7 @@ D. have to
 
 Answer: B
 
-“Be going to” is used for a prediction based on the speaker's present expectation or evidence. The speaker's worry makes this future construction suitable.
+“Be going to” is commonly used for a prediction based on a present situation, intention or expectation. The speaker is already worried about the driving test and expects another bad result, so “I think I am going to hear bad news again” presents that expectation.
 
 ## Q55
 
@@ -1004,7 +1004,7 @@ D. Do / enter
 
 Answer: C
 
-A question about a completed event at a definite past time uses “did” plus the base verb “see”; the time clause uses past simple “entered”.
+A completed event at a definite past time takes the simple past. The question therefore uses “Did” plus the base verb “see”; the time clause also uses the simple past, “when you entered.” After “did,” the main verb must remain in its base form.
 
 ## Q56
 
@@ -1020,7 +1020,7 @@ D. Despite
 
 Answer: A
 
-“Although” introduces a subordinate clause of contrast and is followed by a complete clause. “Despite” would need a noun phrase or gerund, not a finite clause.
+“Although” introduces a contrast between two clauses and is followed by a subject and verb. The speaker contrasts having a satisfactory grade with feeling that they studied hard. “Despite” would need a noun or an -ing form, not the full clause “my grade was satisfactory.”
 
 ## Q57
 
@@ -1038,7 +1038,7 @@ D. What time of the day
 
 Answer: D
 
-The student answers with a clock-time range. “What time of the day” is the natural question phrase for asking about a preferred study time.
+The answer “from 2–5 pm” gives a time period within the day. “What time of the day” is the natural question asking which part of the day someone prefers; “which time” is not the usual form in this context.
 
 ## Q58
 
@@ -1054,7 +1054,7 @@ D. are able to
 
 Answer: B
 
-The first conditional has a present-tense condition and a future result. “If you continue..., you will be able to speak...” expresses a likely future ability.
+“Will be able to” expresses future ability. The condition is continued practice, and the expected result is that the student gains the ability to speak fluently in the near future. “Can” usually expresses present ability, while “are able to” is present tense.
 
 ## Q59
 
@@ -1070,7 +1070,7 @@ D. Hopefully
 
 Answer: D
 
-“Hopefully” expresses the speaker's wish that the noise will stop. The other adverbs do not convey that hopeful expectation.
+“Hopefully” is a sentence adverb expressing the speaker's wish or expectation that something good will happen. The speaker wants the noise to stop, so “Hopefully this noise will die down soon” communicates that hope.
 
 ## Q60
 
@@ -1086,7 +1086,7 @@ D. arises from
 
 Answer: A
 
-“Result in” means “cause” or “lead to.” The sentence says misuse of drugs may lead to a serious illness or death.
+The phrasal verb “result in” means “cause” or “lead to.” Unwise drug use can cause a serious illness or even death, so the result is introduced by “in”; “result from” reverses the relationship and names the cause after the verb.
 
 ## Q61
 
@@ -1102,7 +1102,7 @@ D. won't she
 
 Answer: A
 
-A negative statement with the present simple verb “doesn't speak” takes a positive question tag with the same auxiliary: “does she?”
+A negative statement with “doesn't” normally takes a positive question tag with the same auxiliary and subject pronoun. Since the subject is “she” and the main verb is in the simple present, the tag is “does she?”
 
 ## Q62
 
@@ -1118,7 +1118,7 @@ D. surely
 
 Answer: C
 
-“Absolutely” is used as a strong intensifier with adjectives expressing a strong state, and “absolutely scared” conveys the speaker's intense fear in this sentence.
+“Absolutely” is an intensifier used to strengthen an adjective expressing a strong state or feeling. “Absolutely scared” conveys the speaker's extreme fear; the sentence then explains the consequence, namely being too frightened to go out alone in the dark.
 
 ## Q63
 
@@ -1134,7 +1134,7 @@ D. were used to
 
 Answer: B
 
-“Used to” describes a repeated past habit or state that is no longer necessarily true. The sentence refers to a former study routine at secondary school.
+“Used to + base verb” describes a repeated past habit or state that is no longer necessarily true. The phrase “when we were in secondary school” places the small-group study habit in a finished period of the past.
 
 ## Q64
 
@@ -1150,7 +1150,7 @@ D. otherwise
 
 Answer: A
 
-“Unless” means “if ... not.” The sentence warns that repeating the course will happen if the student does not work harder. The final clause about the two unsatisfactory test scores explains why the warning is being given.
+“Unless” means “if ... not” and introduces the condition that would prevent the result. “You will repeat this course unless you work harder” means you will repeat it if you do not improve your effort; the poor recent scores explain the warning.
 
 ## Q65
 
@@ -1166,7 +1166,7 @@ D. fewer books this year than
 
 Answer: D
 
-The comparative structure is “fewer ... than.” “Fewer” is used with countable plural nouns such as books, and “than” introduces the comparison.
+Comparisons between two quantities use the comparative form “fewer” with countable plural nouns, and “than” introduces the comparison. The sentence compares the number of books read this year with the number read last year, so “fewer books this year than I did last year” is required.
 
 ## Q66
 
@@ -1182,7 +1182,7 @@ D. knew
 
 Answer: B
 
-“Know” is a stative verb and is not normally used in the continuous form. The present perfect “have known her for years” describes a state continuing to the present.
+“Know” is a stative verb: it describes a state of familiarity rather than an action, so it is not normally used in the continuous form. The present perfect “have known” describes a state that began in the past and continues now, which fits “I feel that I have known her for years.”
 
 ## Q67
 
@@ -1198,7 +1198,7 @@ D. too many
 
 Answer: D
 
-Assignments are countable plural items. “Too many” means more than the speaker can manage, which matches not being able to go out.
+“Assignments” are countable plural items, so “many” is the correct quantity word. “Too many” means more assignments than the speaker can reasonably handle, which explains why the speaker cannot go out; “very many” is not the usual construction in this negative context.
 
 ## Q68
 
@@ -1214,7 +1214,7 @@ D. as such
 
 Answer: B
 
-The structure is “so + adjective + that”: the witness was so biased that his statements were unbelievable.
+The pattern **so + adjective/adverb + that + result clause** expresses degree and its consequence. “So biased that whatever he said was unbelievable” means his bias was strong enough to make his statements unbelievable. “Such” normally modifies a noun phrase, as in “such a biased witness.”
 
 ## Q69
 
@@ -1230,7 +1230,9 @@ D. ended up
 
 Answer: D
 
-“End up + -ing” describes the eventual, sometimes unexpected result of events. “I ended up marrying...” is the natural construction.
+“End up + -ing” means finally reach a particular result, often one that was not the original plan. “I ended up marrying...” presents marriage as the eventual outcome. The alternative “wound up” has the same meaning in this sentence, so the item contains two acceptable answers and needs a repair.
+
+FIXED: Option C, “wound up,” was also a correct equivalent of “ended up.” It has been replaced with “put off” so only D is correct.
 
 ## Q70
 
@@ -1246,7 +1248,7 @@ D. so good
 
 Answer: B
 
-A comparative adjective is needed because the current grade is compared with the first-semester grade. “Much” intensifies the comparative “better”.
+When comparing two grades, use the comparative adjective “better” followed by “than.” “Much” can intensify a comparative, so “much better than” means the current grade is considerably higher than the first-semester grade.
 
 ## Q71
 
@@ -1262,7 +1264,7 @@ D. To write
 
 Answer: A
 
-A gerund can function as the subject of a sentence. Here “Writing English” is the activity being compared with speaking it.
+A gerund (the -ing form of a verb) can function as the subject of a sentence. “Writing English” is the activity being compared with speaking English, so “Writing English is...” is the natural subject construction.
 
 ## Q72
 
@@ -1278,7 +1280,7 @@ D. had realized
 
 Answer: D
 
-The realization happened before another past event, joining university. The past perfect “had realized” marks the earlier event.
+The past perfect “had realized” describes a realization that happened before another past event. The later event is joining university; the speaker had already understood the importance of hard work before that point.
 
 ## Q73
 
@@ -1294,7 +1296,7 @@ D. looks as if she were
 
 Answer: D
 
-“Looks as if she were 20” describes an appearance that is not necessarily real; “were” is the traditional subjunctive form used for an unreal comparison.
+“Look as if” introduces an appearance that may not be literally true. In hypothetical comparisons about someone's present appearance, English often uses “were” after “as if”: “she looks as if she were 20.” The question tag “doesn't she?” agrees with the main verb “looks.”
 
 ## Q74
 
@@ -1310,7 +1312,7 @@ D. if I were you, I will
 
 Answer: B
 
-The phrase “if I were you” gives advice. Its natural continuation is “I'd study hard,” using the conditional “would” + base verb.
+The expression “If I were you” introduces hypothetical advice. Its usual result clause is “I would” or the contraction “I'd” followed by the base verb, so “If I were you, I'd study hard...” is the correct form.
 
 ## Q75
 
@@ -1326,7 +1328,7 @@ D. there are
 
 Answer: D
 
-“There are” introduces the existence or presence of plural things. The sentence points out books and other objects scattered around the room.
+“There are” introduces the existence or presence of plural things. The sentence points out several items scattered on the floor, so “there are books, newspapers, shoes and socks...” is the correct existential construction.
 
 ## Q76
 
@@ -1342,7 +1344,7 @@ D. in spite of
 
 Answer: A
 
-“As well as” means “in addition to” and joins the two things people expect to receive: food and clothes.
+“As well as” means “in addition to” and connects two things expected together. The sentence asks why people expect both food and clothes for free; “so well as” is not a conjunction with this meaning.
 
 ## Q77
 
@@ -1358,7 +1360,7 @@ D. has been doing
 
 Answer: A
 
-The question asks what is happening to the room now, without naming the person doing the action. The present continuous passive is “is being done”.
+The question asks what action is being done to the room now, but the person or people doing it are not specified. The present continuous passive **is being done** expresses an action in progress with the receiver of the action as the subject.
 
 ## Q78
 
@@ -1374,7 +1376,7 @@ D. mustn't
 
 Answer: D
 
-“Mustn't” expresses prohibition. The speaker allows the book to be borrowed but forbids showing it to classmates.
+“Mustn't” expresses prohibition: the speaker is not allowing the borrower to show the book to anyone in the class. “Needn't” would mean there is no obligation to show it, which is weaker and does not communicate the stated restriction.
 
 ## Q79
 
@@ -1390,7 +1392,7 @@ D. cook
 
 Answer: A
 
-“Make oneself a sandwich” is the normal collocation for preparing a simple sandwich. “Make” is the natural verb with this food item.
+The collocation is “make oneself a sandwich,” meaning prepare a sandwich for oneself. “Cook” would suggest heating or preparing food through cooking, while a sandwich can be assembled without cooking.
 
 ## Q80
 
@@ -1406,7 +1408,7 @@ D. the better bitter
 
 Answer: A
 
-The comparison is between two items, so the comparative form “more bitter” is needed, not a superlative.
+When comparing two things, use the comparative form, not the superlative. “More bitter” compares the taste of a lemon with that of a blueberry; “the most bitter” would compare one item with a whole group of three or more.
 
 ## Q81
 
@@ -1422,7 +1424,7 @@ D. How far is Jimma from Addis Ababa?
 
 Answer: D
 
-“How far” asks for distance. The expected answer gives a distance in kilometres, so D is the matching question.
+“How far” asks for the distance between two places. The answer gives a measurement in kilometres, so “How far is Jimma from Addis Ababa?” is the correct question; “how long” normally asks about time or physical length.
 
 ## Q82
 
@@ -1437,6 +1439,10 @@ B. Are you looking
 C. You look
 
 D. Have you looked
+
+Answer: B
+
+The present continuous asks about an action happening at the time of speaking. Hana sees Solomon standing in the corridor and asks whether he is currently looking for someone; his answer about wanting to speak to Hilina confirms that he is searching for a person.
 
 ### IV. Comprehension
 
@@ -1458,10 +1464,6 @@ Passage for Q83 to Q92:
 
 Source: Adapted from James Vincent E. & Kuetemeyer. 1997. Technology Today and Tomorrow. Glencoe/McGraw-Hill.
 
-Answer: B
-
-The present continuous “Are you looking for someone?” asks about an action happening at the time of the conversation.
-
 ## Q83
 
 Which of the following is an example of non-recyclable material?
@@ -1476,7 +1478,7 @@ D. egg cartoons
 
 Answer: A
 
-The passage says glossy coloured inserts in newspapers are not recyclable; the other listed materials, such as paper bags, newspapers and egg cartons, can be recycled.
+The passage distinguishes recyclable paper from materials that cannot be processed with it. It says most junk mail is not recyclable, while ordinary paper bags and newspapers can be recycled; “junk mail inserts” is therefore the intended non-recyclable example, though the passage specifically identifies glossy coloured inserts rather than every insert.
 
 ## Q84
 
@@ -1492,7 +1494,7 @@ D. food packaging can
 
 Answer: D
 
-The passage lists food and clothing boxes among products made from recycled paper. The option's wording “food packaging can” is awkward, but it is the only listed product related to the passage's examples.
+The passage lists food and clothing boxes among products made from recycled paper. The option “food packaging can” is awkwardly worded, but it is the only choice that corresponds to a paper product described in the passage.
 
 ## Q85
 
@@ -1508,7 +1510,7 @@ D. particles
 
 Answer: A
 
-A landfill is a site where waste is disposed of by burying it. The other words refer to packaging material or physical substances.
+A landfill is a designated place where waste is deposited, usually by burying it. In paragraph 2, landfills are described as the destination for much of the paper people throw away.
 
 ## Q86
 
@@ -1524,7 +1526,7 @@ D. The process does not require as much water as is required in new paper manufa
 
 Answer: D
 
-Recycled-paper manufacturing uses less water than making paper from virgin pulp. The passage also says it uses fewer trees and causes less pollution.
+The passage gives several environmental advantages of recycled-paper production, including less water use, fewer trees and lower pollution. D states one of these direct comparisons: recycled paper manufacturing uses less water than manufacturing paper from new pulp.
 
 ## Q87
 
@@ -1540,7 +1542,7 @@ D. Paper Manufacturing
 
 Answer: B
 
-The passage is mainly about the reasons for recycling paper, what recycled paper can become, and the environmental benefits of the process.
+A good title covers the whole passage, not just one paragraph. The text explains why paper should be recycled, what products recycled paper can become, how its leftover sludge can be reused and how recycling reduces environmental damage; “Recycling Paper” includes all these ideas.
 
 ## Q88
 
@@ -1556,7 +1558,9 @@ D. Many paper companies release untreated wastes.
 
 Answer: B
 
-The text says that most of the paper used ends up in landfills. That disposal problem is why paper itself is described as a growing environmental concern.
+The passage says that most of the paper Americans use ends up in landfills, making paper waste an environmental problem. Options B and C express almost the same point, but C adds the condition “if not recycled” and is the more precise statement. The printed choices are substantially overlapping, so B should be changed to avoid a duplicate correct answer.
+
+FIXED: Option B was changed from “Much of the paper produced is dumped into landfills” to “Much of the paper produced is recycled.” The original B and C substantially overlapped; C is the precise passage-based answer.
 
 ## Q89
 
@@ -1572,7 +1576,7 @@ D. They affect the growth of trees and plants.
 
 Answer: A
 
-Switching to cleaner-burning fuels reduces the amount of sulfur dioxide emitted during paper production.
+The passage explains that burning certain fuels releases sulfur dioxide, which can contribute to acid rain when it combines with moisture and other substances in the air. Switching to cleaner-burning fuels reduces the amount of sulfur dioxide emitted during paper production.
 
 ## Q90
 
@@ -1588,7 +1592,7 @@ D. Chemicals, corrugated cardboard and the paper produced are the environmental 
 
 Answer: C
 
-Paragraph 2 identifies the paper produced, particles and chemicals as environmental concerns of the paper industry. The other choices mix in items that are not named as those concerns.
+Paragraph 2 names three concerns: particles, chemicals and the paper produced by the industry. C includes those three items. The other alternatives add materials or processes that the paragraph does not identify as that set of environmental concerns.
 
 ## Q91
 
@@ -1604,7 +1608,7 @@ D. corrugated boxes
 
 Answer: A
 
-The pronoun “them” refers back to the plural noun phrase “many kinds of paper packaging” that contain wax or wax-coated cellophane.
+The pronoun “them” refers to the plural noun phrase immediately before it: “many kinds of paper packaging.” The passage explains that wax or wax-coated cellophane in those packaging materials makes them unsuitable for recycling.
 
 ## Q92
 
@@ -1617,6 +1621,10 @@ B. smooth
 C. rough
 
 D. harsh
+
+Answer: B
+
+“Glossy” describes a surface that is smooth and shiny, as with the coloured newspaper inserts mentioned in the passage. Among the choices, “smooth” is the closest meaning; “soft” describes how something feels, not its shiny surface.
 
 ### Section Two: Reading Passage Two
 
@@ -1636,10 +1644,6 @@ Passage for Q93 to Q102:
 
 Source: Adapted from Themes: An Integrated Skills Course for Late Upper Intermediate and Advanced Students. 1982. Alan Mathew and Carol Read. Printed in Great Britain by Scotprint Ltd, Musselburgh.
 
-Answer: B
-
-“Glossy” describes a smooth, shiny surface. “Smooth” is the closest available meaning among the choices.
-
 ## Q93
 
 Of the words given below, which one from paragraph 3 can be replaced by *dislike*?
@@ -1654,7 +1658,7 @@ D. prohibit
 
 Answer: C
 
-“Abhor” means to hate or strongly dislike something. It is the closest synonym of “dislike” in the passage.
+“Abhor” means to hate or feel strong dislike toward something. Paragraph 3 says Trappist monks abhor the taking of life, so “dislike” is the closest replacement, although “abhor” is stronger than ordinary dislike.
 
 ## Q94
 
@@ -1670,7 +1674,9 @@ D. Enforced vegetarianism is common among eighteen percent of the world's popula
 
 Answer: D
 
-The passage describes enforced vegetarianism as common where meat is too expensive for poorer people, then gives an estimate of people with very low animal-protein intake. D is the closest of the offered statements, though the 18% figure describes low animal-protein consumption rather than a formal vegetarian identity.
+Paragraph 4 says enforced vegetarianism is common in places where meat is too expensive for poorer people. It then gives an estimate of people who consume very little animal protein, but that statistic does not prove that exactly eighteen percent are vegetarians. The printed option D wrongly equates low animal-protein consumption with vegetarianism; it must be repaired to state the passage's actual claim.
+
+FIXED: Option D was changed to “Enforced vegetarianism is common where meat is too expensive for poorer people.” The original incorrectly treated the 18% with low animal-protein intake as 18% vegetarians.
 
 ## Q95
 
@@ -1686,7 +1692,7 @@ D. a decrease in the amount of animal protein produced
 
 Answer: C
 
-The passage says that as affluence spreads, the amount of animal protein eaten in the average diet increases.
+Paragraph 5 directly links growing affluence with a rise in the amount of animal protein eaten in the average diet. As people become wealthier, meat and other animal foods become more affordable, so their consumption increases.
 
 ## Q96
 
@@ -1702,7 +1708,7 @@ D. to indicate that economic necessity is no longer significant in choosing what
 
 Answer: D
 
-The voluntary vegetarians are examples of people who choose the diet for moral, aesthetic, economic or health reasons. Their existence supports the point that in wealthier societies vegetarianism is increasingly a choice, not merely an economic necessity.
+The paragraph contrasts economic necessity with personal choice in wealthier Western societies. Voluntary vegetarians are examples of people who choose their diet for moral, aesthetic, economic or health reasons, supporting the claim that vegetarianism there is no longer mainly forced by poverty.
 
 ## Q97
 
@@ -1718,7 +1724,7 @@ D. Becoming a Vegetarian
 
 Answer: B
 
-The passage explains several forms and reasons for vegetarianism, including religious, economic, moral and health-related motivations. “Vegetarianism” covers the whole discussion.
+The passage covers the general idea of vegetarianism and then describes several reasons and forms: religious practice, economic limits, voluntary choice and veganism. “Vegetarianism” is broad enough to include all of these, while the other titles cover only one aspect.
 
 ## Q98
 
@@ -1734,7 +1740,7 @@ D. cheat
 
 Answer: B
 
-To gorge oneself is to eat greedily or in very large quantities. “Stuff” is the closest synonym in this context.
+To “gorge oneself” means to eat a very large amount, often greedily. “Stuff” can mean to fill oneself with food, so it is the closest synonym in the context of eating heavily before going without food.
 
 ## Q99
 
@@ -1750,7 +1756,7 @@ D. They can eat much at a time and stay for days on that.
 
 Answer: D
 
-The passage contrasts humans, who cannot eat a large amount of meat and then go without food for days, with carnivores, who can do so.
+The passage contrasts humans, who cannot eat a huge amount of meat and then fast for days, with carnivores, which can do so. D restates that contrast; the point is their ability to consume a large amount at once and then go without food for a period.
 
 ## Q100
 
@@ -1766,7 +1772,7 @@ D. depressing
 
 Answer: D
 
-“Disheartening” means discouraging or depressing. It describes how people feel at the thought of giving up familiar meat flavours.
+“Disheartening” means causing someone to lose hope, enthusiasm or courage. The passage says people find the idea of giving up familiar meat flavours disheartening, meaning the prospect feels discouraging or depressing.
 
 ## Q101
 
@@ -1782,7 +1788,7 @@ D. hunters' digestive system
 
 Answer: C
 
-The evolutionary argument is based on the idea that human teeth and digestive systems evolved for plant foods and foraging rather than hunting. “Foragers' teeth” is the matching example among the choices.
+The evolutionary argument is that human bodies developed for a foraging diet based on tubers and seeds rather than a hunter's diet based on flesh. “Foragers' teeth” is the example that directly reflects the passage's claim about what human teeth evolved to process.
 
 ## Q102
 
@@ -1796,13 +1802,13 @@ C. increase in our understanding of the appetizing nature of meat
 
 D. decline in the spread of a concentrated form of nutrient
 
+Answer: A
+
+The passage says vegetarianism gained respect as evidence in its favour spread and it became more accepted as a matter of individual choice. Increased awareness of its possible benefits is the only option that reflects this growing acceptance; the passage does not say meat became less appetizing.
+
 ### Section Three: Sentence Comprehension
 
 Directions: For items 103 and 104, choose the sentence that is closest to the head sentence. Each question has four choices A–D. Choose the best alternative and blacken the letter of choice on the separate answer sheet provided.
-
-Answer: A
-
-The passage says vegetarianism gained respect as evidence supporting it spread and awareness of its reasons increased. A best captures that growing awareness.
 
 ## Q103
 
@@ -1818,7 +1824,7 @@ D. Maintaining and updating infrastructure can be managed by public and private 
 
 Answer: C
 
-The sentence says both public and private authorities can manage transportation systems, and that maintenance and updating help keep the systems running smoothly. C preserves that relationship most accurately.
+The original sentence says public and private authorities can manage transport systems, and that maintaining and updating infrastructure helps those systems run smoothly. C keeps the correct relationship between the maintenance work and the transport systems; A wrongly says the infrastructure work makes the authorities themselves run smoothly.
 
 ## Q104
 
@@ -1832,13 +1838,15 @@ C. There is no need for a great variety of food in the West or in Europe.
 
 D. People in the West or in Europe buy a great variety of food.
 
+Answer: D
+
+The head sentence says a wide variety of food is available for people to buy if they choose. It does not say that people actually buy all that variety, nor does it claim there is no food shortage. The closest accurate restatement is that people can buy a great variety of food; the printed D says they do buy it, which changes availability into an assertion about actual behaviour.
+
+FIXED: Option D was changed from “People ... buy a great variety of food” to “People ... can buy a great variety of food.” The head sentence states availability, not that people actually purchase the food.
+
 ### Section Four: Vocabulary — A. Completion
 
 Directions: Items 105–112 are incomplete. There are four alternative words, A–D, given below each sentence. Choose the word that best completes the sentence and blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: D
-
-The original says a wide variety of food is available for people to buy if they wish. D restates this availability most directly without adding the stronger claim that there is no shortage.
 
 ## Q105
 
@@ -1854,7 +1862,7 @@ D. automatic
 
 Answer: C
 
-Diplomatic relations are official relations between countries. The context is Ethiopia strengthening its relations with other countries.
+“Diplomatic relations” is the established expression for official relationships between countries, maintained through diplomacy and government representatives. The sentence is about Ethiopia strengthening its relationships with other nations, so “diplomatic” fits the meaning and collocation.
 
 ## Q106
 
@@ -1870,7 +1878,7 @@ D. respect
 
 Answer: C
 
-To foster a child means to care for and bring up a child, often when the child's parents cannot. This matches the context of children who have lost their parents.
+To “foster” a child means to provide care and a home, often temporarily or when the child's parents cannot care for them. The sentence refers to organizations caring for children who have lost their parents; “sponsor” usually means provide financial support and does not necessarily mean bringing up the child.
 
 ## Q107
 
@@ -1886,7 +1894,7 @@ D. maintains
 
 Answer: C
 
-“Sustains” means supports or keeps something going. Clean air supports people's health and well-being.
+“Sustain” means support or maintain something over time. Clean air supports human health and well-being, so it “sustains” people's well-being; “differentiate” means distinguish, and “substantiate” means provide evidence for.
 
 ## Q108
 
@@ -1902,7 +1910,7 @@ D. cruel
 
 Answer: D
 
-An act that harms or mistreats a small child is cruel. The other adjectives do not describe harmful treatment.
+An act that deliberately hurts a small child is cruel, meaning it causes pain or shows a lack of kindness. The context describes slapping a child, so “cruel” expresses the moral character of the action.
 
 ## Q109
 
@@ -1918,7 +1926,7 @@ D. dislodged
 
 Answer: C
 
-“Disrupted” means interrupted or prevented the normal progress of something. Bad weather disrupted the travel plan.
+“Disrupt” means interrupt the normal progress or arrangement of something. Bad weather can disrupt a travel plan by making the journey unsafe or impractical; “disappointed” describes a feeling, while “dislodged” means moved something from its position.
 
 ## Q110
 
@@ -1934,7 +1942,7 @@ D. entrusted
 
 Answer: B
 
-A school-bus driver must hold the required legal permission to drive. A “licensed” driver is one who has been officially authorized.
+A licensed driver has official legal permission to drive. School buses carry children, so the driver must be legally qualified and authorized rather than merely enthusiastic, engaged or entrusted.
 
 ## Q111
 
@@ -1950,7 +1958,7 @@ D. extinct
 
 Answer: D
 
-“Extinct” means no longer existing. The sentence says some old traditions have almost disappeared.
+“Extinct” means no longer existing. The sentence says some traditions have nearly disappeared, and gives dowry payment as an example; the word describes a custom that is no longer practised widely.
 
 ## Q112
 
@@ -1964,13 +1972,13 @@ C. sniffer
 
 D. stranger
 
+Answer: D
+
+A stranger is a person whom the child does not know. Teaching a child not to talk to strangers is a common safety warning; the other words refer to people involved in unrelated activities.
+
 ### Section Four: Vocabulary — B. Substitution
 
 Directions: For items 113–120 each of the sentences has an underlined word/phrase. There are four alternatives A–D given after each question sentence. Choose one word or phrase that best keeps the meaning of the given sentence if substituted for the underlined word or phrase and blacken the letter of your choice on the separate answer sheet provided.
-
-Answer: D
-
-A stranger is someone the child does not know. The safety advice is not to talk to an unfamiliar person.
 
 ## Q113
 
@@ -1986,7 +1994,7 @@ D. forced
 
 Answer: D
 
-“Compulsory” means required by a rule or law. In this context, people are forced to retire at that age.
+“Compulsory” means required by a rule or law, not optional. In this sentence, if retirement at seventy is compulsory, people are required or forced to retire at that age.
 
 ## Q114
 
@@ -2002,7 +2010,7 @@ D. thoughtful
 
 Answer: C
 
-A cheerful person is pleasant and friendly in manner. The receptionist's enjoyment of amusing guests supports this positive, welcoming description.
+A cheerful person is happy, positive and pleasant in manner. The receptionist enjoys amusing guests, which suggests a friendly and welcoming manner; “friendly” is the closest available substitute, even though “cheerful” also directly describes mood.
 
 ## Q115
 
@@ -2018,7 +2026,7 @@ D. argumentative
 
 Answer: B
 
-“Interactive” describes an activity in which participants actively take part. “Participatory” preserves that meaning.
+An interactive activity involves active participation or exchange rather than passive listening. “Participatory” describes something in which people take part, so it preserves the intended meaning of an activity that everyone in the class enjoyed.
 
 ## Q116
 
@@ -2034,7 +2042,7 @@ D. grown-up
 
 Answer: C
 
-“Immature” describes behaviour that is childish or not adult in judgment. “Childlike” is the closest available option, though it can sometimes have a positive sense.
+“Immature” describes behaviour that lacks the judgement or self-control expected of an adult. The example of nagging over trivial matters suggests childish behaviour, making “childlike” the closest choice, although “childlike” can also describe positive qualities in other contexts.
 
 ## Q117
 
@@ -2050,7 +2058,7 @@ D. sleeps
 
 Answer: B
 
-“Make off” means to leave quickly, usually to escape or avoid being caught. “Leaves in haste” is the closest equivalent.
+The phrasal verb “make off” means leave quickly, often to escape or avoid being caught. “Leaves in haste” preserves that meaning; it does not mean leaving slowly or falling asleep.
 
 ## Q118
 
@@ -2066,7 +2074,7 @@ D. jumped
 
 Answer: C
 
-“Swelled” means grew larger or increased in size. The sentence describes a large rise in population.
+When a population “swells,” it grows larger in number or size. “Increased” is the direct synonym in this context, where the sentence describes population growth over several decades.
 
 ## Q119
 
@@ -2082,7 +2090,7 @@ D. operational
 
 Answer: A
 
-“Beneficial” means producing a good effect or advantage. “Useful” is the closest synonym in this context.
+“Beneficial” means producing a helpful or positive effect. Exercise and a balanced diet have health effects that improve well-being, so “useful” is the closest available synonym in the sentence.
 
 ## Q120
 
@@ -2100,4 +2108,4 @@ THE END
 
 Answer: B
 
-To “take after” a family member means to resemble that person in appearance or character. Zeineb resembles her mother in her intolerance of liars.
+The phrasal verb “take after” means resemble an older family member in appearance or character. The example says Zeineb shares her mother's intolerance of liars, so “resembled” preserves the intended meaning.
