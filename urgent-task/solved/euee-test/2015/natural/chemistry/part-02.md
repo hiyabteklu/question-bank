@@ -750,4 +750,4 @@ D. Hydrogenation of alkenes with a metal catalyst.
 
 FLAG: no correct option
 
-Note: Alkynes are commonly prepared by double dehydrohalogenation of vicinal or geminal dihalides using a sufficiently strong base, such as alcoholic KOH followed by a stronger base where needed. Option C names the right general transformation but specifies sodium hydroxide, which is not the standard reagent for carrying out the required two eliminations. A and B give different hydrocarbons products, while hydrogenation in D reduces unsaturation rather than preparing an alkyne.
+Note: Alkynes are commonly prepared by double dehydrohalogenation of vicinal or geminal dihalides using a sufficiently strong base, such as alcoholic KOH followed by a stronger base where needed. Option C names the right general transformation but specifies sodium hydroxide, which is not the standard reagent for carrying out the required two eliminations. A and B give different hydrocarbon products, while hydrogenation in D reduces unsaturation rather than preparing an alkyne.
