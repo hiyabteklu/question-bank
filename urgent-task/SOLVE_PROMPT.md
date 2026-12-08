@@ -226,7 +226,9 @@ $$545\,(100 - T) = 481.25\,T$$
 
 $$54500 = 1026.25\,T \quad\Rightarrow\quad T \approx 53\ ^\circ\text{C}$$
 
-The junction ends up closer to the hot end's temperature than to the cold end's. That makes sense: the brass rod is the poorer conductor, so it needs a larger temperature drop to carry the same heat, and the larger share of the 100 degrees is lost across it. Wait, this has to be checked against the numbers: the brass drop is $100 - 53 = 47\ ^\circ\text{C}$ and the copper drop is $53\ ^\circ\text{C}$, so the drops are nearly equal. That is because the copper rod is four times longer, which cancels most of its advantage in conductivity.
+So the junction sits at about 53 °C, option B.
+
+A sanity check helps here. The brass drop is $100 - 53 = 47\ ^\circ\text{C}$ and the copper drop is $53\ ^\circ\text{C}$, so the 100 degrees split almost evenly. Copper conducts about 3.5 times better than brass, but its rod is 4 times longer, and the two effects nearly cancel. They do not cancel exactly, which is why the answer is 53 and not a flat 50.
 ````
 
 What not to write (shallow, template, option by option):
