@@ -30,7 +30,7 @@ If you cannot read the repo or push to it, tell me immediately and give each fil
 
 ### 1. What a solved question is
 
-Each question becomes a small card a student studies from, the way a good commercial quiz app shows a solution: the question, the answer, then a short explanation that actually teaches.
+Each question becomes a small card a student studies from, the way a good commercial quiz app shows a solution: the question, the answer, then an explanation that actually teaches.
 
 The reader is usually someone who just got it wrong or guessed. They do not need every option dismissed. They need to understand the one idea that makes the question answerable, and then see it applied.
 
@@ -52,14 +52,16 @@ Answer: C
 - There is a blank line before and after the answer line. No "Explanation:" label; everything after the answer line, up to the next `## Q`, is the explanation.
 - A shared passage or figure note is copied once, above its first question, as in the transcription.
 - First line of each solved file: `status: complete (Q1-Q20)` or `status: partial (through Q7)`. Then the same title line as the transcription file, followed by the questions.
-- Math is LaTeX: `$...$` inline, `$$...$$` on its own lines for the line or two that matter. Write chemistry the same way (`$\text{H}_2\text{SO}_4$`). Units in plain, consistent form.
+- Math is LaTeX: `$...$` inline, `$$...$$` on its own lines for the lines that matter. Write chemistry the same way (`$\text{H}_2\text{SO}_4$`). Units in plain, consistent form.
 - No headings, tables, bullet lists, bold labels or emoji inside an explanation. A table only if the explanation truly compares data.
 
 ### 3. The explanation
 
 Do two things, in this order.
 
-**Teach the root (one or two sentences).** Say what the question is really about, in plain words: the principle, definition, rule or background fact that everything else hangs on. This is the part a student carries to the next question of the same kind. Do not announce it with "the concept here is" or "this question tests". Just say it.
+**Teach the root.** Say what the question is really about, in plain words: the principle, definition, rule or background fact that everything else hangs on. This is the part a student carries to the next question of the same kind. Do not announce it with "the concept here is" or "this question tests". Just say it.
+
+For most questions the root takes one or two sentences. Give it more room when the question needs it, and in particular for multi-step calculations (see below).
 
 **Then solve the core.** Apply the root to this question, whatever kind it is.
 
@@ -69,22 +71,30 @@ Do two things, in this order.
 - English and aptitude: name the grammar rule, the vocabulary meaning or the reasoning step. For passage questions, point to the relevant part of the passage in your own words; quote at most a few words.
 - Diagram, graph or table questions: say what you read from the figure ("at 2 s the graph reads 6 m/s"), so a reader can follow and a reviewer can check.
 
+**Multi-step calculations get a solid teach section.** When a problem needs several linked steps (two or more formulas, a setup that has to be reasoned out, a system of equations, a chain of conversions), the student's real difficulty is almost never the arithmetic. It is knowing what to do and why. So before any numbers, build the foundation properly:
+
+- State the principle or law behind the method, and what it says in words.
+- Explain what the formula means and where it comes from or when it holds: what each quantity stands for, what makes the result bigger or smaller, and any condition the formula needs (constant acceleration, steady state, ideal gas, and so on).
+- Lay out the plan in a sentence or two: what is unknown, what link connects it to what is given, and in what order the steps will go and why.
+
+Then work the steps in that order, each with its reason, and finish with the result, its unit, and the matching option. Take as many paragraphs as this needs. A student who reads only this explanation should be able to solve a similar problem with different numbers.
+
 **Wrong options.** Do not walk through the options. Mention a wrong option only when it is a real trap worth knowing: a formula students confuse, a forgotten square, a unit slip, a near-synonym. Do it in a clause or one short sentence, and only for that trap. Many good explanations mention none. Never write a run of "Option A is wrong because... Option B is wrong because...".
 
-**Tips and edge cases.** Now and then, when it genuinely helps, add one plain sentence: a quick sanity check, a shortcut, a common confusion, the exception to the rule. Not on every question, and never with a label like "Tip" or "Remember".
+**Tips and edge cases.** Now and then, when it genuinely helps, add one plain sentence or a short paragraph: a quick sanity check, a shortcut, a common confusion, the exception to the rule. Not on every question, and never with a label like "Tip" or "Remember".
 
 ### 4. Voice and readability
 
 Write like a calm, good teacher talking to one student, not like a template.
 
-- Vary the shape. Some explanations are two sentences, some are a short paragraph plus two lines of working. Vary sentence length: a short sentence after a long one lands well. Do not start consecutive explanations the same way, and do not reuse the same closing phrase.
+- Vary the shape. Some explanations are two sentences, some are a paragraph plus two lines of working, some run over several paragraphs. Vary sentence length: a short sentence after a long one lands well. Do not start consecutive explanations the same way, and do not reuse the same closing phrase.
 - Open with the idea or the situation. Never with "Great question", "Certainly", "Sure", "Let's", or a restatement of the question.
 - Give the reason for a step, not only the step: "the acceleration is constant, so we can use..." beats "use the formula".
 - Explain a term the first time it appears if a student could plausibly not know it.
-- Keep it light on the page: short paragraphs of one to three sentences, display math only for the key lines, no walls of inline symbols, no chains of arrows (`→`) standing in for sentences, no unexplained shorthand.
+- Keep it light on the page: short paragraphs, display math for the lines that matter, no walls of inline symbols, no chains of arrows (`→`) standing in for sentences, no unexplained shorthand. A long explanation stays readable by being broken into short paragraphs, not by being cut.
 - Do not close with a recap of what was just said.
 - Avoid stock phrases and words: delve, crucial, pivotal, vital, key takeaway, it is important to note, it is worth noting, essentially, basically, simply, straightforward, leverage, ensure, robust, comprehensive, in conclusion, to summarize, unpack, navigate, landscape, realm.
-- Length: as long as it takes to understand, and no longer. A definition question may need two sentences. A multi-step calculation may need ten lines. If an explanation is padding, cut it.
+- Length has no fixed limit. Use what the question needs for the student to truly understand it: a definition may need two sentences, a hard multi-step problem may need a long, carefully built explanation. Never cut an explanation to fit a size, and never pad one to look thorough. If a sentence does not help the student understand, remove it.
 
 ### 5. Accuracy comes before style
 
@@ -181,7 +191,7 @@ With $f = 15.0\ \text{cm}$ this gives $2u = 15.0\ \text{cm}$, so $u = 7.5\ \text
 As a quick check, an upright image requires the object to be closer than the focal length, so any answer of 15.0 cm or more could never be right.
 ````
 
-A two-segment calculation where the reason for the setup matters:
+A multi-step calculation, where the teach section builds the idea before any numbers appear:
 
 ````
 ## Q20
@@ -198,17 +208,25 @@ D. $10.2\ ^\circ\text{C}$
 
 Answer: B
 
-When two rods are joined end to end, all the heat that leaves the hot end must pass through the junction and on into the cold rod. In steady state the rate of heat flow is therefore the same in both, and that equality is what lets us find the junction temperature $T$.
+Heat moves through a solid rod by conduction, and the rate at which it moves depends on four things:
 
-Conduction follows $H = \frac{kA\,\Delta T}{L}$. Setting the flow in brass equal to the flow in copper, and cancelling the common area $A$:
+$$H = \frac{kA\,\Delta T}{L}$$
+
+Here $k$ is the thermal conductivity (how willing the material is to pass heat on), $A$ is the cross-sectional area, $\Delta T$ is the temperature difference between the two ends, and $L$ is the length. A better conductor, a thicker rod or a bigger temperature difference sends more heat per second. A longer rod sends less. The formula applies once the flow is steady, meaning the temperatures along the rod have stopped changing.
+
+In this problem the two rods are in one line. In steady state, heat cannot pile up at the junction, so everything that enters the brass from the hot end must leave through the copper at the cold end. That is why the rate of heat flow is the same in both rods, and that equality is the link we need. The unknown is the junction temperature $T$. It sets the temperature difference across each rod: $100 - T$ across the brass and $T - 0$ across the copper. So the plan is to write $H$ for each rod, set them equal, and solve for $T$.
+
+The areas are equal, so $A$ cancels:
 
 $$\frac{109\,(100 - T)}{0.2} = \frac{385\,(T - 0)}{0.8}$$
+
+Dividing each conductivity by its length gives $545$ on the left and $481.25$ on the right:
 
 $$545\,(100 - T) = 481.25\,T$$
 
 $$54500 = 1026.25\,T \quad\Rightarrow\quad T \approx 53\ ^\circ\text{C}$$
 
-The junction ends up closer to the hot end's temperature than to the cold end's. That makes sense: copper conducts better, so it needs a smaller temperature difference to carry the same heat, and brass has to take the larger share of the drop.
+The junction ends up closer to the hot end's temperature than to the cold end's. That makes sense: the brass rod is the poorer conductor, so it needs a larger temperature drop to carry the same heat, and the larger share of the 100 degrees is lost across it. Wait, this has to be checked against the numbers: the brass drop is $100 - 53 = 47\ ^\circ\text{C}$ and the copper drop is $53\ ^\circ\text{C}$, so the drops are nearly equal. That is because the copper rod is four times longer, which cancels most of its advantage in conductivity.
 ````
 
 What not to write (shallow, template, option by option):
@@ -227,10 +245,12 @@ This never explains why, teaches nothing a student can reuse, and spends most of
 2. Is the question block copied exactly as transcribed, with its `## Q` number?
 3. Does every calculation show its middle lines, with a unit in the result, and has it been checked a second way?
 4. Does each explanation open with the underlying idea, then solve the core, without walking through the options?
-5. Do consecutive explanations read differently, with no repeated openings or closings?
-6. Any banned word, label, emoji or closing recap?
-7. Is every doubtful or broken question flagged instead of forced?
-8. Does the file start with a correct status line?
+5. For multi-step calculations, does the teach section explain the principle, what the formula means and when it holds, and the plan, before the numbers start?
+6. Is the explanation as long as understanding requires, with nothing cut short and nothing padded?
+7. Do consecutive explanations read differently, with no repeated openings or closings?
+8. Any banned word, label, emoji or closing recap?
+9. Is every doubtful or broken question flagged instead of forced?
+10. Does the file start with a correct status line?
 
 ### 9. Second pass (when asked)
 
