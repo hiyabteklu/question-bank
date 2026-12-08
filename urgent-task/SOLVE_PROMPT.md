@@ -13,7 +13,7 @@ EXAM: <euee-test or pilot-test>/<year>/<natural or social>/<subject>
 PART: <ChatGPT: full exam in one file; Claude AI: 1 or 2>
 The exam paper is attached to this chat.
 
-First read urgent-task/SOLVE_PROMPT.md in the repo and follow its Rules exactly. Do not read any other file.
+Before doing anything else, freshly fetch and read the complete current versions of BOTH `urgent-task/PLAN.md` and `urgent-task/SOLVE_PROMPT.md` from `main` in this task. This is mandatory every time, even if you read them in another chat or earlier task. Do not rely on memory, summaries or cached copies. PLAN.md wins if instructions conflict. If either file cannot be read, stop and tell me; do not solve from memory. After reading both rule files, read only the exam source files needed for this task.
 
 1. Output file: ChatGPT writes the entire exam, Q1 through the final question, to `urgent-task/solved/<EXAM>/part-01.md` as one file. Claude AI writes its assigned half to `part-01.md` or `part-02.md`. If the target file exists with status: partial, continue after its last question.
 2. If urgent-task/<EXAM>/ already holds transcribed part files, copy the questions from them. Otherwise copy them from the attached paper, following Rules section 2.
@@ -76,6 +76,19 @@ Solutions:
 - No headings, tables, bullet lists, bold labels or emoji inside an explanation. A table only if the explanation truly compares data.
 
 ### 3. The explanation
+
+**A correct letter with a thin explanation is an incomplete solution.** Do not use one-line justifications as a default, do not treat the one-file requirement as a reason to compress teaching, and do not optimize for the shortest possible explanation. The purpose is to teach a student who may not know the hidden grammar rule, vocabulary distinction, reading strategy or prerequisite.
+
+Before accepting each explanation, check that it does all of the following that apply:
+- Names and explains the actual rule, meaning, principle or reasoning method, not just the answer.
+- Shows how that rule works in this particular sentence, dialogue or passage.
+- Explains any hidden grammar structure or distinction that a student would need to solve a variation.
+- For reading questions, identifies the relevant paragraph or idea and explains how it supports the answer; do not merely repeat the option.
+- For writing skills, teaches the relevant construction (word order, paragraph order, punctuation, capitalization, letter format, etc.).
+- For vocabulary, explains the target word or phrase in context and why the replacement/completion fits the sentence.
+- For communicative activities, explains the speaker's intention, tone or conversational function and why the response is appropriate.
+
+A useful explanation often takes a short paragraph or two. Some genuinely simple items may need only two well-chosen sentences, but **one sentence is not an automatic target or limit**. If the explanation could be pasted under another question with only the answer letter changed, it is too generic. If a student could not use it to answer a similar question with different wording, teach more.
 
 Do two things, in this order.
 
