@@ -4,7 +4,7 @@ status: complete (Q21-Q40)
 
 Source: ESSLCE_2017_Mathematics_Booklet_295.docx
 End of paper: no
-Notes: none
+Notes: Q40: the interior-angle formula is retained exactly as printed.
 
 ## Q21
 
