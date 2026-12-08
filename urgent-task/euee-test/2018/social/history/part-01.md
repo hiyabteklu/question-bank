@@ -118,7 +118,7 @@ D. The Islamization of local people in all of the conquered regions
 
 ## Q10
 
-Which of the following chievement associated with the Song dynasty in China?
+Which of the following achievement associated with the Song dynasty in China?
 
 A. It introduced Neo-Confucianism.
 
@@ -126,5 +126,124 @@ B. It invented Gunpowder.
 
 C. It made Beijing a walled city.
 
-D. It employed talented oûë ØÚX[Ë‚‚ˆÈÈLMÂ‚•Ú]Ø\ÈHXZ›Üˆ[˜İ[ÛˆÙˆ™YÚ[Û˜[XÛÛ›ÛZXÈÛÛ[][š]Y\È
-‘PÜÊHÙˆYœšXØOÂ‚Kˆ[šÚ[™ÈYœšXØ[ˆXÛÛ›Û^HÚ]›Ü›Y\ˆÛÛÛšX[İÙ\œÂ‚‹ˆ˜XÚ[]][™ÈXÛÛ›ÛZXÈ[YÜ˜][Ûˆ[[Û™È]ÈY[X™\œÂ‚Ëˆ]ØZÙ[š[™ÈYœšXØ[œÈÈ›ÙXÙH][\HØ\ÚÜ›ÜÂ‚‘ˆ[˜Ûİ\˜YÚ[™ÈYœšXØ[œÈÈ^Ü[Ü™H[™[\Ü\ÜÈÛÛÙÂ‚ˆÈÈLN‚•Ú]Ø\ÈH›Ø›[H]˜XÙYH][ÜX[ˆ\™[Xİ[ÛˆÙˆŒHËËÂ‚KˆH˜Z[\™HÙˆÜÜÚ][Ûˆ\Y\ÈÈ›Ü™ÙHHİ›Û™È[šYšYY›ØÚÂ‚‹ˆH™Y\Ø[ÙˆÜÜÚ][Ûˆ\Y\ÈÈXØÙ\HÚ[›š[™ÈÙˆ[[™È\B‚ËˆH[[™È\IÜÈÚ[›š[™ÈÙˆHXZ›Üš]HÙX]È[ˆY\ÈX˜X˜B‚‘ˆH™Y\Ø[ÙˆHÛİ™\››Y[ÈXØÙ\H™\İ[Ùˆ[Xİ[Û‚‚ˆÈÈLNB‚•ÚXÚÙˆH›ÛİÚ[™È\ØÜšX™HH™X]\™HÙˆ[™YÙ[›İ\ÈÛ›İÛYÙOÂ‚Kˆ{ë Øİ[È][È˜XİXÙK‚‚‹ˆXÚÜÈ™X[\ÜXİÙˆHÛÛ[][š]K‚‚Ëˆ]™[ÜYİ™\ˆHÚÜ\š[ÙÙˆ[YK‚‚‘ˆÜšY[YHØØ[Û›İÛYÙH[™[™İXYÙK‚‚ˆÈÈLŒ‚•ÚXÚÛ™HÙˆH›ÛİÚ[™È˜XİXÙ\È\ÈHİ\İÛX\HÛÛ™›Xİ™\ÛÛ][ÛˆYXÚ[š\ÛOÂ‚KˆXYIØHÙˆY˜\‚‚‹ˆ\œ™XÚHÙˆÜ›Û[Â‚ËˆÚY˜]HÙˆÛÛ^Z]B‚‘ˆÚ[X˜[[HÙˆÚY[XB‚ˆÈÈLŒB‚•Ú]Ø\ÈH˜\ÚXÈØ]\ÙH›ÜˆHİ]œ™XZÈÙˆHNMÍËLNMÎ][ËTÛÛX[HØ\Â‚KˆHXÚ\Ú[ÛˆÙˆHĞUHÈ[šYHÛÛX[HÜXZÙ\œÂ‚‹ˆHTĞKYš]™[ˆYÙ[™HÙˆÛÛX[XHÈÜ\ÚH\™È™YÚ[YB‚ËˆHÛÛX[XHÛİ™\››Y[	ÜÈÛZ[Hİ™\ˆ][ÜXH\œš]ÜšY\Â‚‘ˆHSˆ™\ÛÛ][Ûˆ]˜]›Ü™YH[šYšXØ][ÛˆÙˆHÛÛX[H[ÜB‚ˆÈÈLŒ‚‚•Ú]Ø\ÈHÚYÛšYšXØ[›ÙÜ™\ÜÈ]Hœ™[˜ÚÛİ™\››Y[XYH[ˆ]ÈYœšXØ[ˆÛÛÛšY\ÈY\ˆÕÒROÂ‚Kˆ]Z[YYÈX™\˜]HHXÛÛ›Û^HÙˆ]ÈÛÛÛšY\Ë‚‚‹ˆ][İÙY[[™\[™[˜ÙHÚ]İ]™\İšXİ[Û‹‚‚Ëˆ]Ü˜[YYÚ\Û]]™HİÙ\ˆ›ÜˆHØØ[\ÜÙ[X›K‚‚‘ˆ]XYHÛ]XØ[™Y›Ü›HÚ][ˆœ™[˜Ú\ÜÛØÚX][Û‹‚‚ˆÈÈLŒÂ‚’İÈY™[ËXÛÛÛšX[\ÛHÜ\˜]H[ˆ[™\[™[YœšXØ[ˆİ]\ÏÂ‚KˆHY\[š[™ÈZ\ˆ[™›Y[˜ÙH[ÈHØØ[XÛÛ›ÛZXÈÛXŞB‚‹ˆHXZ[Z[š[™ÈHÛÛÛšX[˜XİXÙ\ÈÛˆHYœšXØ[ˆXÛÛ›Û^B‚ËˆHÜÜÚ[™ÈH\İX›\ÚY[Ùˆ\™ÙK\ØØ[H[™\İšY\È[ˆYœšXØB‚‘ˆH™Y\Ú[™ÈÈ[™[Û™^H]™\ˆÚ[˜ÙH^HYHÛÛ[™[‚ˆÈÈL‚’[ˆÚ]Ø^\ÈYHÛİšY]Ûİ™\››Y[İ\Ü[Ş˜[Xš\]YHY\ˆ^HÛÛ˜ÛYYH™X]HÙˆœšY[™Ú\[™ÛÛÜ\˜][ÛÂ‚Kˆ\ŞYYÚÚ[YX[œİÙ\‹‚‚‹ˆ\İX›\ÚY[™\İšX[Ù[\œË‚‚ËˆÙ[˜\š[İ\È][š][ÛœË‚‚‘ˆ[™YH™XÛİ™\H[‹‚‚ˆÈÈLB‚•ÚHYHÜ™Ø[š^˜][ÛˆÙˆYœšXØ[ˆ[š]H™XÛÛYHHİXš™XİÙˆÜš]XÚ\ÛOÈ™XØ]\ÙH]‚‚KˆXÚÙYÛÛ˜Ù\›ˆX›İ]H[ÜHÙˆYœšXØK‚‚‹ˆØ\È[ˆYÙ[ÙˆHSˆÈ›Û[İH[X[ˆšYÚË‚‚ËˆÛÚÈÚYHÚ[H][\[™ÈÈ™\ÛÛ™HÚ]š[Ø\œË‚‚‘ˆ\ÙY^Ù\ÜÚ]™HZ[]\HİÙ\ˆ[ˆ]È[\™[[ÛœË‚‚ˆÈÈL‚‚’İÈYH˜[œÚ][Û˜[Ûİ™\››Y[ÈÙˆ][ÜXHY\İH™\Ù[Y^HYZ[š\İ˜]]™HİXİ\™OÂ‚KˆH\›İš[™ÈH›Ü›Y\ˆÙ[ÙÜ˜\XÈ˜\ÙY™YÚ[Û˜[›Ü›X][Û‚‚‹ˆH\İX›\Ú[™È™YÚ[Û˜[›İ[™\šY\ÈÛˆH˜\Ú\ÈÙˆÙ[ÙÜ˜\B‚ËˆHXØÙ\[™ÈH›Ü›Y\ˆYZ[š\İ˜]]™HİXİ\™B‚‘ˆH›Ü›Z[™ÈH]šXÈ˜\ÙY™YÚ[Û˜[YZ[š\İ˜]]™H[š]Â
+D. It employed talented oï¬ƒcials.
+
+## Q17
+
+What was the major function of regional economic communities (RECs) of Africa?
+
+A. Linking African economy with former colonial powers
+
+B. Facilitating economic integration among its members
+
+C. Awakening Africans to produce multiple cash crops
+
+D. Encouraging Africans to export more and import less goods
+
+## Q18
+
+What was the problem that faced the Ethiopian third election of 2005 G.C.?
+
+A. The failure of opposition parties to forge a strong unified block
+
+B. The refusal of opposition parties to accept the winning of ruling party
+
+C. The ruling party's winning of the majority seats in Addis Ababa
+
+D. The refusal of the government to accept the result of election
+
+## Q19
+
+Which of the following describe the feature of Indigenous knowledge?
+
+A. Diï¬ƒcult to put into practice.
+
+B. Lacks real aspect of the community.
+
+C. Developed over a short period of time.
+
+D. Oriented by local knowledge and language.
+
+## Q20
+
+Which one of the following practices is a customary conflict resolution mechanism?
+
+A. Mada'a of Afar
+
+B. Irrecha of Oromo
+
+C. Gifata of Wolayita
+
+D. Chambalala of Sidama
+
+## Q21
+
+What was the basic cause for the outbreak of the 1977-1978 Ethio-Somali war?
+
+A. The decision of the OAU to unify Somali speakers
+
+B. The USA-driven agenda of Somalia to crush the Derg regime
+
+C. The Somalia government's claim over Ethiopia territories
+
+D. The UN resolution that favored the unification of the Somali people
+
+## Q22
+
+What was the significant progress that the French government made in its African colonies after WWII?
+
+A. It aimed to liberate the economy of its colonies.
+
+B. It allowed full independence without restriction.
+
+C. It granted legislative power for the local assembly.
+
+D. It made political reform within French association.
+
+## Q23
+
+How did neo-colonialism operate in independent African states?
+
+A. By deepening their influence into the local economic policy
+
+B. By maintaining the colonial practices on the African economy
+
+C. By opposing the establishment of large-scale industries in Africa
+
+D. By refusing to lend money ever since they left the continent
+
+## Q24
+
+In what ways did the Soviet government support Mozambique after they concluded the treaty of friendship and cooperation?
+
+A. Deployed skilled manpower.
+
+B. Established industrial centers.
+
+C. Sent various munitions.
+
+D. Funded the recovery plan.
+
+## Q25
+
+Why did the Organization of African Unity become a subject of criticism? Because it:
+
+A. lacked concern about the people of Africa.
+
+B. was an agent of the UN to promote human rights.
+
+C. took side while attempting to resolve civil wars.
+
+D. used excessive military power in its interventions.
+
+## Q26
+
+How did the Transitional Governments of Ethiopia adjust the present-day administrative structure?
+
+A. By approving the former geographic based regional formation
+
+B. By establishing regional boundaries on the basis of geography
+
+C. By accepting the former administrative structure
+
+D. By forming the Ethnic based regional administrative units
