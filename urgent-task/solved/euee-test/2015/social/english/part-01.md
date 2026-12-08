@@ -1224,13 +1224,13 @@ A. summed up
 
 B. chose
 
-C. wound up
+C. put off
 
 D. ended up
 
 Answer: D
 
-“End up + -ing” means finally reach a particular result, often one that was not the original plan. “I ended up marrying...” presents marriage as the eventual outcome. The alternative “wound up” has the same meaning in this sentence, so the item contains two acceptable answers and needs a repair.
+“End up + -ing” means finally reach a particular result, often one that was not the original plan. “I ended up marrying...” presents marriage as the eventual outcome. The original option “wound up” could also complete the sentence, so it has been replaced with “put off,” which does not express the same eventual outcome.
 
 FIXED: Option C, “wound up,” was also a correct equivalent of “ended up.” It has been replaced with “put off” so only D is correct.
 
@@ -1550,7 +1550,7 @@ Why is paper considered as an environmental problem by paper manufacturers thems
 
 A. Much of the paper produced cannot be recycled.
 
-B. Much of the paper produced is dumped into landfills.
+B. Much of the paper produced is recycled.
 
 C. Much of the paper produced, if not recycled, is dumped into landfill.
 
@@ -1558,7 +1558,7 @@ D. Many paper companies release untreated wastes.
 
 Answer: B
 
-The passage says that most of the paper Americans use ends up in landfills, making paper waste an environmental problem. Options B and C express almost the same point, but C adds the condition “if not recycled” and is the more precise statement. The printed choices are substantially overlapping, so B should be changed to avoid a duplicate correct answer.
+The passage says that most of the paper Americans use ends up in landfills, making paper waste an environmental problem. C adds the condition “if not recycled” and is the more precise statement. The original B repeated nearly the same claim, so it has been changed to a statement the passage does not support.
 
 FIXED: Option B was changed from “Much of the paper produced is dumped into landfills” to “Much of the paper produced is recycled.” The original B and C substantially overlapped; C is the precise passage-based answer.
 
@@ -1670,11 +1670,11 @@ B. Vegetarianism has become a matter of individual choice in Africa and Asia.
 
 C. Followers of the Ethiopian Coptic church abhor the taking of life on more than 200 days.
 
-D. Enforced vegetarianism is common among eighteen percent of the world's population.
+D. Enforced vegetarianism is common where meat is too expensive for poorer people.
 
 Answer: D
 
-Paragraph 4 says enforced vegetarianism is common in places where meat is too expensive for poorer people. It then gives an estimate of people who consume very little animal protein, but that statistic does not prove that exactly eighteen percent are vegetarians. The printed option D wrongly equates low animal-protein consumption with vegetarianism; it must be repaired to state the passage's actual claim.
+Paragraph 4 says enforced vegetarianism is common in places where meat is too expensive for poorer people. It then gives an estimate of people who consume very little animal protein, but that statistic does not prove that exactly eighteen percent are vegetarians. The repaired D states the passage's actual claim without turning the animal-protein statistic into a count of vegetarians.
 
 FIXED: Option D was changed to “Enforced vegetarianism is common where meat is too expensive for poorer people.” The original incorrectly treated the 18% with low animal-protein intake as 18% vegetarians.
 
@@ -1836,11 +1836,11 @@ B. People in the West or in Europe want a great variety of food.
 
 C. There is no need for a great variety of food in the West or in Europe.
 
-D. People in the West or in Europe buy a great variety of food.
+D. People in the West or in Europe can buy a great variety of food.
 
 Answer: D
 
-The head sentence says a wide variety of food is available for people to buy if they choose. It does not say that people actually buy all that variety, nor does it claim there is no food shortage. The closest accurate restatement is that people can buy a great variety of food; the printed D says they do buy it, which changes availability into an assertion about actual behaviour.
+The head sentence says a wide variety of food is available for people to buy if they choose. It does not say that people actually buy all that variety, nor does it claim there is no food shortage. The repaired D preserves availability by saying people can buy a great variety of food.
 
 FIXED: Option D was changed from “People ... buy a great variety of food” to “People ... can buy a great variety of food.” The head sentence states availability, not that people actually purchase the food.
 
