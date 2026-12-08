@@ -21,7 +21,7 @@ First read urgent-task/SOLVE_PROMPT.md in the repo and follow its Rules exactly.
 4. Solve every question yourself. Never trust any answer key, tick, mark or highlight on the paper.
 5. Push the file once, when the part is complete. Push early with status: partial only if your session may run out, and at most once.
 6. Write only your own part file. Never edit any other file, and never delete, move or rename anything.
-7. At the end, reply in a few lines: the file pushed, the question range, and every FLAG with its question number. Nothing else.
+7. At the end, reply in a few lines: the file pushed, the question range, every FIXED question number with what changed in a few words, and every FLAG with its question number. Nothing else.
 
 If you cannot read the repo or push to it, tell me immediately and give the file in a code block with its full path. Do not claim a push that did not happen.
 ```
@@ -38,7 +38,7 @@ The reader is usually someone who just got it wrong or guessed. They do not need
 
 ### 2. Output format
 
-The file is the exam as printed plus solutions. It is later exported to Word exactly as written, so it holds nothing that is not on the paper except the answers, explanations and notes.
+The file is the exam as printed plus solutions. It is later exported to Word exactly as written, so it holds nothing that is not on the paper except the answers, explanations, notes and the repairs described in section 6.
 
 ```
 status: complete (Q1-Q50)
@@ -60,7 +60,7 @@ Answer: C
 
 Copying the question:
 
-- Same wording, numbering, order, choice labels and instructions as the paper. Do not fix typos or mistakes, do not reword or shorten.
+- Same wording, numbering, order, choice labels and instructions as the paper. Do not reword or shorten, and leave harmless typos as printed. The only changes allowed are the repairs in section 6, each marked with a FIXED line.
 - Each choice on its own line, with a blank line between choices.
 - Drop answer keys, ticks, marks and highlights, and drop watermarks, adverts, booklet headers repeated on every page, footers and page numbers.
 - Section titles, directions and passages that sit between questions go in a `## SECTION` block, placed above the first question they belong to. The exam's own header and general directions go at the top of part 1, as plain lines.
@@ -119,23 +119,51 @@ Write like a calm, good teacher talking to one student, not like a template.
 ### 5. Accuracy comes before style
 
 1. Solve each question from the question itself, never by guessing from the options. Finish the working, then pick the option that matches.
-2. Recheck every calculation a second way or step by step: units, powers of ten, signs, rounding. If your result does not exactly match any option, recheck before taking the nearest.
+2. Recheck every calculation a second way or step by step: units, powers of ten, signs, rounding. If your result does not exactly match any option, recheck before taking the nearest. If it still matches none, the question is broken: handle it by section 6.
 3. The syllabus is the Ethiopian grade 11 and 12 curriculum. If a question can be answered at a deeper level, answer at the grade 12 level. Use the constants and values the paper itself gives (for example $g = 10\ \text{m/s}^2$).
 4. For facts, answer only from what you know with confidence. If unsure, do not invent; use a FLAG.
-5. Look at every figure in the attached paper before answering. If you cannot see it, use `FLAG: image not visible`.
+5. Look at every figure in the attached paper before answering. If you cannot see it, use `FLAG: image not visible`. If the question refers to a figure that is not on the paper, use `FLAG: image missing`.
 6. If the paper shows an answer key and it differs from your result, recheck. If you still disagree, keep your answer and add the line `FLAG: answer key disagrees (paper shows X)` after the explanation.
 
-### 6. Flags
+### 6. Repair or flag
 
-If a question is broken or you are not sure, still write its block, with the question copied as printed, but replace the answer and explanation with:
+When something is wrong with a question, the size of the break decides what to do. Small breaks are repaired by you, so the exam keeps a correct answer to learn from. Big breaks are flagged and left for a human, because guessing would invent content.
+
+**Repair it yourself (small breaks).** The question, its figure and all its choices are present, and one thing is off:
+
+- No printed option equals the correct result. The paper has a typo in an option or a slipped value, and the right answer is not among the choices.
+- Two printed options are both correct.
+- One symbol or number in the question itself is a plain slip that makes it unanswerable, and only one reading is obvious (for example a stray negation in the conclusion of a logic argument).
+
+Make the smallest change that leaves exactly one correct option:
+
+1. When no option is correct, replace the wrong option nearest to the correct result with the correct result, written in the same form as the other options (same unit, same style, same notation). If the paper's own wording shows which option was meant (for example one option is the correct one with a single digit or sign changed), correct that option.
+2. When two options are correct, change one of them into a wrong value of the same form. Keep the one that a tick or key on the paper supports, or the first one if there is none.
+3. Change the question itself only for a plain slip (the third item above), never to make it fit an option you like. If more than one reading is possible, repair an option instead.
+
+Then write the question in its repaired form, solve the repaired question, and after the explanation add one line, with a blank line before it:
 
 ```
-FLAG: <one of: no correct option / two correct options / data missing / image not visible / text unreadable / unsure of fact>
-
-Note: <one to three sentences saying exactly what is wrong and, if you have a best answer, what it would be and why>
+FIXED: <what was printed, what it is now, in one or two sentences>
 ```
 
-A flagged question is far better than a confident wrong one. A human reviews flags.
+The FIXED line is not part of the explanation. It is left out of the Word export, and it lets a reviewer see and undo the change. Never repair by looking at an answer key; a repair makes the question consistent and nothing more.
+
+**Flag it (big breaks).** Do not repair these. Copy what is there, write the block with the flag in place of the answer and explanation, and move on:
+
+- A whole question is missing (a gap in the numbering), or its text is cut off so it cannot be understood.
+- Whole choices are missing: the paper shows no choices, or fewer than the others, or a choice is cut off by the page.
+- A figure, graph, map, table or passage is missing or cannot be seen, or the question refers to one that is not on the paper.
+- Data the solution needs is missing and cannot be worked out.
+- The text is unreadable, or the question needs a fact you are not sure of.
+
+```
+FLAG: <one of: question missing / choices missing / image missing / image not visible / data missing / text unreadable / unsure of fact>
+
+Note: <one to three sentences saying exactly what is missing or wrong and, if you can see a likely answer, what it would be and why>
+```
+
+When in doubt between the two, ask whether everything needed to solve the question is on the page. If yes, repair it. If no, flag it. A flagged question is far better than an invented one, and a needless flag costs the reviewer time, so do not flag what you can safely repair.
 
 ### 7. Examples of the standard
 
@@ -261,19 +289,26 @@ The answer is D because Lenz's law says the induced current opposes the change i
 
 This never explains why, teaches nothing a student can reuse, and spends most of its words on options.
 
+A repaired question (no printed option was correct), shown after its explanation:
+
+````
+FIXED: Option B was printed as $\frac{(x-5)^2}{9} - \frac{(y-1)^2}{16} = 1$ and no option matched the result. The centre in B was changed to $x = 3$.
+````
+
 ### 8. Before saving
 
 1. Does every answer letter exist among the question's choices?
-2. Is every question copied exactly as printed, under its `## Q` number, with directions and passages in `## SECTION` blocks and every figure as `[IMAGE: Qn pP]`?
+2. Is every question copied exactly as printed (apart from repairs), under its `## Q` number, with directions and passages in `## SECTION` blocks and every figure as `[IMAGE: Qn pP]`?
 3. Does every calculation show its middle lines, with a unit in the result, and has it been checked a second way?
 4. Does each explanation open with the underlying idea, then solve the core, without walking through the options?
 5. For multi-step calculations, does the teach section explain the principle, what the formula means and when it holds, and the plan, before the numbers start?
 6. Is the explanation as long as understanding requires, with nothing cut short and nothing padded?
 7. Do consecutive explanations read differently, with no repeated openings or closings?
 8. Any banned word, label, emoji or closing recap?
-9. Is every doubtful or broken question flagged instead of forced?
-10. Does the file start with a correct status line, with no other title line?
+9. Is every big break (missing question, choices or figure) flagged, and every small break (no correct option, two correct options, a plain slip) repaired instead of forced or flagged?
+10. Does every repaired question carry a FIXED line saying what was printed and what it is now?
+11. Does the file start with a correct status line, with no other title line?
 
 ### 9. Second pass (when asked)
 
-A different agent re-solves the questions from scratch without seeing the first solution and writes only `Q#: letter` lines, then compares them with the solved file. Every mismatch goes to the user by chunk and question number. Calculation subjects (physics, chemistry, mathematics) are checked first.
+A different agent re-solves the questions from scratch without seeing the first solution and writes only `Q#: letter` lines, then compares them with the solved file. Every mismatch goes to the user by chunk and question number. Calculation subjects (physics, chemistry, mathematics) are checked first. Questions with a FIXED line are checked first within each chunk.

@@ -13,6 +13,12 @@ Goal: 5,000+ questions solved and exported fast, with the least quota and the fe
 - One part (40-60 questions) is sized for one free-usage session.
 - Exams already solved in 5 parts stay as they are. Do not merge or redo them; the export script reads any number of parts.
 
+## Repair or flag
+
+- Small breaks are repaired by the solver, so every saved question has a correct answer: no printed option is correct, two options are correct, or a plain one-symbol slip in the question. The repaired question is solved, and a `FIXED:` line after the explanation records what was printed and what it became. The Word export leaves FIXED lines out.
+- Big breaks are flagged for a human and never repaired: a missing question, missing choices, a missing or unseen figure, or a question that refers to a figure or passage that is not there.
+- The full rules are in `SOLVE_PROMPT.md`, section 6.
+
 ## GitHub safety
 
 - Commit straight to `main`. No branches, no pull requests.

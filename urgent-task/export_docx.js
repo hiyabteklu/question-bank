@@ -1,6 +1,7 @@
 // Usage: node export_docx.js <md_dir> <img_dir> <out.docx>
 // md_dir: solved part-*.md files. img_dir: cropped figures named q9.png, q9-2.png (2nd figure), q9A.png (option A figure).
 // Output is the clean exam: printed header/directions, numbered questions, options, answer, explanation, figures. Nothing else.
+// FIXED and FLAG lines are review notes for the repo and are left out of the Word file.
 const fs = require('fs');
 const path = require('path');
 const { Document, Packer, Paragraph, TextRun, ImageRun, AlignmentType, Table, TableRow, TableCell,
@@ -95,7 +96,7 @@ for (const file of parts) {
       continue;
     }
     if ((m = blk.match(/^Answer: ([A-F])\s*$/))) { out.push(P([new TextRun({ text: `Answer: ${m[1]}`, bold: true })], { spacing: { before: 120, after: 80 } })); continue; }
-    if (/^FLAG:/.test(blk)) continue;
+    if (/^(FLAG|FIXED):/.test(blk)) continue;
     if ((m = blk.match(/^Note: ([\s\S]*)$/))) { out.push(P([new TextRun({ text: 'Note: ', bold: true }), ...inline(m[1].replace(/\n/g, ' '))], { spacing: { before: 120, after: 100 } })); continue; }
     blk.split('\n').forEach((line, li) => {
       if (inHeader) { out.push(P(inline(line, { bold: true }), { alignment: AlignmentType.CENTER, spacing: { after: 40 } })); return; }

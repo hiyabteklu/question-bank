@@ -21,4 +21,4 @@ Never push anything to the repo in this task.
 
 ## What the script outputs
 
-The exam as printed, followed by the solutions inline: exam header and directions, section directions and passages, questions numbered `1.`, `2.`, ..., choices, figures, `Answer: X`, the explanation, and `Note:` for flagged questions. It drops status lines, part titles, [UNCLEAR] notes, FLAG lines and image descriptions. Figures have no captions.
+The exam as printed, followed by the solutions inline: exam header and directions, section directions and passages, questions numbered `1.`, `2.`, ..., choices, figures, `Answer: X`, the explanation, and `Note:` for flagged questions. It drops status lines, part titles, [UNCLEAR] notes, FIXED lines, FLAG lines and image descriptions. Figures have no captions. A repaired question appears in its repaired form with no mark in the Word file; the FIXED line stays in the repo for review.
