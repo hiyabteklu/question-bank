@@ -85,6 +85,7 @@ How did the Neolithic Revolution change the life of human beings?
 A. By making them food producers
 
 B. By introducing market centers
+
 C. By producing refined stone tools
 
 D. By making them to be hunter-gatherer
