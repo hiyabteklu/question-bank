@@ -1,4 +1,4 @@
-status: complete (Q23-Q42)
+status: complete (Q23-Q40)
 
 # EUEE 2016 social SAT, part 02
 
