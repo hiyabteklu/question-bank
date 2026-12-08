@@ -296,7 +296,7 @@ $$A = x\,y = x(40 - x) = -x^2 + 40x.$$
 
 This is option A. It is a downward-opening parabola, which makes sense for a farm: the area is positive only for $0 < x < 40$, and it is zero when the width is zero or when the width is 40 and the length has shrunk to zero.
 
-Option B has the opposite sign, which would give a negative area for every possible width. Option C is exactly double the area, and it arises if the whole perimeter is used in place of half of it.
+Option B has the opposite sign, which would give a negative area for every possible width. Option C is exactly double the correct area, which is what we get by doubling the product $xy$ along with the perimeter.
 
 ## Q44
 
@@ -642,7 +642,7 @@ Answer: C
 
 A pair $(x, y)$ belongs to the solution set only if it satisfies both inequalities at once. The first inequality says that the number $ax + by$ is at least c, and the second says that the same number is at most c. A number that is both at least c and at most c can only be equal to c.
 
-So the system holds exactly when $ax + by = c$, which is the line described in option C. Each of options A and B describes a half-plane that satisfies only one of the two inequalities, and D describes the points that satisfy neither, since $ax + by \ne c$ would break both.
+So the system holds exactly when $ax + by = c$, which is the line described in option C. Option A describes a half-plane that satisfies the first inequality only, and option B a half-plane that satisfies the second only. Option D is every point off the line, and each such point breaks one of the two inequalities, because a number different from c is either below c or above c.
 
 ## Q59
 
@@ -668,7 +668,7 @@ $$S - \frac{3}{5}S = 4600 \quad\Rightarrow\quad \frac{2}{5}S = 4600 \quad\Righta
 
 Check: clothing is $\frac{1}{5}(11500) = 2300$, bills are $\frac{2}{5}(11500) = 4600$, and transport is 100, which totals 7,000. Taking this from 11,500 leaves 4,500, as stated.
 
-A common slip is to forget the 100 Birr, or to subtract only 4,500 and not both fixed amounts, which gives a value near the other options.
+The 100 Birr cannot be left out. Without it the equation would give 11,250, which matches no option, so the transport cost has to be part of the calculation.
 
 ## Q60
 
@@ -690,4 +690,4 @@ $$\frac{h}{18} = \frac{16}{12} \quad\Rightarrow\quad h = \frac{16 \times 18}{12}
 
 The second building, 24 m tall, is taller than the first, which is 16 m, and the question asks for the taller one, so the answer is 24. It also makes sense that the building with the longer shadow is the taller one.
 
-Option A, 32, comes from adding or doubling instead of using the ratio, and 36 is double the shadow length, which ignores the proportion.
+Option A, 32, comes from doubling the first height instead of using the ratio, and 36 is double the shadow length, which ignores the proportion.
