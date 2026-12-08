@@ -377,15 +377,23 @@ What is the equation of the hyperbola with foci $F_1 = (-2, 1)$, $F_2 = (8, 1)$ 
 
 A. $\frac{(x-3)^2}{25} - \frac{(y-1)^2}{15} = 1$
 
-B. $\frac{(x-5)^2}{9} - \frac{(y-1)^2}{16} = 1$
+B. $\frac{(x-3)^2}{9} - \frac{(y-1)^2}{16} = 1$
 
 C. $\frac{(x-3)^2}{16} - \frac{(y-1)^2}{25} = 1$
 
 D. $\frac{(y+1)^2}{16} - \frac{(x-3)^2}{9} = 1$
 
-FLAG: no correct option
+Answer: B
 
-Note: The centre is the midpoint of the foci, $(3, 1)$, and $c = 5$. The conjugate axis has length $2b = 8$, so $b = 4$ and $a^2 = c^2 - b^2 = 9$, giving $\frac{(x-3)^2}{9} - \frac{(y-1)^2}{16} = 1$. This is not listed: B has the right denominators but the centre $x = 5$ instead of $x = 3$.
+A hyperbola has a centre, a transverse axis that the two foci lie on, and a conjugate axis at right angles to it. With $a$ the semi-axis along the transverse axis, $b$ the semi-axis along the conjugate axis and $c$ the distance from the centre to a focus, the three are tied by $c^2 = a^2 + b^2$. For an ellipse the relation is $a^2 = b^2 + c^2$, and mixing the two up is the usual error.
+
+Both foci have y-coordinate 1, so the transverse axis is horizontal and the equation has the form $\frac{(x-h)^2}{a^2} - \frac{(y-k)^2}{b^2} = 1$. The centre is the midpoint of the foci, $\left(\frac{-2 + 8}{2}, 1\right) = (3, 1)$, and $c$ is half the distance between them: $c = \frac{10}{2} = 5$. The conjugate axis has length $2b = 8$, so $b = 4$. Then
+
+$$a^2 = c^2 - b^2 = 25 - 16 = 9$$
+
+and the equation is $\frac{(x-3)^2}{9} - \frac{(y-1)^2}{16} = 1$.
+
+FIXED: No printed option was correct, because option B had the centre at $x = 5$ ($\frac{(x-5)^2}{9} - \frac{(y-1)^2}{16} = 1$). The centre in B was changed to $x = 3$.
 
 ## Q19
 

@@ -110,15 +110,23 @@ If the $6^{\text{th}}$ and the $11^{\text{th}}$ term of an arithmetic sequence a
 
 A. 846
 
-B. 2635
+B. 3565
 
 C. 724
 
 D. 2145
 
-FLAG: no correct option
+Answer: B
 
-Note: From $a_{11} - a_6 = 5d = 40$ we get $d = 8$, and $a_1 = 35 - 5(8) = -5$. Then $S_{31} = \frac{31}{2}\left(2a_1 + 30d\right) = \frac{31}{2}(-10 + 240) = 3565$, which is not among the options.
+In an arithmetic sequence each term is the one before plus a fixed difference $d$, so $a_n = a_1 + (n-1)d$, and the sum of the first $n$ terms is the number of terms times the average of the first and last: $S_n = \frac{n}{2}(a_1 + a_n)$.
+
+The 6th and 11th terms are five steps apart, so $5d = 75 - 35 = 40$ and $d = 8$. Going back five steps from the 6th term gives $a_1 = 35 - 5(8) = -5$. The 31st term is $a_{31} = -5 + 30(8) = 235$. Then
+
+$$S_{31} = \frac{31}{2}(-5 + 235) = 31 \times 115 = 3565$$
+
+For an odd number of terms there is a shortcut: the sum is the number of terms times the middle term. The middle one here is $a_{16} = 75 + 5(8) = 115$, and $31 \times 115 = 3565$ again.
+
+FIXED: No printed option equalled the sum 3565, because option B was printed as 2635. B, the option nearest to the correct value, was changed to 3565.
 
 ## Q40
 
@@ -486,13 +494,19 @@ A. $p \Rightarrow q, \neg r \land q \vdash p \lor r$
 
 B. $p \Rightarrow q, q, r \Rightarrow p \vdash r$
 
-C. $p, p \Rightarrow q, r \lor \neg q \vdash p \land \neg r$
+C. $p, p \Rightarrow q, r \lor \neg q \vdash p \land r$
 
 D. $p \lor q, p \Rightarrow q \vdash \neg q$
 
-FLAG: no correct option
+Answer: C
 
-Note: An argument is valid only if no assignment makes all premises true and the conclusion false. A fails at $p = F, q = T, r = F$. B fails at $p = F, q = T, r = F$, since it affirms the consequent. D fails at $p = T, q = T$. C has $p$, $q$ and then $r$ forced true by $r \lor \neg q$, so its conclusion $p \land \neg r$ is false whenever the premises hold; C would be valid with the conclusion $p \land r$.
+An argument is valid when its conclusion is true in every case where all the premises are true. A single case with true premises and a false conclusion breaks it, so look at what the premises force.
+
+In C the premise $p$ is true, and together with $p \Rightarrow q$ this forces $q$ to be true. In $r \lor \neg q$ the part $\neg q$ is then false, so for the disjunction to be true $r$ must be true. With $p$ and $r$ both true, the conclusion $p \land r$ holds in every case, and the argument is valid.
+
+The others have counterexamples. B affirms the consequent: with $p$ false, $q$ true and $r$ false, all three premises hold and $r$ is false. In D, with $p$ and $q$ both true, both premises hold but $\neg q$ is false.
+
+FIXED: No printed argument was valid, because the conclusion of C was printed as $p \land \neg r$, which does not follow from its premises. The conclusion of C was changed to $p \land r$.
 
 ## Q59
 
