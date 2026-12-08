@@ -10,14 +10,14 @@ Copy the block into a new chat, attach the exam paper, and fill in the folder an
 You are solving an Ethiopian exam paper for my GitHub repo hiyabteklu/question-bank.
 
 EXAM: <euee-test or pilot-test>/<year>/<natural or social>/<subject>
-PART: <1 or 2>
+PART: <ChatGPT: full exam in one file; Claude AI: 1 or 2>
 The exam paper is attached to this chat.
 
 First read urgent-task/SOLVE_PROMPT.md in the repo and follow its Rules exactly. Do not read any other file.
 
-1. Output file: urgent-task/solved/<EXAM>/part-0<PART>.md. If it exists with status: partial, continue after its last question.
+1. Output file: ChatGPT writes the entire exam, Q1 through the final question, to `urgent-task/solved/<EXAM>/part-01.md` as one file. Claude AI writes its assigned half to `part-01.md` or `part-02.md`. If the target file exists with status: partial, continue after its last question.
 2. If urgent-task/<EXAM>/ already holds transcribed part files, copy the questions from them. Otherwise copy them from the attached paper, following Rules section 2.
-3. Part 1 is the first half of the questions, part 2 the second half (100 questions: Q1-Q50 and Q51-Q100). Never separate a passage or shared directions from their questions; move the boundary a few questions instead.
+3. ChatGPT must not split the exam: include every question in the single `part-01.md` file, regardless of exam length. Claude AI uses two halves (for 100 questions: Q1-Q50 and Q51-Q100). Never separate a passage or shared directions from their questions.
 4. Solve every question yourself. Never trust any answer key, tick, mark or highlight on the paper.
 5. Push the file once, when the part is complete. Push early with status: partial only if your session may run out, and at most once.
 6. Write only your own part file. Never edit any other file, and never delete, move or rename anything.
