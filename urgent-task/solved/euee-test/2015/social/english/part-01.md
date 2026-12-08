@@ -1148,9 +1148,9 @@ C. until
 
 D. otherwise
 
-Answer: B
+Answer: A
 
-The consequence (repeating the course) will happen if the condition (working harder) is not met. “Unless” means “if not”, but the sentence's intended warning is “if you work harder” would reverse the meaning; see repair note below.
+“Unless” means “if ... not.” The sentence warns that repeating the course will happen if the student does not work harder. The final clause about the two unsatisfactory test scores explains why the warning is being given.
 
 ## Q65
 
