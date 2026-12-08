@@ -24,8 +24,6 @@ DO NOT TURN THIS PAGE UNTIL YOU ARE TOLD TO DO SO.
 
 DIRECTION: - EACH OF THE FOLLOWING QUESTIONS IS FOLLOWED BY FOUR POSSIBLE ALTERNATIVES. READ EACH QUESTION CAREFULLY AND BLACKEN THE LETTER OF YOUR CHOICE ON THE ANSWER SHEET PROVIDED.
 
-
-
 ## Q1
 
 In cardinal utility analysis, the Law of Diminishing Marginal Utility suggests that when a consumer continues to consume additional units of a good while keeping other goods constant, the marginal utility of the good will:
@@ -40,7 +38,9 @@ D. Decline with each successive unit consumed
 
 Answer: D
 
-Marginal utility is the extra satisfaction from one more unit. The law of diminishing marginal utility says that, with other things unchanged, each successive unit generally adds less satisfaction than the previous one.
+Total utility is the overall satisfaction a consumer gets from all units of a good, while marginal utility ($MU$) is the extra satisfaction added by consuming one more unit. Think of drinking glasses of water when you are thirsty: the first glass brings huge relief, the second glass is still pleasant but adds less satisfaction than the first, and the third adds even less. Provided tastes and the consumption of other goods stay fixed, each successive unit satisfies a less urgent want, so marginal utility declines as consumption continues.
+
+Watch the trap in option C: marginal utility does not turn negative right after the first unit. It remains positive while total utility is still rising, hits zero only at the saturation point where total utility peaks, and becomes negative only if the consumer is forced to keep consuming past full satisfaction.
 
 ## Q2
 
@@ -56,7 +56,9 @@ D. A diagram explaining how firms maximize profit
 
 Answer: C
 
-A demand curve shows the quantity consumers are willing and able to buy at each price during a given period, holding other determinants constant. Price is placed on the vertical axis and quantity on the horizontal axis; the curve usually slopes downward.
+Demand in microeconomics is the relationship between the price of a good and the quantity of that good buyers are willing and able to purchase during a given period, holding all other influences (such as income, tastes and prices of related goods) constant. When we plot price on the vertical axis and quantity demanded on the horizontal axis, the resulting line or curve is the demand curve, which normally slopes downward from left to right because a lower price encourages buyers to purchase more.
+
+A curve showing production efficiency is the production possibilities frontier (PPF), and a curve relating income to consumption is an Engel curve or a macroeconomic consumption function.
 
 ## Q3
 
@@ -72,7 +74,9 @@ D. The demand curve is vertical.
 
 Answer: B
 
-Perfectly elastic demand means buyers will purchase any quantity at one particular price, but none at a slightly higher price. The demand curve is horizontal and its price elasticity is infinite, not zero.
+Price elasticity of demand measures how sensitive the quantity demanded is to a change in price. At the extreme where demand is perfectly elastic ($|E_d| = \infty$), buyers are infinitely responsive to the slightest price increase: at the prevailing market price, consumers are willing to buy any quantity available, so the demand curve is a horizontal line at that price. If a seller raises the price even slightly above that level, quantity demanded drops immediately to zero because buyers switch completely to identical alternatives.
+
+Choices C and D describe the opposite extreme—perfectly inelastic demand ($E_d = 0$)—where the demand curve is vertical and quantity demanded stays the same regardless of price.
 
 ## Q4
 
@@ -88,7 +92,9 @@ D. Fixed costs will begin to decrease.
 
 Answer: A
 
-With at least one input fixed, adding more of a variable input eventually causes each additional unit to add less output. Total product may still rise, but at a decreasing rate.
+In the short run, at least one input (such as factory floor space or farmland) is fixed while other inputs (such as labor) can be varied. When the first few workers are added to the fixed land or machinery, teamwork and specialization may initially make marginal product—the extra output contributed by one more worker—rise. Eventually, however, the fixed input becomes crowded: too many workers share the same tools and space, so each additional worker adds less extra output than the worker before. That inevitable decline in marginal product is the Law of Diminishing Marginal Returns.
+
+While marginal product is still positive, total product continues to rise, but at a decreasing rate rather than an increasing rate. Fixed costs, by definition, do not change as output or variable inputs change.
 
 ## Q5
 
@@ -104,7 +110,13 @@ D. Marginal cost is at its minimum.
 
 Answer: D
 
-When the variable input has a constant price, marginal cost is inversely related to marginal product. The greatest extra output per unit of input therefore corresponds to the lowest extra cost per unit of output.
+In the short run, when a firm hires a variable input like labor ($L$) at a constant wage rate $w$, the cost of producing an extra unit of output ($MC$) is inversely proportional to the extra output produced by an extra unit of labor ($MP_L$):
+
+$$MC = \frac{\Delta TC}{\Delta Q} = \frac{w \cdot \Delta L}{\Delta Q} = \frac{w}{MP_L}$$
+
+Because $MP_L$ sits in the denominator while $w$ is constant, the marginal cost curve is the upside-down mirror image of the marginal product curve. While marginal product is rising, each new worker adds more output for the same wage, so the cost of an extra unit of output falls. At the exact point where marginal product reaches its highest peak, marginal cost reaches its lowest point (its minimum), and once diminishing returns set in and $MP_L$ begins to fall, $MC$ turns upward.
+
+Note that marginal cost equals average cost at the minimum of the average cost curve, not at the minimum of marginal cost.
 
 ## Q6
 
@@ -120,7 +132,9 @@ D. The firm's demand is upward-sloping, and market demand is horizontal.
 
 Answer: C
 
-Market demand combines all buyers' demand and normally slopes downward. A single perfectly competitive firm cannot influence the market price, so it can sell its output at that price and faces a horizontal demand curve.
+In a perfectly competitive industry, there are thousands of small firms selling an identical product, such as wheat or teff of a given grade. Across the entire market, the Law of Demand still holds: for all consumers combined to buy more wheat, the market price must be lower, so the industry's market demand curve slopes downward.
+
+A single farmer, however, produces such a tiny drop in the ocean of total market supply that changing his or her own output has no effect on the market price. Because the individual firm is a price-taker that can sell as much as it wants at the going market price $P^*$—and nothing at all above $P^*$—the demand curve facing that single firm is a horizontal (perfectly elastic) line at the market price.
 
 ## Q7
 
@@ -136,7 +150,9 @@ D. Government regulates prices
 
 Answer: B
 
-A monopolistically competitive firm has many rivals selling close substitutes. Customers can switch when its price rises, making its demand more elastic and its demand curve flatter than a monopoly's.
+Both a pure monopolist and a monopolistically competitive firm face downward-sloping demand curves because each sells a distinct product and has some control over its price. The difference lies in the availability of substitutes. A pure monopolist is the sole seller of a good with no close substitutes, so when it raises its price, buyers have nowhere else to turn and its demand is relatively inelastic (steep).
+
+A monopolistically competitive firm—such as a local restaurant, soap brand or clothing shop—competes against many rivals selling differentiated products that are close substitutes for its own. If one firm raises its price, many customers switch to competing brands, making the firm's demand much more price-elastic and therefore giving it a flatter demand curve than a monopoly.
 
 ## Q8
 
@@ -152,7 +168,9 @@ D. Microloan organizations.
 
 Answer: A
 
-Pawn shops, payday lenders and microloan organizations provide non-bank financial services. The Central Bank of Ethiopia is the monetary authority and regulator, not a non-banking financial institution.
+Non-banking financial institutions (NBFIs) are organizations that provide financial services—such as small loans, credit against pledged personal items, insurance or micro-credit—without holding a full commercial banking license or accepting standard demand deposits. Pawn shops, payday lenders and microloan organizations all fall into this non-bank category.
+
+The central bank of the country (the National Bank of Ethiopia) is the state's apex monetary authority that issues currency, manages foreign reserves, regulates commercial banks and conducts national monetary policy—not a non-banking financial intermediary.
 
 ## Q9
 
@@ -168,7 +186,9 @@ D. Commercial Bank of Ethiopia
 
 Answer: C
 
-The National Bank of Ethiopia is the central bank and is responsible for monetary policy and financial-sector regulation. Commercial banks implement banking services rather than formulate national monetary policy.
+In every country, national economic policy is split between two arms: fiscal policy (taxation and government budgeting), which is run by the Ministry of Finance, and monetary policy (controlling the money supply, interest rates, credit conditions and exchange rates), which is the responsibility of the nation's central bank. In Ethiopia, the central bank is the National Bank of Ethiopia (NBE), which formulates and implements the monetary policy framework to maintain price and exchange-rate stability.
+
+The Commercial Bank of Ethiopia and the Development Bank of Ethiopia are banking institutions that operate under the regulations set by the National Bank of Ethiopia.
 
 ## Q10
 
@@ -184,7 +204,9 @@ D. They use loans primarily for immediate food and clothing
 
 Answer: B
 
-Microfinance targets economically active poor people who can use finance in income-generating activities but lack access to conventional bank services. Entrepreneurial ability and an economic opportunity make a small loan productive.
+Traditional commercial banks require formal land titles, buildings or high-value physical assets as collateral before granting a loan, which shuts out low-income households. Micro-finance institutions (MFIs) were created to bridge this gap by serving the "economically active poor"—low-income individuals who lack physical collateral and are excluded from commercial banks, yet possess practical business or farming skills and viable income-generating opportunities (such as petty trade, crafts, poultry or small-scale farming). A small working-capital loan enables them to turn those skills into self-sustaining income.
+
+People who face extreme destitution and need funds solely for immediate survival food and clothing require direct social safety-net grants rather than interest-bearing business loans.
 
 ## Q11
 
@@ -200,7 +222,7 @@ D. Requirement of a high minimum investment threshold for all participants.
 
 Answer: A
 
-Iqqub is an informal rotating savings association. Members contribute regularly and receive the pooled amount in turn; trust and established social ties replace the formal administration and procedures of a bank.
+An *Iqqub* is a traditional Ethiopian rotating savings and credit association (ROSCA) in which a group of neighbors, coworkers or fellow traders contribute a fixed sum of money weekly or monthly into a common pot, and one member takes the entire pooled sum in each round until everyone has had a turn. Unlike formal commercial banks—which require legal paperwork, salaried staff, branch offices, collateral checks and National Bank oversight—an *Iqqub* operates informally through mutual trust and pre-existing social ties among members, keeping administrative overhead and transaction costs close to zero.
 
 ## Q12
 
@@ -216,7 +238,9 @@ D. Cyclical inflation
 
 Answer: B
 
-Cost-push inflation begins when production costs such as wages, fuel or raw materials rise. Producers may pass those costs on through higher prices; demand-pull inflation instead begins with excessive aggregate demand.
+Economists classify inflation by what sets the general price rise in motion. When aggregate spending by households, firms and the government grows faster than the economy's productive capacity ("too much money chasing too few goods"), prices are pulled up from the buyer side, which is demand-pull inflation.
+
+When the price of key production inputs—such as wages, imported crude oil, fertilizer, raw materials or electricity—rises sharply, firms face higher costs per unit of output. To protect their profit margins and stay in business, producers pass those higher expenses on to buyers by raising the selling prices of their goods, shifting the short-run aggregate supply curve upward/leftward. Inflation driven from the supply side by rising production expenses is called cost-push inflation.
 
 ## Q13
 
@@ -232,7 +256,7 @@ D. The achievement of full employment without inflation.
 
 Answer: C
 
-An overheated economy is operating beyond a sustainable pace, often with strong demand, capacity pressure and rising prices. Monetary authorities may tighten policy and firms may become cautious, potentially slowing activity toward recession.
+Over the course of the business cycle, a prolonged economic expansion can push aggregate demand beyond what the economy's labor and capital can sustainably supply. When an economy becomes "over-heated", factories run at full capacity, labor shortages drive up wages, bottlenecks appear, and inflation accelerates rapidly while asset bubbles may form. Seeing these warning signs, the central bank typically tightens monetary policy (raising interest rates and curbing credit) to cool inflation, and businesses grow cautious about over-expanding—actions that slow spending and often mark the turning point at the peak of the boom just before a downturn or recession begins.
 
 ## Q14
 
@@ -248,7 +272,7 @@ D. By lowering the cost of living and easing pressure on industrial wages.
 
 Answer: D
 
-More productive agriculture can increase food supply and lower food costs. Since food is a major living expense, this can reduce pressure for higher industrial money wages and help keep manufacturing costs down.
+Sectoral linkages describe how growth in one sector of the economy supports another. Agriculture supports manufacturing through two classic forward linkages: supplying raw materials (such as cotton, hides, oilseeds and sugarcane) to agro-processing factories, and supplying food ("wage goods") to urban workers. In a developing economy like Ethiopia, urban factory workers spend a large share of their household income on basic food staples. When higher agricultural productivity makes food abundant and affordable, the urban cost of living stays low; workers can maintain a decent standard of living without firms having to pay high nominal money wages, keeping domestic manufacturing labor costs competitive.
 
 ## Q15
 
@@ -264,7 +288,7 @@ D. Commercial state farms
 
 Answer: A
 
-Crop production is the largest component of Ethiopia's agricultural output. It includes cereals, pulses, oilseeds and other cultivated crops; livestock is important but contributes a smaller share.
+Ethiopia's agricultural sector is divided into three main sub-sectors: crop production, animal husbandry (livestock), and forestry and fishery. Within this structure, crop production—dominated by smallholder farmers growing cereals (teff, maize, wheat, barley and sorghum), pulses, oilseeds, coffee and root crops—accounts for the largest share of agricultural value added (roughly two-thirds of agricultural GDP), followed by livestock in second place and forestry in third.
 
 ## Q16
 
@@ -280,7 +304,7 @@ D. The physical location of the business
 
 Answer: C
 
-The amount of capital required is an internal consideration because it reflects the business's own financial needs and capacity. External factors arise from the legal, social and economic environment.
+When an entrepreneur decides whether to form a sole proprietorship, a partnership or a share company (corporation), the decision depends on characteristics intrinsic to the planned enterprise itself, such as the scale of operations, the degree of risk, the need for managerial specialization and the amount of start-up and operating capital required. A small retail kiosk requires little capital and suits a sole proprietorship, whereas building a cement factory requires vast capital that can only be raised by issuing shares in a corporation. Because the amount of capital required stems directly from the internal scale and nature of the business operation, it is a core internal determinant of business organization.
 
 ## Q17
 
@@ -296,7 +320,11 @@ D. The point where total utility is maximized regardless of income.
 
 Answer: A
 
-A consumer maximizes utility by allocating spending so that the marginal utility gained from the last birr is equal across goods. For two goods, the condition is $MU_X/P_X=MU_Y/P_Y$, subject to the budget constraint.
+Under cardinal utility theory, a consumer with a limited income $I$ who buys several goods ($X, Y, Z, \dots$) wants to get the greatest possible total satisfaction from that budget. Suppose the last dollar (or birr) spent on Good $X$ yields more extra satisfaction than the last dollar spent on Good $Y$; the consumer can immediately increase total utility by shifting one dollar from $Y$ to $X$. As the consumer buys more $X$ and less $Y$, the marginal utility of $X$ falls and that of $Y$ rises until no further switch can raise total satisfaction. At that optimum—known as the Law of Equi-Marginal Utility—the marginal utility per unit of money spent is identical across every good purchased:
+
+$$\frac{MU_X}{P_X} = \frac{MU_Y}{P_Y} = \frac{MU_Z}{P_Z}$$
+
+while the consumer's total spending exactly exhausts the available budget.
 
 ## Q18
 
@@ -312,7 +340,9 @@ D. Ordinal theory assumes money has a constant marginal utility.
 
 Answer: B
 
-Cardinal theory treats utility as numerically measurable. Ordinal theory only requires consumers to rank bundles as preferred, less preferred or equally preferred; it does not require an absolute measurement of satisfaction.
+Early cardinal utility economists (such as Alfred Marshall) assumed that satisfaction could be measured in exact numerical units called "utils", just as weight is measured in kilograms. Modern ordinal utility theory (developed by Hicks and Allen using indifference curves) recognized that satisfaction is subjective and cannot be measured on an absolute numerical scale. Instead, ordinal theory notes that to explain consumer choice, we only need a consumer to be able to rank different baskets of goods in order of preference—saying whether bundle $A$ is preferred to bundle $B$, less preferred than $B$, or gives the same level of satisfaction as $B$—without ever assigning a cardinal number of utils to either bundle.
+
+Assumptions such as constant marginal utility of money belong to cardinal theory, not ordinal theory.
 
 ## Q19
 
@@ -328,7 +358,15 @@ D. 12 units
 
 Answer: C
 
-The maximum quantity is the entire budget divided by the price of X: $Q_X=I/P_X=120/15=8$ units. The price of Y is irrelevant when no money is spent on Y.
+A consumer's budget equation for two goods $X$ and $Y$ is:
+
+$$P_X X + P_Y Y = I$$
+
+When the consumer spends the entire budget $I = 120\text{ birr}$ on Good $X$, the quantity of Good $Y$ purchased is $Y = 0$ (this is the horizontal-axis intercept of the budget line). Substituting $P_X = 15$, $Y = 0$ and $I = 120$ gives:
+
+$$15X = 120 \implies X = \frac{120}{15} = 8\text{ units}$$
+
+Notice that $12\text{ units}$ ($120 / 10$) is the trap you get if you divide the income by the price of Good $Y$ instead of the price of Good $X$.
 
 ## Q20
 
@@ -344,7 +382,9 @@ D. The optimum moves to a higher indifference curve, increasing consumption of b
 
 Answer: D
 
-An increase in income shifts the budget line outward while prices stay fixed. Since both goods are normal, the consumer chooses more of each and reaches a higher indifference curve.
+In indifference-curve analysis, the consumer's optimum is the point where the budget line is tangent to the highest reachable indifference curve. When the consumer's money income increases while the prices of both goods $X$ and $Y$ remain unchanged, the slope of the budget line ($-P_X/P_Y$) stays the same, so the budget line makes a parallel shift outward to the right.
+
+A normal good is one whose demand increases when income rises. Because both $X$ and $Y$ are normal goods, the new point of tangency on the outward-shifted budget line lies on a higher indifference curve to the northeast of the original optimum, meaning the consumer buys a larger quantity of both goods and enjoys a higher level of satisfaction.
 
 ## Q21
 
@@ -360,7 +400,17 @@ D. 20 units
 
 Answer: D
 
-A competitive firm maximizes profit where marginal revenue equals marginal cost. Since marginal revenue equals market price, set $5Q+10=110$, giving $5Q=100$ and $Q=20$ units.
+A perfectly competitive firm takes the market price $P$ as given, so its marginal revenue ($MR$) from selling one more unit is simply the market price: $MR = P = 110$. To maximize profit, the firm produces up to the output level where marginal cost equals marginal revenue (price) and marginal cost is rising:
+
+$$MC = P$$
+
+Substituting $MC = 5Q + 10$ and $P = 110$:
+
+$$5Q + 10 = 110$$
+
+$$5Q = 100 \implies Q = 20\text{ units}$$
+
+Since the slope of $MC$ is $+5 > 0$, marginal cost is rising at $Q = 20$, confirming that 20 units is the profit-maximizing output.
 
 ## Q22
 
@@ -376,7 +426,13 @@ D. Because Total Cost is also a straight line.
 
 Answer: C
 
-Total revenue is $TR=P\times Q$. A competitive firm is a price taker, so price is constant for every unit sold. Revenue therefore rises at a constant rate, producing a straight line from the origin.
+Total revenue ($TR$) is the price per unit multiplied by the number of units sold:
+
+$$TR = P \cdot Q$$
+
+When the firm sells zero units ($Q = 0$), its total revenue is zero ($TR = 0$), so the graph starts at the origin. Because a perfectly competitive firm is a small price-taker in a huge market, it sells every unit at the same constant market price $P$. In the equation $TR = P \cdot Q$, a constant $P$ acts as a constant slope ($\Delta TR / \Delta Q = MR = P$), making the graph of $TR$ against $Q$ an upward-sloping straight line passing through the origin.
+
+By contrast, an imperfectly competitive firm (like a monopolist) must lower its price to sell more output, which causes its total revenue curve to bend downward like an arch rather than rise in a straight line.
 
 ## Q23
 
@@ -392,7 +448,9 @@ D. There are more competitors.
 
 Answer: B
 
-A monopolist charging different prices to separate markets sets the higher price where demand is less elastic. Buyers there reduce quantity proportionately less when price rises, assuming resale between markets is prevented.
+Third-degree price discrimination occurs when a firm with market power separates its buyers into distinct groups or sub-markets (such as student versus adult tickets, or peak versus off-peak electricity) that cannot resell the product to one another, and charges a different price in each sub-market. Using the markup relationship between marginal revenue, price and the price elasticity of demand ($MR = P\left(1 - \frac{1}{|E_d|}\right) = MC$), a profit-maximizing monopolist equates marginal revenue across both sub-markets.
+
+In the sub-market where buyers have fewer alternatives and are less sensitive to price—that is, where demand is relatively inelastic (smaller $|E_d|$)—buyers do not cut back their purchases much when the price rises, so the monopolist charges a higher price there. In the sub-market where demand is more elastic, the monopolist charges a lower price to attract price-sensitive buyers.
 
 ## Q24
 
@@ -408,7 +466,9 @@ D. Government regulations strictly forbid branding.
 
 Answer: B
 
-Monopolistic competition has many firms with differentiated products. With so many independent sellers, coordinating and monitoring a common price or output policy is difficult.
+Tacit collusion happens when firms in an industry quietly coordinate to keep prices high and restrict output without signing a formal cartel agreement. Such unspoken coordination is feasible in a tight oligopoly because there are only a handful of dominant firms, making it easy for each firm to watch what its rivals charge and punish price-cutters.
+
+In monopolistic competition, however, the market contains a large number of independent sellers (along with free entry of new firms and differentiated products). When dozens or hundreds of small firms operate independently, they cannot coordinate a common price or detect when one firm secretly cuts its price, making tacit collusion practically impossible.
 
 ## Q25
 
@@ -424,7 +484,11 @@ D. A vertical line.
 
 Answer: A
 
-In the kinked-demand model, a price increase is not matched by rivals, so the firm loses many customers and demand above the current price is relatively elastic. A price cut is matched, so demand below the kink is relatively inelastic.
+This is Paul Sweezy's kinked demand curve model of non-collusive oligopoly, which explains why oligopoly prices tend to stay rigid at the current price $P^*$. Consider the asymmetric reaction of rival firms from the point of view of one firm:
+
+If the firm raises its price above $P^*$, rival firms keep their prices unchanged to steal its customers. Because buyers can easily switch to the cheaper rivals, the firm loses a large share of its sales for a small price hike—meaning the upper segment of its demand curve (for price increases) is relatively flat and highly elastic.
+
+If the firm cuts its price below $P^*$, rival firms immediately match the price cut so they do not lose market share. Because all firms lower their prices together, the firm gains very few new sales from cutting its price—meaning the lower segment of its demand curve (for price decreases) is steep and relatively inelastic. The sharp bend at the prevailing price $P^*$ creates the "kink" in the demand curve.
 
 ## Q26
 
@@ -440,7 +504,11 @@ D. Japan's GDP and Ethiopia's GNP
 
 Answer: B
 
-GDP counts production within national borders, regardless of ownership, so the factory's output is part of Ethiopia's GDP. Income accruing to the Japanese owner contributes to Japan's national income (GNP/GNI).
+National income accounting uses two different rules to draw the boundary of production: location (domestic territory) versus ownership (nationality of the factors of production).
+
+Gross Domestic Product (GDP) measures the market value of all final goods and services produced *within the geographic borders* of a country during a year, regardless of who owns the factory. Because the factory operates inside Ethiopia, its output is counted in Ethiopia's GDP.
+
+Gross National Product (GNP) measures the value of output produced by factors of production *owned by a country's residents*, regardless of where in the world those factors operate. Because the capital and enterprise of the factory belong to a Japanese company, the factor income earned by that Japanese-owned asset is counted in Japan's GNP (and subtracted when moving from Ethiopia's GDP to Ethiopia's GNP).
 
 ## Q27
 
@@ -456,7 +524,7 @@ D. A good used as an input for the production of other goods.
 
 Answer: C
 
-A final good is bought for final use, not to be used as an input in producing another good. Counting only final goods avoids counting the value of intermediate inputs twice in GDP.
+When measuring GDP by the expenditure approach, economists distinguish between intermediate goods and final goods to prevent the error of double counting. An intermediate good (option D)—such as flour bought by a commercial bakery to bake bread—is used up as an input in producing another good during the same period; its value is already built into the price of the loaf of bread. A final good is a product purchased by its ultimate user for final consumption or investment (such as a loaf of bread bought by a household, or a bag of flour bought by a family for home cooking) and not for resale or further processing into another product for sale.
 
 ## Q28
 
@@ -470,9 +538,17 @@ C. 83.3
 
 D. 120
 
-FLAG: no correct option
+Answer: D
 
-Note: The standard GDP deflator index is nominal GDP divided by real GDP, multiplied by 100: $(120/100)\times100=120$. Option A is the unscaled ratio 1.2, not the conventional index.
+The GDP deflator is a broad price index that measures the overall level of prices of all final goods and services included in GDP relative to the base year (where the base-year index is 100). Its formula is the ratio of Nominal GDP to Real GDP, multiplied by 100:
+
+$$\text{GDP Deflator} = \frac{\text{Nominal GDP}}{\text{Real GDP}} \times 100$$
+
+Substituting $\text{Nominal GDP} = 120\text{ billion birr}$ and $\text{Real GDP} = 100\text{ billion birr}$:
+
+$$\text{GDP Deflator} = \frac{120}{100} \times 100 = 120$$
+
+A GDP deflator of $120$ means the overall price level in the economy is $20\%$ higher than it was in the base year. Watch out for option A ($1.2$), which forgets to multiply the ratio by $100$, and option B ($20$), which is the percentage change in the price level ($120 - 100$) rather than the GDP deflator index itself.
 
 ## Q29
 
@@ -488,7 +564,15 @@ D. It increases
 
 Answer: A
 
-Average propensity to consume is $APC=C/Y_d$. With the Keynesian function $C=a+bY_d$, where autonomous consumption $a$ is positive, $APC=a/Y_d+b$ falls as disposable income rises.
+In John Maynard Keynes's linear short-run consumption function, total household consumption $C$ consists of autonomous consumption $a$ (basic survival spending that occurs even when income is zero, so $a > 0$) plus induced consumption $bY_d$, where $b$ is the marginal propensity to consume ($0 < b < 1$) and $Y_d$ is disposable income:
+
+$$C = a + bY_d$$
+
+The Average Propensity to Consume ($APC$) is the fraction of total disposable income spent on consumption, $APC = C / Y_d$. Dividing both sides of the consumption equation by $Y_d$ shows directly how $APC$ behaves as income grows:
+
+$$APC = \frac{C}{Y_d} = \frac{a}{Y_d} + b$$
+
+Because $a > 0$ is a fixed constant and $b$ is constant, as disposable income $Y_d$ increases, the fraction $a / Y_d$ gets smaller and smaller. As a result, $APC$ falls continuously as disposable income rises (while always remaining slightly above the marginal propensity to consume $b$). In everyday terms, higher-income households spend a smaller share of their total income and save a larger share than lower-income households.
 
 ## Q30
 
@@ -504,7 +588,13 @@ D. MPS of the poor is greater than the MPS of the rich
 
 Answer: A
 
-The marginal propensity to save is the fraction of an additional unit of disposable income that is saved. Since extra income is divided between consumption and saving, $MPC+MPS=1$, so MPS lies between zero and one.
+Every extra birr of disposable income ($\Delta Y_d$) that a household receives can only be either spent on consumption ($\Delta C$) or saved ($\Delta S$), so $\Delta C + \Delta S = \Delta Y_d$. Dividing through by $\Delta Y_d$ gives the fundamental identity linking the marginal propensity to consume ($MPC = \Delta C / \Delta Y_d$) and the marginal propensity to save ($MPS = \Delta S / \Delta Y_d$):
+
+$$MPC + MPS = 1$$
+
+According to Keynes's psychological law of consumption, when income increases, people increase their consumption, but by less than the full increase in income—meaning they spend part of the extra income and save the rest ($0 < MPC < 1$). Because $MPS = 1 - MPC$, the marginal propensity to save must also lie strictly between zero and one ($0 < MPS < 1$).
+
+Notice why D is backwards: wealthier households can afford to save a larger fraction of an extra birr of income than poor households, whose urgent consumption needs leave a smaller $MPS$.
 
 ## Q31
 
@@ -520,7 +610,7 @@ D. Present consumption will increase.
 
 Answer: A
 
-If households expect prices to fall, they may postpone purchases because their money is expected to buy more later. Current consumption falls, so saving out of current disposable income tends to rise.
+Household decisions between spending today and saving for tomorrow depend strongly on expectations about future prices. If consumers expect prices to drop significantly in the near future, buying big-ticket items or non-essential goods today feels wasteful because the very same money will buy much more after prices fall. Rational households therefore postpone current purchases, causing present consumption out of their current disposable income to fall. Since whatever part of current disposable income is not consumed is saved ($S = Y_d - C$), a drop in present consumption directly increases present saving.
 
 ## Q32
 
@@ -536,7 +626,9 @@ D. The government increasing spending on national defense.
 
 Answer: B
 
-Induced investment responds to changes in income, output or expected demand. A firm building a factory because customers are buying more is expanding capacity in response to rising demand.
+Macroeconomics divides investment into autonomous investment and induced investment. Autonomous investment is capital spending undertaken independently of the current level of national income or consumer demand—such as public infrastructure projects (highways, defense), long-term inventions or routine replacement of worn-out equipment.
+
+Induced investment, by contrast, is driven directly by increases in national income, sales and expected profit. When rising consumer demand pushes a business to expand its productive capacity by building a new factory so it can sell more output for profit, that expansion is a classic example of induced investment.
 
 ## Q33
 
@@ -552,7 +644,9 @@ D. It helps harmonize international political relations.
 
 Answer: C
 
-Trade can improve specialization, resource use and access to larger markets, but it cannot guarantee every country a trade surplus. Trade balances depend on domestic saving, investment, exchange rates and other factors.
+International trade allows each country to specialize in the goods in which it holds a comparative advantage, using world resources more efficiently (A), gives domestic producers access to a much larger global market so they can produce on a large scale at lower average cost (B), and fosters mutual interdependence and peaceful cooperation among trading nations (D).
+
+What international trade can never do is guarantee every country a trade surplus (where exports exceed imports) at the same time. Because one country's export is another country's import, across the world as a whole total exports must equal total imports; if some countries run trade surpluses, other countries must necessarily run trade deficits.
 
 ## Q58
 
@@ -568,7 +662,11 @@ D. Adult population minus labour force participation rate
 
 Answer: C
 
-The labour force includes employed people and unemployed people who are actively seeking and available for work. People who are neither employed nor seeking work are outside the labour force.
+In labor-market statistics, the working-age population is divided into two groups: people who are in the labor force (economically active) and people who are outside the labor force (economically inactive, such as full-time students, retirees or homemakers not looking for paid work). The labor force consists of all working-age individuals who are either currently working in a job (the employed, $E$) or out of work but actively searching and available for work (the unemployed, $U$):
+
+$$\text{Labor Force (LF)} = \text{Number of Employed } (E) + \text{Number of Unemployed } (U)$$
+
+Be careful not to add a headcount (number of employed people) to a percentage (the unemployment rate or participation rate) as options A and D do—the two quantities have different units.
 
 ## Q59
 
@@ -584,11 +682,15 @@ D. Revaluation
 
 Answer: B
 
-Under a floating exchange rate, market supply and demand determine the currency's value. A market-driven fall in value is depreciation; devaluation is an official reduction under a fixed or managed system.
+Economists use two distinct pairs of terms for changes in a currency's exchange rate depending on the exchange-rate regime:
+
+Under a floating (flexible) exchange-rate system, where the value of a currency is determined freely by market forces of supply and demand in the foreign-exchange market, a fall in the value of the domestic currency relative to foreign currencies is called depreciation, and a rise in its value is called appreciation.
+
+Under a fixed (pegged) exchange-rate system, where the central bank or government sets the official exchange rate by policy decree, a deliberate official reduction in the currency's pegged value is called devaluation, and an official increase is called revaluation.
 
 ## Q60
 
-If you hear a person saying \`\`I lost my job because I was replaced by a machine, \`\` you should conclude that this person is _________ unemployed.
+If you hear a person saying ``I lost my job because I was replaced by a machine, `` you should conclude that this person is _________ unemployed.
 
 A. Seasonally
 
@@ -600,7 +702,9 @@ D. Cyclically
 
 Answer: B
 
-Structural unemployment occurs when technological or other structural changes make a worker's skills no longer match available jobs. Being replaced by a machine is a typical example because the worker may need retraining.
+Unemployment is classified according to its underlying cause. Structural unemployment arises from long-term shifts in the structure of the economy—such as automation, new technology or the decline of an old industry—that create a mismatch between the skills workers currently have and the skills employers now demand. When a worker's job is permanently taken over by a machine or automated software, the old manual skill is no longer needed and the worker must acquire new technical training to fit the changing job market, which is the hallmark of structural unemployment.
+
+Frictional unemployment is the short transition time spent searching between jobs, seasonal unemployment follows predictable calendar seasons (such as harvest time or tourism), and cyclical unemployment is caused by a temporary economy-wide recession.
 
 ## Q61
 
@@ -616,7 +720,9 @@ D. None of the above
 
 Answer: A
 
-Selling government securities is contractionary monetary policy: it withdraws reserves from the banking system, restrains credit and reduces spending. Lowering the discount rate or reserve requirement would instead encourage lending.
+Excess aggregate demand in an economy pushes spending beyond full-employment output and fuels demand-pull inflation. To curb excess demand, the central bank uses contractionary (tight) monetary policy to shrink the money supply, raise interest rates and restrain bank lending. In an open-market operation, when the central bank sells government securities (treasury bills or bonds) to commercial banks and the public, buyers pay the central bank out of their bank accounts. That payment drains cash reserves out of the commercial banking system, reduces banks' ability to create credit, raises interest rates and cools down excess spending.
+
+Choices B and C—lowering the discount rate and lowering the required reserve ratio (RRR)—are expansionary measures that inject more credit and would make excess demand even worse.
 
 ## Q62
 
@@ -632,7 +738,15 @@ D. 50%
 
 Answer: B
 
-Inflation is the percentage change in CPI: $((CPI_{current}-CPI_{past})/CPI_{past})\times100$. Substitution gives $((30-25)/25)\times100=20\%$.
+The inflation rate between two dates is the percentage change in the Consumer Price Index ($\text{CPI}$) from the earlier period to the current period—not simply the difference between the two index numbers:
+
+$$\text{Inflation Rate} = \frac{\text{CPI}_{\text{current}} - \text{CPI}_{\text{past}}}{\text{CPI}_{\text{past}}} \times 100\%$$
+
+Substituting $\text{CPI}_{\text{current}} = 30$ and $\text{CPI}_{\text{past}} = 25$ (note that the paper printed "%" after the index numbers 30 and 25, which represent index levels):
+
+$$\text{Inflation Rate} = \frac{30 - 25}{25} \times 100\% = \frac{5}{25} \times 100\% = 20\%$$
+
+Dividing by the past base value ($25$) rather than the current value ($30$) is essential whenever you compute a percentage rate of change.
 
 ## Q63
 
@@ -648,7 +762,9 @@ D. J.m. Keynes
 
 Answer: A
 
-A.C. Pigou proposed corrective taxes for negative externalities. A Pigouvian tax makes the decision-maker face the external cost imposed on others, such as pollution damage.
+When a firm's production imposes an uncompensated external cost on third parties—such as a factory discharging pollution into a river—its marginal private cost is lower than the true marginal social cost, so the free market overproduces the polluting good. In his 1920 book *The Economics of Welfare*, the British economist Arthur Cecil Pigou proposed correcting this market failure by levying a per-unit tax on the polluting output equal to the marginal external damage at the socially optimal level. That corrective tax—still called a Pigouvian tax in his honor—forces the polluter to internalize the external cost.
+
+Ronald Coase later proposed an alternative based on private bargaining and well-defined property rights when transaction costs are zero (the Coase Theorem).
 
 ## Q64
 
@@ -664,4 +780,6 @@ D. the economy needs monetary policy
 
 Answer: C
 
-Classical economists generally argue that flexible wages and prices allow markets to adjust toward full employment. This adjustment mechanism is why the classical view describes the economy as self-correcting.
+The Classical school of macroeconomics (from Adam Smith, David Ricardo and Jean-Baptiste Say up to pre-Keynesian writers) rests on the assumption that wages, prices and interest rates are fully flexible upward and downward. Under this view, if a temporary shock creates unemployment or a surplus of goods, wages and prices quickly adjust downward to clear the labor and goods markets and restore the economy automatically to full employment without active government fiscal or monetary intervention. In short, Classical economists view the market economy as self-correcting.
+
+The belief that wages and prices are "sticky" (slow to fall) and that the government must actively use fiscal or monetary policy to pull an economy out of recession is the Keynesian view.

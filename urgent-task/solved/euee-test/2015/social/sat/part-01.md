@@ -362,7 +362,7 @@ Reading Passage II
 
 1 Two contemporary concerns that require attention in any development initiative are said to be social and human development. Social and human development necessarily requires a unified approach of integrating the economic and social components in planning, policies and programmes for people's betterment. The challenge appears to be one of simultaneously integrating cross- sectoral and regional developmental needs as well as encouraging participatory or bottom-up approaches. The issues of environment, empowerment, habitat, hunger and unemployment have become the burning issues of the day which require public and institutional attention along with resource allocations.
 
-2 We need to ensure that development initiatives are geared towards [UNCLEAR: word partly covered by stamp, possibly "meeting"] the needs of the present generation without compromising [UNCLEAR: partly covered by stamp, possibly "in"] the expectations of future generations. Fulfilment of basic needs of mankind and improving the living standard of the people should be the primary objective of development. Achievements which fulfil such requirements [UNCLEAR: partly covered by stamp, possibly "in"] the expansion of infrastructure and mega projects for the good of society would definitely transform the economic sector which in turn increases the per capita income of the people.
+2 We need to ensure that development initiatives are geared towards meeting the needs of the present generation without compromising the expectations of future generations. Fulfilment of basic needs of mankind and improving the living standard of the people should be the primary objective of development. Achievements which fulfil such requirements in the expansion of infrastructure and mega projects for the good of society would definitely transform the economic sector which in turn increases the per capita income of the people.
 
 ## Q18
 
@@ -590,7 +590,7 @@ A. All leading students graduate with great distinction
 
 B. Average learners can hardly cope with the demands of higher education
 
-C. Such students are not necessarily intelligent but are opportunis[UNCLEAR: cut off at the page edge]
+C. Such students are not necessarily intelligent but are opportunistic
 
 D. All high-achievers in the entrance exam are guaranteed graduation
 

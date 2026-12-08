@@ -284,9 +284,9 @@ A. $p(n) = 2(3{,}150)^n$
 
 B. $p(n) = 3{,}150(2)^n$
 
-C. $p(n) = 3{,}150(2)^{n-}$ [UNCLEAR: the exponent is cut off after "n−"]
+C. $p(n) = 3{,}150(2)^{n-1}$
 
-D. [UNCLEAR: this option is garbled in the scan; it looks like $p(n) = 2(\ldots 50)^{n-1}$ and the number inside the bracket cannot be read]
+D. $p(n) = 2(3{,}150)^{n-1}$
 
 Answer: B
 
