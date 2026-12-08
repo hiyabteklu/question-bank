@@ -176,15 +176,9 @@ For a virtual image the image distance is negative, and the magnification is $m 
 
 $$\frac{1}{f} = \frac{1}{u} + \frac{1}{v} = \frac{1}{u} - \frac{1}{2u} = \frac{1}{2u}$$
 
-so $u = 2f \cdot \frac{1}{2}\cdot$ ... 
-````
+With $f = 15.0\ \text{cm}$ this gives $2u = 15.0\ \text{cm}$, so $u = 7.5\ \text{cm}$, option C.
 
-Do not copy the unfinished line above. The correct closing of that working is:
-
-````
-$$\frac{1}{15.0} = \frac{1}{2u} \quad\Rightarrow\quad u = 7.5\ \text{cm}$$
-
-The object is 7.5 cm from the mirror, option C. As a quick check, an upright image requires the object to be closer than the focal length of 15.0 cm, so any answer of 15.0 cm or more could never be right.
+As a quick check, an upright image requires the object to be closer than the focal length, so any answer of 15.0 cm or more could never be right.
 ````
 
 A two-segment calculation where the reason for the setup matters:
@@ -192,7 +186,15 @@ A two-segment calculation where the reason for the setup matters:
 ````
 ## Q20
 
-<question exactly as transcribed>
+Two rods, one made of brass and the other made of copper, are joined end to end. The length of the brass section is 0.2 m and the length of the copper section is 0.8 m. Each segment has cross-sectional area $0.005\ \text{m}^2$. The free end of the brass segment is kept at $100^\circ\text{C}$ and the free end of the copper segment is kept at $0^\circ\text{C}$. If the rate of heat flow is the same through both rods, what is the temperature of a point where the two segments are joined? ($k_{cu} = 385$ W/m.K, $k_{br} = 109$ W/m.K)
+
+A. $100\ ^\circ\text{C}$
+
+B. $53\ ^\circ\text{C}$
+
+C. $50\ ^\circ\text{C}$
+
+D. $10.2\ ^\circ\text{C}$
 
 Answer: B
 
@@ -206,7 +208,7 @@ $$545\,(100 - T) = 481.25\,T$$
 
 $$54500 = 1026.25\,T \quad\Rightarrow\quad T \approx 53\ ^\circ\text{C}$$
 
-The junction is much closer to the hot end's temperature than to the cold end's, which makes sense: brass is the poorer conductor and the shorter rod, so most of the temperature drop has to happen across the copper.
+The junction ends up closer to the hot end's temperature than to the cold end's. That makes sense: copper conducts better, so it needs a smaller temperature difference to carry the same heat, and brass has to take the larger share of the drop.
 ````
 
 What not to write (shallow, template, option by option):
