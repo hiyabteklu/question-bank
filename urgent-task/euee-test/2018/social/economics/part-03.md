@@ -1,247 +1,247 @@
-status: complete (Q41-Q57, then Q34-Q36 of the second numbering)
+status: complete (Q41-Q60)
 
 # EUEE 2018 social economics, part 03
 
-Source: Economics_Hybrid_A.pdf
+Source: ESSLCE_2018_Economics_Booklet_499_With_Explanations-v7.docx
 End of paper: no
-Notes: After Q57 the paper's numbering goes back to Q34, so Q34 to Q36 below are different questions from Q34 to Q36 in part 02. Q57 has choice labels A, B, D, E (no C), as printed. Typos are kept as printed.
+Notes: none
 
 ## Q41
 
-The production cost that always decreases as output increases is _____.
+Suppose an open economy interacting with the rest of the world through trade and investment. Which one of the following is a desirable outcome for this economy?
 
-A. TFC
+A. A decrease in overall price level of goods and services over a certain period
 
-B. AFC
+B. An increase in the value of import more than the value of export
 
-C. MC
+C. A decrease in the level of output within an economy over a given time period
 
-D. ATC
+D. An increase in unemployment within an economy over a given period of time
 
 ## Q42
 
-All are factors that determine Aggregate supply except _______
+Which one of the following is correct about economic growth?
 
-A. Cost of inputs
+A. Short run growth occurs when there is a sustained increase in per capita income.
 
-B. General level of income of people
+B. Structural change is characterized by a decrease in share of industry in GDP.
 
-C. State of technology
+C. Long-run economic growth is associated with structural change in the economy.
 
-D. availability of capital and labour
+D. Structural change is characterized by an increase in share of agriculture in GDP.
 
 ## Q43
 
-In the short run, the cost that is incurred at zero output is:
+Among the following, which one is NOT the possible reason behind why some countries are rich while the others are poor?
 
-A. Total fixed cost
+A. Variance in nature of institutions
 
-B. total average cost
+B. Variance in natural resources endowment
 
-C. total variable cost
+C. Difference in productivity of factor inputs
 
-D. marginal cost
+D. Difference in location of the country
 
 ## Q44
 
-An increase in bank rate is:
+Which one of the following is categorized under consumption expenditure on goods?
 
-A. Expansionary Monetary policy
+A. Expenditure by households on medical care
 
-B. Contractionary fiscal policy
+B. Households' expenditure on appliances
 
-C. Contractionary Monetary policy
+C. Expenditure by households on education
 
-D. Expansionary Fiscal Policy
+D. Households' expenditure on haircuts
 
 ## Q45
 
-Decreasing return to scale occurs when;
+Total spending in the economy rises from one year to the next due to either the economy is producing a larger output or outputs are being sold at higher prices. To measure these effects, economists use real GDP and Nominal GDP. Which one of the following is correct about the two measures?
 
-A. Percentage increase in output is greater than percentage increase of input
+A. Change in real GDP reflects only changes in the amounts being produced.
 
-B. Percentage increase in output is less than percentage increase of input
+B. Nominal GDP values the economy's production of goods and services at a constant base year price.
 
-C. Percentage increase in output is equal to percentage increase of input
+C. Change in nominal GDP reflects only changes in the amounts being produced.
 
-D. Output is maximum.
+D. Real GDP values the economy's production of goods and services at current price.
 
 ## Q46
 
-Which of the following **is not** a method to calculate Gross Domestic Product?
+Which one of the following principles of taxation states that the tax system should be able to yield enough revenue so that it should not be forced to resort to deficit financing?
 
-A. Expenditure Method
+A. Principle of fiscal adequacy
 
-B. Income Method
+B. Principle of economy
 
-C. Diminishing cost method
+C. Principle of maximum revenue
 
-D. Product Method
+D. Principle of tax equity
 
 ## Q47
 
-The curve that shows different combination of two inputs that give equal amount of output is known as:
+Which one of the following is the objective of tax imposition by the government?
 
-A. Production possibility curve
+A. Increasing income and wealth inequalities
 
-B. Indifference curve
+B. Encouraging the consumption of harmful products
 
-C. an Iso-quant curve
+C. Encouraging export and minimize unemployment
 
-D. Budget line
+D. Increasing regional imbalances
 
 ## Q48
 
-Which of the following statements gives a true picture of the central Macroeconomic questions?
+Which type of tax is imposed and payable on luxury items according to the Ethiopian tax policy?
 
-A. How do Gov`t policies affect growth?
+A. Turnover tax
 
-B. How inflation can be controlled?
+B. Surtax
 
-C. Why do outputs and employment fail?
+C. Value added tax
 
-D. All of the above.
+D. Excise tax
 
 ## Q49
 
-Economic cost includes explicit cost and
+Suppose an Ethiopian importer is importing commodities by taking full advantage of the deductions or incentives approved in the tax schedule by the government to reduce its tax obligation. Which one of the following terms reflects such kind of a tax non-compliance problem?
 
-A. Implicit cost
+A. Tax avoidance
 
-B. Fixed cost
+B. Tax evasion
 
-C. Social cost
+C. Tax reduction
 
-D. Money cost
+D. Tax advantage
 
 ## Q50
 
-One of the following **is not** Macroeconomics goals.
+Which one of the following is a measure of inequality which is often expressed by the ratio of the area between the Lorenz curve and a 45° line and the total area under the 45° line?
 
-A. Economic growth
+A. Kuznets ratio
 
-B. Budget deficit
+B. Human Development Index
 
-C. Price stability
+C. Per capita income
 
-D. Reducing budget deficit
+D. Gini Coefficient
 
 ## Q51
 
-The three broad types of productive resources are:
+To measure the general price level of an economy policy makers use the GDP deflator, Consumer's Price Index (CPI) and Producer Price Index (PPI). Which one of the following is correct about these measures?
 
-A. Money profit, tax and interest
+A. The ratio of Nominal GDP to real GDP is equivalent to CPI.
 
-B. Bond, stock shares and deposits
+B. The ratio of Real GDP to GDP deflator is equivalent to Nominal GDP.
 
-C. Capital, labor and natural resources
+C. The ratio of Nominal GDP to real GDP is equivalent to PPI.
 
-D. Technology, human capital and markets
+D. The ratio of Nominal GDP to real GDP is equivalent to GDP deflator.
 
 ## Q52
 
-An upward or downward movement in real GDP is widely used to measure _____
+Which one of the following is correct about the role of investment on economic growth?
 
-A. Nominal GDP
+A. It boosts economic growth by increasing consumption expenditure.
 
-B. Level of price
+B. It leads to lower economic growth by reducing saving.
 
-C. Real GDP
+C. It leads to higher economic growth by increasing capital stock.
 
-D. Growth of output
+D. It limits economic growth by postponing gains in to longer period.
 
 ## Q53
 
-If average product is falling, marginal product
+Which one of the following statements is correct about the relationship between consumption and saving?
 
-A. Is less than average product
+A. When income is more than consumption there is a positive saving.
 
-B. Is greater than average product
+B. When income equals to consumption there is a positive saving.
 
-C. Is equal to average product
+C. When income is more than consumption there is a dissaving.
 
-D. Can be greater than or equal to average product
+D. When income is less than consumption there is a positive saving.
 
 ## Q54
 
-The rate at which the real GDP of a country increases over a period of time is known as
+Which one of the following correctly defines investment?
 
-A. Economic development
+A. It is the amount of goods purchased for current consumption.
 
-B. Real GDP Rate
+B. It involves reducing saving for purchasing consumer goods.
 
-C. Economic Growth Rate
+C. It is the amount of goods purchased and not consumed in present time.
 
-D. Sustainable development
+D. It involves increasing consumption by selling fixed assets.
 
 ## Q55
 
-A firm can achieve equilibrium when its
+Which one of the following best describes the ability of one country to produce one of the two goods at the lower cost relative to its trading partner?
 
-A. $MC=MR$
+A. Absolute cost Advantage
 
-B. $MC=AC$
+B. Principle of comparative advantage
 
-C. $MR=AR$
+C. Absolute cost disadvantage
 
-D. $MR=AC$
+D. Principle of comparative costs
 
 ## Q56
 
-Which of the following **is true** regarding the balance of payment?
+Which one of the following is among the top priorities of the Ethiopian government in the recent development of the agricultural sector?
 
-A. It shows the volume of private foreign investment
+A. Nationalization of all private and commercial farms
 
-B. It shows the market value of country`s export and imports of goods and services.
+B. Government control of virtually all agricultural input and output markets
 
-C. It is systematic record of a nation`s financial transactions with the outside world.
+C. Small and large-scale irrigation development and financing inputs
 
-D. It is any gap between a nation`s dollar value of exports and imports.
+D. Forced food-grain quota deliveries at predetermined price
 
 ## Q57
 
-The reward for capital is
+Which one of the following is the focus area of macroeconomics?
 
-A. rent
+A. What factors determine the productivity of manufacturing firms?
 
-B. interest
+B. How does the increase in selling price affect profitability of firms?
 
-D. profit
+C. What is the cause of inflation and how it can be determined?
 
-E. wage
+D. Why do outputs and employment of manufacturing firms fail?
 
-## Q34
+## Q58
 
-The classical economists, like Adam Smith, refuted mercantilism by arguing that a nation's wealth is reflected in its:
+Which one of the following correctly explains the concept of aggregate demand?
 
-A. Gold reserves.
+A. The total amount of goods produced within an economy at a given period.
 
-B. Trade surplus
+B. The total spending by different sectors of the economy at a given period.
 
-C. Productive capacity
+C. The sum of individuals demands for a given product with in a year.
 
-D. Military power.
+D. The total amount of spending by an individual with in a year.
 
-## Q35
+## Q59
 
-Which of the following is NOT indicator used to construct the Human Development Index?
+What explains the upward slope of the aggregate supply curve?
 
-A. Life expectancy at birth.
+A. Sticky wages
 
-B. Educational attainment.
+B. Wage-inflation spiral
 
-C. Standard of living.
+C. Limited labor supply
 
-D. Level of industrialization.
+D. Sticky prices
 
-## Q36
+## Q60
 
-According to Amartya Sen's argues that development should be concerned with enhancing people's:
+Which one of the following is correct about the short-run market equilibrium?
 
-A. Material wealth.
+A. At equilibrium the aggregate demand is greater than the aggregate supply.
 
-B. Ability to achieve a trade surplus.
+B. At equilibrium the aggregate demand is equal to the aggregate supply.
 
-C. Accumulation of physical capital.
+C. At equilibrium the aggregate demand is less than the aggregate supply.
 
-D. Capabilities and freedoms
+D. At equilibrium the aggregate demand and aggregate supply equals to zero.
