@@ -2,260 +2,248 @@ status: complete (Q1-Q20)
 
 # EUEE 2018 social economics, part 01
 
-Source: Economics_Hybrid_A.pdf
+Source: ESSLCE_2018_Economics_Booklet_499_With_Explanations-v7.docx
 End of paper: no
-Notes: The cover page reads "ARADA SUBCITY EDUCATION OFFICE, 2016 E.C FIRST SEMSETER ECONOMICS GRADE 12th MODEL EXAM", which does not match the folder (euee-test/2018). The paper is a hybrid of two papers and its question numbers repeat and jump later on (see parts 03 to 05). The blank answer space printed before each question number is left out. Typos are kept as printed, including the extra period in Q1 option B and at the start of Q5.
+Notes: Replaces the earlier transcription of a different paper in this folder. Source booklet reads: EDUCATIONAL ASSESSMENT AND EXAMINATIONS SERVICE (EAES), ESSLCE, ECONOMICS, Subject Code 09, Booklet Code 499, Exam Date Hamle 2018 E.C. / July 2026 G.C., Items 85. Answers, explanations and the directions sentence announcing them are left out.
 
-TIME ALLOWED: 2:30
-
-GENERAL DIRECTIONS
-
-THIS EXAM PAPER CONTAINCS ECONOMICS EXAMINATION. IN THIS EXAMINATION, THERE ARE A TOTAL OF **100 MULTIPLE CHOICE** QUESTIONS CAREFULLY SELECT THE BEST ANSWER AND BLACKEN ONLY THE LETTER OF YOUR CHOICE ON THE SEPARATE ANSWER SHEET PROVIDED. FOLLOW THE INSTRUCTION ON THE ANSWER SHEET AND THE EXAMINATION PAPER CAREFULLY. USE ONELY **PENCIL** TO MARK YOUR ANSWERS; YOU ANSWER MARK SHOULD BE HEAVY AND DARK, COVERING THE ANSWER SPACE COMPLETELY. PLEASE ERASE ALL UNNCESSARY MARKS COMPLETELY FROM YOUR ANSER SHEET.
-
-YOU ARE ALLOWED TO WORK ON THE EXAM FOR 150 MINUTES, WHEN TIME IS CALLED, YOU MUST IMMEDIATELY STOP WORKING, PUR YOU PENSCIL DOWN, AND WAIT FOR FURTHER INSTRUCTIONS.
-
-ANY FORM OF CHEATING OR AN ATTEMPT TO CHEAT IN THE EXAMINATION CLASS ROOM RESULTS CANCELLATION OF YOUR SCORE (S).
-
-PLEASE MAKE SURE THAT YOU HAVE WRITTEN ALL THE REQUIRED INFORMATION ON THE ANSWER SHEET BEFORE YOU STAT TO WORK ON THE EXAMINATION.
-
-DO NOT TURN THIS PAE UNTIL YOU ARE TOLD TO DO SO.
+**DIRECTIONS:** *Solve each of the problems given in questions 1–85 and select the correct answer from the given four alternatives.*
 
 ## Q1
 
-Which of the following process is specific to inductive method?
+Which one of the following is correct about the effect of change in income?
 
-A. Identifying the problem
+A. Normal goods are goods for which consumption decreases as income increases.
 
-B. . developing hypotheses
+B. When consumer income increases, ceteris paribus, budget line shifts downward.
 
-C. defining technical term
+C. Inferior goods are goods of which consumption decreases as income increases.
 
-D. collecting data
+D. When consumer income decreases, ceteris paribus, budget line shifts outward.
 
 ## Q2
 
-The general objective of Macroeconomics policy to achieve ______
+Given two goods X and Y, and income of the consumer, what happens if the price of X changes, ceteris paribus?
 
-A. Price stability
+A. A decrease in price of X will lead to inward rotation of the budget line.
 
-B. full employment
+B. An increase in price of X decreases the maximum amount of good X that the consumer can buy.
 
-C. maximum feasible output
+C. An increase in price of X increases the maximum amount of good X that the consumer can buy.
 
-D. All of the above
+D. An increase in price of X will lead to outward rotation of the budget line.
 
 ## Q3
 
-Which of the following **is not** a feature of a command economy?
+Suppose the firm is operating under the market structure characterized by the increase in price will reduce its quantity demanded and the decrease in price will result in an increase in quantity demanded. The shape of the demand curve for the firm will be:
 
-A. right to private property
+A. horizontal.
 
-B. collective ownership
+B. vertical.
 
-C. central economic planning
+C. downward sloping.
 
-D. maximum social welfare
+D. upward sloping.
 
 ## Q4
 
-During business cycles the opposite of trough is _____
+Short-run equilibrium of the monopolist is a point where:
 
-A. a trend
+A. profits are maximized.
 
-B. an inflation
+B. losses are maximized.
 
-C. a peak
+C. profits are minimized.
 
-D. a hyperinflation
+D. revenues are minimized.
 
 ## Q5
 
-. Limitation of supply of a commodity in relation to the need for it refers to
+What differentiates a product group from an industry? A product group is a:
 
-A. Choice
+A. collection of firms producing identical commodities.
 
-B. Scarcity
+B. group of firms supplying to identical consumers.
 
-C. Shortage
+C. group of products having the same quality.
 
-D. Surplus
+D. collection of firms producing differentiated products.
 
 ## Q6
 
-One of the following terms refers to a situation in which people are engaged in jobs but these jobs do not measure up to their capabilities and qualifications.
+Which one of the following is the extra or additional total cost that results from producing one more unit of output?
 
-A. Full employment
+A. Average Variable Cost
 
-B. Underemployment
+B. Average Total Cost
 
-C. Involuntary Unemployment
+C. Marginal Cost
 
-D. Seasonal Unemployment
+D. Average Fixed Cost
 
 ## Q7
 
-Which one followingis the main determinant of supply?
+Among the following statements, which one is a character of pure monopoly market structure?
 
-A. Tast of consumers
+A. A single buyer and many sellers
 
-B. consumer’s income
+B. Many buyers and many sellers
 
-C. Change in factor pirces
+C. Few sellers and many buyers
 
-D. Preferencs of the conumer
+D. Single seller and many buyers
 
 ## Q8
 
-Once inflation is an outcome of a rise in the value of production factors, the outcome is _
+The beverage industry is composed of many firms producing and supplying differentiated products. What kind of market structure does the beverage industry resemble?
 
-A. Demand-pull inflation
+A. Perfectly Competitive
 
-B. Supply-shocked inflation
+B. Oligopoly
 
-C. Devaluation
+C. Monopolistically competitive
 
-D. Stagflation
+D. Monopoly
 
 ## Q9
 
-from the basic economic questions, “how to produce” referce to
+Which one of the following is the major role of non-banking financial institutions?
 
-A. a question of amount
+A. Mobilizing savings from depositors
 
-B. a question of distribution
+B. Facilitating bank-related financial services
 
-C. a question of technological choice
+C. Providing loan to borrowers
 
-D. a question of resource allocation
+D. Serving as intermediary between borrowers and lenders
 
 ## Q10
 
-An important indicator of a nation`s well-being is _________
+Which one of the following is correct about the roles and functions of microfinance institutions?
 
-A. Gross national income (GNI)
+A. Controlling the creation of credit by commercial banks
 
-B. Gross domestic product (GDP)
+B. Selling and purchasing foreign currencies and issue letter of credit
 
-C. Gross National Product (GNP)
+C. Providing large loans for development of agriculture and industry
 
-D. Net Factor Income (NFI)
+D. Providing credit without a collateral through group lending
 
 ## Q11
 
-When a producer introduce modern technology in his firm
+Which one of the following is correct about the Mercantilists' view on trade?
 
-A. his supply curve shifts inwards
+A. To promote a favorable trade balance, they advocate trade liberalization.
 
-B. his supply curve shifts out wards
+B. To minimize imports, they advocate imposition of tariff and quota.
 
-C. his supply curve remains constant
+C. To generate more revenue for importing nation imports were considered good.
 
-D. supply of goods decreases
+D. To prevent the country's holdings of gold being depleted increasing imports is important.
 
 ## Q12
 
-One of the following estimation method of GDP include the market value of all final goods and services produced in a country.
+Assume that the total value of export of goods and services of Country "X" in the year 2020 was less than the total value of imported goods. Which one of the following statements is correct about the status of this country?
 
-A. Production Method
+A. There is trade surplus
 
-B. Income Method
+B. There is trade balance
 
-C. Expenditure Method
+C. There is capital account deficit
 
-D. All of the above
+D. There is trade deficit
 
 ## Q13
 
-Goods whose demand changes directly with income are called
+Which one of the following is correct about the effect of devaluation of local currency on the economy?
 
-A. complementary goods
+A. It is expected to equally encourage export and imports.
 
-B. inferior goods
+B. With devaluation, imports become expensive while exports become cheap.
 
-C. substitute goods
+C. It is expected to encourage imports and discourage exports.
 
-D. normal goods
+D. With devaluation, import becomes cheaper while exports become expensive.
 
 ## Q14
 
-The difference between Nominal and Real Gross Domestic Product is that ____
+Which one of the following explains the basic difference between economic growth and development?
 
-A. Nominal GDP uses Market price levels
+A. While a country may grow richer through the growth of its real output it does not necessarily mean that it will develop.
 
-B. Real GDP uses Market price levels
+B. Economic growth is a process where there is improvement in the lives of all people in the country.
 
-C. Nominal GDP uses price levels of same base year.
+C. Economic development is determined by the percentage increase of the GDP from one time period to other.
 
-D. Real GDP uses actual price levels
+D. GDP per capita measures the effect of economic development on living standard of the population.
 
 ## Q15
 
-keeping other variable constant ,If the price of a commodity increases, the quantity supplied will _.
+Which one of the following indicators is component of Human Development Index?
 
-A. increase
+A. Multidimensional Poverty Index
 
-B. decrease
+B. Gender Empowerment Measure
 
-C. unchanged
+C. Gender Inequality Index
 
-D. indeterminet
+D. Educational Attainment Index
 
 ## Q16
 
-Statistical or Practical problems in measuring GDP include _____
+Which one of the following is among the key strategic pillars of the ten-year development plan in the home-grown economic reform period?
 
-A. Double counting
+A. Strengthen human resource development
 
-B. Self-consumption
+B. Quality economic growth and shared prosperity
 
-C. Barter System
+C. A massive push to accelerate economic growth
 
-D. All of the above
+D. Managing risk and volatility
 
 ## Q17
 
-Market demand and supply functions for a commadity are given as $D=100-20P$ and $S=40P-140$ . Calculate the equlbrium price and quantity respectively?
+Which one of the following is correct about the vulnerability and impact of climate change?
 
-A. $(4,40)$
+A. The poor and marginalized people are the least exposed to adverse impact of climate change.
 
-B. $(4,20)$
+B. Africa and South Asia are identified as the two most vulnerable regions to climate change.
 
-C. $(20,4)$
+C. The developed countries will be hit the earliest and hardest by climate change.
 
-D. $(40,4)$
+D. Developed countries have contributed little to causing the problem.
 
 ## Q18
 
-Assume the year 2003 G.C Nominal GDP was 313 billion and price index of that year was 100. Accordingly one of the following is the correct Real GDP
+For developing countries like Ethiopia, climate change complicates the existing challenges of poverty reduction. To minimize its effect, if Ethiopia follows tax on carbon and subsidies to encourage faster technological progress, which one of the following terms best reflects the country's strategy?
 
-A. 313
+A. Mitigation of climate change
 
-B. 213
+B. Adaptation to climate change
 
-C. 413
+C. Coping with climate change
 
-D. 3.13
+D. Vulnerability to climate change
 
 ## Q19
 
-Suppose an increase in price of a car from birr 10,000 to birr 20,000 results in an increase in its quantity supplied from 500 to 1000 units. Find the price elasticity of supply using the Arc method?
+Which one of the following terms explains an economy characterized by low carbon usage, resource efficiency and socially inclusive?
 
-A. 1
+A. Green economy
 
-B. $1/2$
+B. Green growth
 
-C. 2
+C. Developed economy
 
-D. 30
+D. Developing economy
 
 ## Q20
 
-When the depreciation is deducted from the GDP, the net value is known as
+Ethiopia is cited as one of the most vulnerable countries to future climate change. Accordingly, the country has been implementing an environment and climate change strategy which envisaged carbon-neutral growth based on an energy efficient development trajectory. Which one is it?
 
-A. Net National Product
+A. National Adoption Programme of Action
 
-B. Net domestic Product
+B. Nationally Appropriate Mitigation Actions
 
-C. National Product
+C. Climate Resilient Green Economy Strategy
 
-D. Domestic Product
+D. Green Industrialization Strategy
