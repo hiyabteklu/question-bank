@@ -4,7 +4,7 @@ status: complete (Q21-Q40)
 
 Source: ESSLCE_2017_Physics_Booklet_325.docx
 End of paper: no
-Notes: none
+Notes: Q39 option C is printed as $s=v_it+\frac{1}{2}at$; retained as printed.
 
 ## Q21
 
