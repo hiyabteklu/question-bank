@@ -1,10 +1,10 @@
 status: complete (Q1-Q20)
 
-# EUEE 2017 natural mathematics, part 01
+# ESSLCE 2017 natural mathematics, part 01
 
 Source: ESSLCE_2017_Mathematics_Booklet_295.docx
 End of paper: no
-Notes: none
+Notes: Source identifies this paper as ESSLCE; stored in the user-specified euee-test folder.
 
 DIRECTIONS: This examination contains 60 multiple-choice items. Each question is followed by four suggested choices labeled A, B, C, and D. Select the best answer for each question.
 
