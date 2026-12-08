@@ -74,7 +74,7 @@ A. remained unaffected since other sources of energy exist.
 
 B. collapsed that could lead to mass extinction.
 
-C. balanced between CO2 and O2 appropriately.
+C. balanced between $\\text{CO}_2$ and $\\text{O}_2$ appropriately.
 
 D. disordered although animal life would flourish.
 
@@ -94,7 +94,7 @@ D. production of NADPH while stroma is a site for chemiosmosis.
 
 Which one of the following comparisons between cyclic and non-cyclic photophosphorylation is correct? Non-cyclic photophosphorylation
 
-A. produces ATP, NADPH and O2, but cyclic produces ATP and NADPH.
+A. produces ATP, NADPH and $\\text{O}_2$, but cyclic produces ATP and NADPH.
 
 B. uses oxygen as the final electron acceptor, but cyclic uses cytochrome b-c1 complex.
 
@@ -106,7 +106,7 @@ D. involves both photosystems I and II, but cyclic uses only photosystem I.
 
 All of the following events happen in the reduction stages of the Calvin cycle EXCEPT
 
-A. combining of CO2 with RuBP.
+A. combining of $\\text{CO}_2$ with RuBP.
 
 B. utilization of ATP and NADPH molecules.
 
@@ -118,9 +118,9 @@ D. donating of electrons to a 3C-intermediates to form G3P.
 
 What happens in the mitochondrion during the reactions of photorespiration?
 
-A. Glycine is converted to serine with the release of CO2 and NH3.
+A. Glycine is converted to serine with the release of $\\text{CO}_2$ and $\\text{NH}_3$.
 
-B. Glycolate is converted to glyoxylate with the release of H2O2.
+B. Glycolate is converted to glyoxylate with the release of H2$\\text{O}_2$.
 
 C. Glycerate is converted to GP with the release of ADP.
 
@@ -168,7 +168,7 @@ Which one of the following statements describes an event of the process of elect
 
 A. Oxygen serves as a terminal electron acceptor in the production of ATP.
 
-B. Thirteen ATP molecules are invested when electrons are transferred from NADH/FADH2 to O2.
+B. Thirteen ATP molecules are invested when electrons are transferred from NADH/$\\text{FADH}_2$ to $\\text{O}_2$.
 
 C. More than 90% of the total ATP is produced by substrate-level phosphorylation.
 
