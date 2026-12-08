@@ -248,15 +248,15 @@ D. promoted urbanization in the third world countries.
 
 ## Q58
 
-Concerning the interactions between solar radiation and atmospheric gases, why does the accumulation of CO2 by the fossil fuels affect the energy after reaching the Earth, rather than before? Because
+Concerning the interactions between solar radiation and atmospheric gases, why does the accumulation of $CO_2$ by the fossil fuels affect the energy after reaching the Earth, rather than before? Because
 
-A. CO2 is transparent to short-wave radiation but it absorbs long infrared radiation that reflects back from the surface.
+A. $CO_2$ is transparent to short-wave radiation but it absorbs long infrared radiation that reflects back from the surface.
 
 B. light energy is converted into chemical energy upon striking the soil, and then rises and creates thermal heat.
 
-C. fossil fuel that emits CO2 is highly reduced comparing to the natural process that restores the balance.
+C. fossil fuel that emits $CO_2$ is highly reduced comparing to the natural process that restores the balance.
 
-D. CO2 acts as a catalyst that makes the sunlight 10% stronger in the upper atmosphere before getting the ground.
+D. $CO_2$ acts as a catalyst that makes the sunlight 10% stronger in the upper atmosphere before getting the ground.
 
 ## Q59
 
