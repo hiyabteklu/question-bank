@@ -130,7 +130,7 @@ $$I = A - P \approx 6554 - 5000 = 1554\text{ Birr}$$
 
 On the coordinate plane, the original paper shows the two boundary lines and the shaded feasible region.
 
-![Q41 original graph reconstructed from the supplied 2015 Mathematics paper](images/q41-shaded-region.svg)
+![Q41 graph reconstructed from the supplied 2015 Mathematics paper](images/q41-shaded-region.svg)
 
 Which one of the following systems of linear inequalities has the above shaded region as its solution?
 
@@ -144,15 +144,15 @@ D. $\\left\\{\\begin{matrix}x+y\\geq-3\\\\x+4y\\geq2\\end{matrix}\\right.$
 
 Answer: A
 
-**Step 1: Read the first boundary line.** It crosses the axes at $(3,0)$ and $(0,3)$. Its intercept form is therefore $\\frac{x}{3}+\\frac{y}{3}=1$, which simplifies to $x+y=3$.
+**Step 1: Find the first boundary equation.** The line crosses the axes at $(3,0)$ and $(0,3)$. Its intercept form is $\\frac{x}{3}+\\frac{y}{3}=1$, so $x+y=3$.
 
-**Step 2: Determine the shaded side of the first line.** The shaded region lies above this descending line. A point in the shaded region, such as $(0,4)$, gives $0+4\\geq3$. Thus the inequality is $x+y\\geq3$, equivalently $-x-y\\leq-3$.
+**Step 2: Choose the correct side of the first line.** The shaded region is above this line. Testing a point in the shaded region, $(0,4)$, gives $0+4\\geq3$. Thus $x+y\\geq3$, equivalently $-x-y\\leq-3$.
 
-**Step 3: Read the second boundary line.** Its intercepts are $(2,0)$ and $(0,\\frac12)$. Its equation is $\\frac{x}{2}+\\frac{y}{1/2}=1$, so $x+4y=2$.
+**Step 3: Find the second boundary equation.** Its intercepts are $(2,0)$ and $(0,\\frac12)$. Therefore $\\frac{x}{2}+\\frac{y}{1/2}=1$, which simplifies to $x+4y=2$.
 
-**Step 4: Determine the shaded side of the second line.** The shaded region is also above this line. Testing $(0,4)$ gives $0+4(4)\\geq2$, so the inequality is $x+4y\\geq2$.
+**Step 4: Choose the correct side of the second line.** The shaded region is above this line too. Using $(0,4)$ gives $0+4(4)\\geq2$, so $x+4y\\geq2$.
 
-Combining both inequalities gives $-x-y\\leq-3$ and $x+4y\\geq2$, which is **Option A**.
+The required system is $-x-y\\leq-3$ and $x+4y\\geq2$. **Option A is correct.**
 
 ## Q42
 
