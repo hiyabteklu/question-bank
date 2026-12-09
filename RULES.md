@@ -145,3 +145,13 @@ If your quota is about to end in the middle of a chunk, save what you have with 
 4. Could a student who got it wrong follow each sentence without help?
 5. Is every doubtful question flagged instead of forced?
 6. Does the file start with a correct status line?
+
+## 11. Word (.docx) deliverables
+
+These rules apply when the explanations are placed under the questions of an exam paper in a Word file. Where they differ from sections 4 and 6, this section wins for Word files.
+
+- Under each question write the answer line first, for example `Answer: B`, and then the explanation. Do not put an "Explanation:" label, or any other tag, before the explanation. It is obvious that the text after the answer line is the explanation.
+- Do not repeat the answer at the end of the explanation.
+- Do not discuss or disprove the wrong options. Show only how to reach the correct one.
+- Write math as native Word equations, not as LaTeX text.
+- If a question is broken, add a short line beginning `Note:` that says exactly what is wrong. Do not force an answer.
