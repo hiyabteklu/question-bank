@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760">
+<defs><pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="12" stroke="#333" stroke-width="3"/></pattern></defs>
+<rect width="900" height="760" fill="white"/>
+<!-- axes: origin (330,470), scale 90 px/unit -->
+<path d="M30 470 H865 M330 720 V25" stroke="black" stroke-width="3" fill="none"/>
+<path d="M865 470 l-16 -8 v16 z M330 25 l-8 16 h16 z" fill="black"/>
+<!-- y=-x+3; y=-x/4+1/2 -->
+<path d="M60 200 L600 740" stroke="black" stroke-width="4" fill="none"/>
+<path d="M30 402.5 L870 612.5" stroke="black" stroke-width="4" fill="none"/>
+<!-- shaded above both lines -->
+<path d="M60 200 L600 740 L870 612.5 L870 35 L60 35 Z" fill="url(#h)" opacity=".9"/>
+<!-- redraw axes and labels -->
+<path d="M30 470 H865 M330 720 V25" stroke="black" stroke-width="3" fill="none"/>
+<g font-family="serif" font-size="28" fill="black"><text x="872" y="460">x</text><text x="344" y="30">y</text><text x="315" y="500">0</text><text x="595" y="505">3</text><text x="685" y="505">4</text><text x="315" y="205">3</text><text x="315" y="385">1</text><text x="315" y="430">0.5</text></g>
+</svg>
