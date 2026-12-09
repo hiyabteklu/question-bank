@@ -128,23 +128,31 @@ $$I = A - P \approx 6554 - 5000 = 1554\text{ Birr}$$
 
 ## Q41
 
-On the coordinate plane a graph is given as shown below.
+On the coordinate plane, the original paper shows the two boundary lines and the shaded feasible region.
 
-[IMAGE: Q41 p9]
+![Q41 original graph reconstructed from the supplied 2015 Mathematics paper](images/q41-shaded-region.svg)
 
-Which one of the following system of linear inequalities has the above shaded region as its solution?
+Which one of the following systems of linear inequalities has the above shaded region as its solution?
 
-A. $\left\{\begin{matrix}-x-y\leq-3\\x+4y\geq2\end{matrix}\right.$
+A. $\\left\\{\\begin{matrix}-x-y\\leq-3\\\\x+4y\\geq2\\end{matrix}\\right.$
 
-B. $\left\{\begin{matrix}x+y\leq3\\x+4y\geq2\end{matrix}\right.$
+B. $\\left\\{\\begin{matrix}x+y\\leq3\\\\x+4y\\geq2\\end{matrix}\\right.$
 
-C. $\left\{\begin{matrix}-x-y\geq-3\\x+4y\leq2\end{matrix}\right.$
+C. $\\left\\{\\begin{matrix}-x-y\\geq-3\\\\x+4y\\leq2\\end{matrix}\\right.$
 
-D. $\left\{\begin{matrix}x+y\geq-3\\x+4y\geq2\end{matrix}\right.$
+D. $\\left\\{\\begin{matrix}x+y\\geq-3\\\\x+4y\\geq2\\end{matrix}\\right.$
 
-FLAG: image missing
+Answer: A
 
-Note: The coordinate-plane figure showing the two boundary lines and which region between them is shaded is missing from the transcribed source. In the original paper, the two lines have intercepts at $(3,0)$ and $(0,3)$ (giving $x+y=3$) and at $(2,0)$ and $(0,\frac{1}{2})$ (giving $x+4y=2$), with the region shaded above both lines ($x+y\geq3$, written as $-x-y\leq-3$, and $x+4y\geq2$, matching A), but because the shaded figure is absent the question is left flagged.
+**Step 1: Read the first boundary line.** It crosses the axes at $(3,0)$ and $(0,3)$. Its intercept form is therefore $\\frac{x}{3}+\\frac{y}{3}=1$, which simplifies to $x+y=3$.
+
+**Step 2: Determine the shaded side of the first line.** The shaded region lies above this descending line. A point in the shaded region, such as $(0,4)$, gives $0+4\\geq3$. Thus the inequality is $x+y\\geq3$, equivalently $-x-y\\leq-3$.
+
+**Step 3: Read the second boundary line.** Its intercepts are $(2,0)$ and $(0,\\frac12)$. Its equation is $\\frac{x}{2}+\\frac{y}{1/2}=1$, so $x+4y=2$.
+
+**Step 4: Determine the shaded side of the second line.** The shaded region is also above this line. Testing $(0,4)$ gives $0+4(4)\\geq2$, so the inequality is $x+4y\\geq2$.
+
+Combining both inequalities gives $-x-y\\leq-3$ and $x+4y\\geq2$, which is **Option A**.
 
 ## Q42
 
