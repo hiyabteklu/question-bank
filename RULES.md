@@ -155,3 +155,15 @@ These rules apply when the explanations are placed under the questions of an exa
 - Do not discuss or disprove the wrong options. Show only how to reach the correct one.
 - Write math as native Word equations, not as LaTeX text.
 - If a question is broken, add a short line beginning `Note:` that says exactly what is wrong. Do not force an answer.
+
+## 12. Clean text for a commercial quiz app
+
+The explanations are shown to students inside a paid quiz app. The student has already read the question and the options on the same screen. Write only the content, never talk about the exercise itself.
+
+- Never refer to the question, the options, the choices, the list or the stem. Banned: "The question asks", "The question says", "Of the choices", "Among the options", "the other states in the list", "the correct option", "this is why it is the answer".
+- Never restate the question before answering it. Start with the first fact or the first step of the working.
+- Do not close with a sentence that names or confirms the answer ("which is why it is the idea tied to X", "X is therefore the achievement", "so the answer is X"). End on the last fact or the last line of working.
+- Do not use filler openers or linking tags such as "Note that", "Thus we see", "As we can see", "In other words". Say the fact.
+- Do not add lessons about how to answer exam questions. Teach the subject only.
+- Keep it clean and neutral: plain sentences, no exclamation marks, no rhetorical questions, no emoji, no decorative text.
+- Before saving, search every explanation for: question, option, choice, list, therefore, which is why, which means. Rewrite any sentence that is there only to point back at the exercise.
