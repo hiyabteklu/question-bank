@@ -40,9 +40,7 @@ D. Speculation
 
 Answer: B
 
-Devaluation is the lowering of the value of something, most often a country's currency measured against other currencies. The opposite is a rise in value, and the word for that rise is appreciation: a currency appreciates when it buys more foreign money than it did before.
-
-Reduction is the trap here. It is close in meaning to devaluation, so it is a synonym, and antonym items often place a synonym among the choices on purpose.
+Devaluation is an official lowering of the value of a currency relative to other currencies. Its opposite is appreciation, which is an increase in the value of a currency or asset over time.
 
 ## Q2
 
@@ -58,9 +56,7 @@ D. Modernist
 
 Answer: A
 
-A prospect looks forward. It is what lies ahead, as in "the prospects of a young graduate". Retrospect looks back at what has already happened, as in "in retrospect, we should have left earlier". Both words are built on the root *spect*, which means "to look", and the prefixes *pro-* (forward) and *retro-* (backward) point the look in opposite directions.
-
-Traditional and modernist describe old and new styles of thought. They are opposites of each other, but neither one is the opposite of looking ahead.
+Prospect (from Latin *pro-*, forward, and *specere*, to look) means looking forward to future possibilities or expectations. Its opposite is retrospect (from *retro-*, backward), which means looking back at past events.
 
 ## Q3
 
@@ -76,9 +72,7 @@ D. Wandering
 
 Answer: A
 
-Distraction is the pulling of attention away from the task in hand. Its opposite is attention held firmly on one thing, which is concentration. A student who is distracted by noise cannot concentrate, so the two words stand for losing focus and keeping it.
-
-Interference and wandering both describe attention being disturbed, so they sit on the same side as distraction and are the pull of the wrong options.
+Distraction is the diversion of attention away from a chosen object or task. Its opposite is concentration, which is the focusing of mental attention on a single task or subject.
 
 ## SECTION
 
@@ -100,9 +94,7 @@ D. Irrigation
 
 Answer: B
 
-Abundance means a quantity that is more than enough. The sentence uses it to say that Ethiopia has so much water that it is called the water tower of Africa. Plenitude means the state of being full or plentiful, and it carries the same sense of large quantity.
-
-Drainage, confluence and irrigation all belong to the vocabulary of water, which can pull a student toward them. They name processes or places (the removal of water, the meeting of two rivers, the supply of water to farmland) and none of them says that there is a lot of it.
+Abundance means a very large or plentiful quantity of something. Plenitude has the same meaning of fullness or a great supply.
 
 ## Q5
 
@@ -118,9 +110,7 @@ D. Perpetual
 
 Answer: A
 
-In this sentence regular means happening again and again, at intervals. That is why the sentence can speak of "regular drought": the droughts keep coming back. Frequent has the same meaning of occurring often.
-
-Constant and perpetual describe something that never stops, which is stronger than what the sentence says. A drought that returns is not a drought that never ends. Unpredictable runs against the idea of regular, because a regular event follows a pattern.
+In this context, regular describes events that recur repeatedly at intervals over time. Frequent is closest in meaning, denoting something that happens often or at short intervals, whereas constant and perpetual denote something continuous that never stops.
 
 ## Q6
 
@@ -136,9 +126,7 @@ D. Explosion
 
 Answer: B
 
-Invention is the bringing of something new into existence or into knowledge, and in everyday use it overlaps with discovery. Both words name the act of making a new thing known, which is the act the sentence refers to. Einstein is remembered as having regretted the part he played in the events that led to the bomb, and the sentence is about that regret.
-
-Explosion is the trap. It belongs to the world of the bomb, but it names what the bomb does, while the word in bold names how the bomb came to be. Exploration means travelling to study unknown places, and extinction means dying out completely.
+Invention is the creation or finding of a new device, method or process, and in general usage it is closest in meaning to discovery, which is the act of finding or bringing to light something previously unknown.
 
 FIXED: In the copy the word in bold was "regrettable", and none of the options is a synonym of it. The options only suit "invention", whose closest synonym is Discovery, so the bold was moved to "invention".
 
@@ -156,9 +144,7 @@ D. Approved
 
 Answer: B
 
-To revoke is to take back something that was granted, such as a licence, an order or, in this sentence, a contract. The company has ended the contract, and cancelled says the same thing.
-
-Revised is the trap. It means changed, and a revised contract is still a contract. Endorsed and approved mean the opposite of taking something back.
+To revoke a contract, law or licence means to officially annul or withdraw it so that it is no longer valid. Cancelled has the same meaning of officially terminating an agreement.
 
 ## SECTION
 
@@ -180,9 +166,7 @@ D. Glacier
 
 Answer: B
 
-Start by putting the first pair into a sentence: a rainbow is made up of spectra, the bands of coloured light that spread out when sunlight is split. The link is a whole and the parts it is built from. A constellation is a pattern made of stars, so star completes the pair in the same way.
-
-Blue is a part of a spectrum, which makes it tempting, but the link has to be carried across to the constellation, and blue is not part of one. An oasis and a glacier are places on the earth.
+The relationship is whole to constituent part: a rainbow is composed of spectra of light, and a constellation is a group or pattern composed of stars.
 
 ## Q9
 
@@ -198,9 +182,7 @@ D. Necklace
 
 Answer: B
 
-Goggles are worn to protect the eyes, so the link is an item of protective gear and the part of the body it guards. The forehead is part of the head, and the gear made to protect the head is a helmet.
-
-Gloves are also protective gear, but they guard the hands. A belt and a necklace are worn for support or decoration and do not guard anything.
+The relationship is body part to protective gear worn over it: goggles are worn to protect the eyes, and a helmet is worn to protect the head and forehead.
 
 ## Q10
 
@@ -216,9 +198,7 @@ D. Desertification
 
 Answer: D
 
-A wildfire burns forests down, and the lasting damage it leaves on the land is deforestation. A drought is a long spell without rain, and its lasting result on the land is desertification, the turning of dry land into desert. Both links join a natural event with the damage it leaves behind.
-
-Flooding is tempting because it is also a natural hazard, but it is an excess of water, the opposite of drought, so it cannot be the result of one.
+The relationship is natural hazard to the long-term environmental degradation it causes: a wildfire causes deforestation, and a prolonged drought causes desertification.
 
 ## Q11
 
@@ -234,7 +214,7 @@ D. Horn
 
 Answer: B
 
-A crown is the headgear by which a king's rank is recognised, so the link is a person and the item worn as the sign of their office. An archpriest, a chief priest, is likewise marked by a special head covering that goes with the rank. Screeches and whistles are sounds and a horn is an instrument, and none of them is something worn.
+The relationship is office-holder to the head covering worn as an emblem of rank: a king wears a crown, and an archpriest wears distinctive priestly headgear.
 
 ## Q12
 
@@ -250,9 +230,7 @@ D. Wisdom
 
 Answer: B
 
-Ambitiousness is a trait that shows in what a person does, so it belongs to the behavioural kind of quality. The second word in the pair is the category the first word falls under. Elegance is about how someone looks or carries themselves, which is a physical quality.
-
-Modesty is a trap because it is another trait, and a student looking for a similar word would choose it. The pair, however, asks for the category and not for a second trait. Faith and wisdom are qualities of mind or belief.
+The relationship is personal trait to the category of attribute it belongs to: ambitiousness is a behavioral trait, whereas elegance of appearance and bearing is a physical attribute.
 
 ## SECTION
 
@@ -280,9 +258,7 @@ D. Mechanization and industrialization
 
 Answer: C
 
-The first paragraph ends by naming the enduring legacies: literary traditions, religious antiquity and political sovereignty. Option C pairs two of them. Literacy stands for the literary tradition, which the second paragraph backs with Ethiopia's own alphabet and its translated texts, and sovereignty is the third legacy listed.
-
-The other options are about the economy, and the author never discusses industry or trade. The passage is about culture and history.
+Paragraph 1 identifies Ethiopia's enduring legacies as "its literary traditions, religious antiquity and political sovereignty," and paragraph 2 elaborates on its indigenous script, written literature, and political sovereignty. Literacy and sovereignty directly correspond to two of these legacies.
 
 ## Q14
 
@@ -298,9 +274,7 @@ D. Mysterious
 
 Answer: A
 
-The opening sentence says the Western media tied Ethiopia to war, disease and famine, and the next sentence says Ethiopia's history and culture are far greater than all of that. So the media took a country with a long cultural record and reduced it to its worst moments. That treatment harms the country's image and hides what is valuable in it, which is what destructive describes.
-
-Objective would mean fair and balanced, and the author's whole point is that the coverage was not. Constructive and mysterious have no support in the passage.
+Paragraph 1 states that the Western media associated Ethiopia exclusively with war, disease and mass starvation while ignoring a history and culture far greater than those tragedies. By reducing the nation's image to disasters and obscuring its cultural heritage, the media's portrayal was destructive.
 
 ## Q15
 
@@ -316,9 +290,7 @@ D. Italy
 
 Answer: C
 
-The last sentence of the passage says that in Africa's colonial history Ethiopia was much less a victim than an astute player, to the point of winning territorial concessions from a European power. A country that is called much less a victim is the one with fewer victims of colonial rule.
-
-Italy appears in the passage as a power that had to give way, so it is not described as a victim. Great Britain and Imperial Egypt are not discussed at all.
+The final sentence of paragraph 2 states that "in Africa's colonial history, Ethiopia was much less a victim than an astute player in the imperial game," identifying Ethiopia as the African country that suffered least as a victim of colonial subjugation.
 
 ## Q16
 
@@ -334,9 +306,7 @@ D. Borrowed
 
 Answer: B
 
-Indigenous describes people, languages or things that originate in a place and belong to it naturally. In the passage the Greek, Arabic and Coptic texts are translated into indigenous languages, which are the languages of the country itself, so local can replace the word without changing the meaning.
-
-Exotic is the usual mix-up. It means foreign and unusual, which is close to the reverse of indigenous. Foreign and borrowed are reversed in meaning too.
+Indigenous means originating or occurring naturally in a particular place; native. In the phrase "into indigenous languages," it refers to the local languages of Ethiopia.
 
 ## Q17
 
@@ -352,9 +322,7 @@ D. Diplomacy
 
 Answer: B
 
-An imperial game is a contest played between empires. The setting is Africa's colonial history, when European powers competed with one another to claim territory. The author says that Ethiopia, instead of being a victim of this contest, played in it with skill, and the phrase therefore stands for European colonial ambition.
-
-Diplomacy is the tempting choice, because Ethiopia used negotiation to win concessions. That describes how Ethiopia played, though, and not what the game was.
+In the context of Africa's colonial history and rivalries among European powers such as Italy, the phrase "the imperial game" refers to European colonial ambition and competition for empire in Africa.
 
 ## SECTION
 
@@ -378,9 +346,7 @@ D. Migration and resource allocation.
 
 Answer: B
 
-The first sentence of paragraph 1 names the two concerns that need attention in any development initiative: social development and human development. The question puts the same statement into a fill-in form, so the pair that completes it is social and human development.
-
-Poverty and prosperity are tempting because paragraph 2 talks about living standards and income. Those are results that development aims at, though, and not the two concerns the writer says it must give priority to.
+The opening sentence of paragraph 1 states that the two contemporary concerns requiring attention in any development initiative are social and human development.
 
 ## Q19
 
@@ -396,9 +362,7 @@ D. Concurrent time
 
 Answer: D
 
-Contemporary means belonging to the same period of time as the speaker, which in this sentence is the present age. Two contemporary concerns are concerns of our own time. Concurrent means happening at the same time, so concurrent time carries the same idea.
-
-Controversial looks and sounds alike, since both words start with the same letters, but it means causing disagreement. Foreseeable future and glorious past point to time that is not the present.
+Contemporary means existing or occurring at the present or same period of time, which corresponds to concurrent time.
 
 ## Q20
 
@@ -414,9 +378,7 @@ D. Respect for cultural diversity
 
 Answer: C
 
-In a question with NOT, the answer is the option that goes against the passage. Paragraph 1 asks for participatory or bottom-up approaches, in which ordinary people take part in the decisions that affect them, and it lists empowerment among the issues needing attention. A top-down approach is the reverse: decisions are made by those in authority and passed down to the people without their share in them.
-
-Integration of social and economic components, empowerment and respect for diversity all fit with that participatory idea.
+Paragraph 1 states that development requires "encouraging participatory or bottom-up approaches" and "empowerment." A top-down approach, in which decisions are imposed from above without grassroots participation, is the opposite of participatory democratic development.
 
 ## Q21
 
@@ -432,9 +394,7 @@ D. fulfilment of mankind's basic needs
 
 Answer: D
 
-Such is a pointer word, and it refers to something that has just been mentioned. The sentence before it states the primary objective of development: fulfilment of the basic needs of mankind and improvement of the living standard. The next sentence speaks of achievements which fulfil such requirements, meaning achievements that meet those needs, so the pointer goes back to the fulfilment of basic needs.
-
-Expectations of future generations appears earlier, in a different sentence, and does not describe requirements that achievements can fulfil.
+In paragraph 2, the preceding sentence states that "Fulfilment of basic needs of mankind and improving the living standard of the people should be the primary objective of development." The phrase "Achievements which fulfil such requirements" in the next sentence refers directly back to the fulfilment of mankind's basic needs.
 
 ## Q22
 
@@ -450,9 +410,7 @@ D. The people
 
 Answer: C
 
-The sentence says "We need to ensure that development initiatives are geared towards the needs of the present generation". The speaker is talking about the people who design and carry out development initiatives, because only they can make sure the initiatives are pointed in a certain direction. Those are the planners and policy-makers.
-
-The people and future generations are the ones who benefit from the initiatives, which makes them the objects of the sentence and not the speakers. Students are not mentioned in the passage.
+In the sentence "We need to ensure that development initiatives are geared towards meeting the needs of the present generation," the pronoun "We" refers to those responsible for designing and directing development initiatives, namely development planners and policy-makers.
 
 ## SECTION
 
@@ -476,9 +434,7 @@ D. American slaves were liberated before the civil war
 
 Answer: A
 
-A conclusion has to follow from what the statement says, and cannot bring in new facts. The statement credits Lincoln's vigorous action in a national emergency with preserving the Union, which means a leader's determination kept the country from falling apart. Balkanization is the breaking up of a country into smaller, often hostile states, so option A states the same lesson in general form.
-
-Options C and D say slavery ended before the civil war. The statement does not say so, and in history the abolition came during and after the war. Option B brings in Africa, which the statement never mentions.
+The premise states that Lincoln's vigorous executive leadership during a national emergency preserved the Union and national unity. It follows that determined leadership can save a nation from breaking apart into fragments (balkanization).
 
 ## Q24
 
@@ -496,9 +452,7 @@ D. The population of Ethiopia is far less than that of Nigeria and Egypt.
 
 Answer: D
 
-The statement is a ranking: Nigeria comes first, Egypt second and Ethiopia third. A ranking gives order and nothing more, so what it tells us is that Ethiopia has fewer people than Egypt and Nigeria. It gives no ratios and does not make any two countries equal.
-
-Option D is the only one that does not clash with this order. A and B make two ranked countries equal in size, which a strict ranking does not allow, and C states a ratio of two that the statement never mentions. The word "far" in D is stronger than the statement strictly supports, but D is still the one that follows. The question asks us to treat the statement as given, so actual census figures do not come into it.
+The premise establishes a strict population ranking: Nigeria first, Egypt second, and Ethiopia third. The only conclusion consistent with this ordering is that Ethiopia's population is smaller than that of both Nigeria and Egypt.
 
 ## Q25
 
@@ -524,9 +478,7 @@ D. Only scenario IV would
 
 Answer: C
 
-For this kind of item we ask which outcomes fit naturally with the situation described, without adding facts. Workers want higher pay because living costs have risen, and their union is threatening a strike. A company in that position can settle the matter with a fair increase (scenario II), and whatever it does is governed by the contract between the company and its staff, so the result depends on that agreement (scenario III).
-
-Scenario I, sacking the union leaders, would make the conflict worse, and nothing in the statement points to it. Scenario IV has no base either, since the workers are asking for more from their contract, not leaving it. That leaves II and III together, which is option C.
+In a labor dispute over rising living costs and a threatened strike, granting a reasonable salary increment to resolve the dispute (Scenario II) and settling the matter according to the binding employment contract between the signatories (Scenario III) are the two sound institutional responses.
 
 ## Q26
 
@@ -552,9 +504,7 @@ D. Conclusions I, II and IV would follow
 
 Answer: C
 
-The problem stated is a gap: there are too few resources for the number of people. A gap can be closed from either side, by slowing the growth of the population (conclusion I) and by putting the available natural resources to use (conclusion II). Both answer the stated problem directly, so both follow.
-
-Conclusion III moves people to other countries and does not close the gap, and nothing in the statement asks for it. Conclusion IV, holding to traditional farming, does not raise output and would not help feed a growing population.
+Because the socio-economic pressure arises from an imbalance between rapid population growth and available natural resources, addressing both sides of the imbalance—controlling population growth (I) and mobilizing natural resources effectively (II)—logically follows.
 
 ## Q27
 
@@ -578,9 +528,7 @@ D. Not given
 
 Answer: A
 
-The war is between two states that used to be parts of one union. The breaking up of a large state into smaller ones, which is what balkanization means, has here been followed by war and by the loss of lives and resources. The lesson for other countries is that such fragmentation can lead to socio-political and economic crisis, and that is conclusion I.
-
-Conclusion II asks for interference to be tolerated, which the statement does not support. Conclusion III says East-West rivalry is no longer a threat to peace, and a war of this size points the other way. Both are opinions added to the statement and are not drawn from it.
+The premise notes that two states that were once integral parts of a single country (the USSR) are now engaged in a war that has destroyed thousands of lives and vast resources. The general implication is that the fragmentation (balkanization) of a unified state can lead to severe socio-political and economic crisis (Conclusion I).
 
 ## Q28
 
@@ -596,9 +544,7 @@ D. All high-achievers in the entrance exam are guaranteed graduation
 
 Answer: C
 
-A paradox is a result that goes against what we would expect. We would expect high scores in the entrance examination to lead to success in the first year, and the sentence says they do not. The option that fits has to explain this surprise, and C does: if such students are not necessarily intelligent but are opportunistic, their high scores were not a sign of real ability, and that is why they struggle.
-
-A and D state the very pattern the sentence denies, that top candidates are certain to do well. B is about average learners, a different group from the one in the sentence. When a sentence begins with "paradoxically", an option that simply restates the expected pattern can be rejected at once.
+The statement presents a paradox: candidates who scored high marks on the entrance examination fail to cope with freshman university coursework. This discrepancy is explained if their examination scores reflected short-term opportunism rather than genuine academic ability.
 
 ## Q29
 
@@ -614,9 +560,7 @@ D. No justice could be done to student evaluation
 
 Answer: C
 
-If evaluation is nothing more than enforcing academic justice, marks should reflect academic performance and nothing else. Any requirement that has nothing to do with academic work would bring in something foreign to that justice, so such requirements should be kept out of the evaluation. That is what option C says.
-
-Options A and B call evaluation personal or subjective, which is contrary to justice, since justice applies one standard to everyone. Option D denies that justice can be done at all, which rejects the statement.
+If student evaluation is strictly the enforcement of academic justice, then grades must be based solely on academic merit, and non-academic factors must not be allowed to influence the evaluation.
 
 ## Q30
 
@@ -632,6 +576,4 @@ D. Diplomats are not ordinary individuals
 
 Answer: D
 
-Diplomatic immunity places diplomats beyond the reach of the ordinary law of the country where they serve. A privilege of this kind is given because of the office a person holds and is not open to everyone, so by implication diplomats have a status that ordinary individuals do not.
-
-Option A is the contrary idea, because a special privilege marks a difference between people. Option B is also doubtful, since immunity is itself a difference in treatment. Option C goes beyond the statement by judging that the privilege cannot be defended.
+Because diplomatic immunity grants diplomats legal exemptions that do not apply to the general public, it follows by implication that diplomats hold a special legal status distinct from that of ordinary individuals.

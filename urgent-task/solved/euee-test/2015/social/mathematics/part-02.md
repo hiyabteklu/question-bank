@@ -20,23 +20,9 @@ D. 21.2
 
 Answer: D
 
-To calculate the mean $\bar{x}$ of grouped data, we represent each class interval by its class mark (midpoint) $x_i = \frac{\text{lower limit} + \text{upper limit}}{2}$, multiply each midpoint by its class frequency $f_i$, and divide the sum of those products by the total frequency $N = \sum f_i$:
+The class midpoints are $x_1 = 18$, $x_2 = 21$, $x_3 = 24$ and $x_4 = 27$, with total frequency $N = 10 + 11 + 6 + 3 = 30$:
 
-$$\bar{x} = \frac{\sum f_i x_i}{\sum f_i}$$
-
-First find the midpoint $x_i$ of each of the four age classes:
-
-For $17\text{--}19$: $x_1 = \frac{17 + 19}{2} = 18$, with $f_1 = 10$
-
-For $20\text{--}22$: $x_2 = \frac{20 + 22}{2} = 21$, with $f_2 = 11$
-
-For $23\text{--}25$: $x_3 = \frac{23 + 25}{2} = 24$, with $f_3 = 6$
-
-For $26\text{--}28$: $x_4 = \frac{26 + 28}{2} = 27$, with $f_4 = 3$
-
-Now compute the total number of students $N = 10 + 11 + 6 + 3 = 30$ and the weighted sum $\sum f_i x_i$:
-
-$$\bar{x} = \frac{10(18) + 11(21) + 6(24) + 3(27)}{30} = \frac{180 + 231 + 144 + 81}{30} = \frac{636}{30} = 21.2\text{ years}$$
+$$\bar{x} = \frac{\sum f_i x_i}{N} = \frac{10(18) + 11(21) + 6(24) + 3(27)}{30} = \frac{180 + 231 + 144 + 81}{30} = \frac{636}{30} = 21.2\text{ years}$$
 
 ## Q35
 
@@ -52,25 +38,7 @@ D. $q\Rightarrow\neg p$
 
 Answer: C
 
-Work backward from the truth rule for an implication $A \Rightarrow B$: a conditional statement is False in only one situation—when the hypothesis $A$ is True and the conclusion $B$ is False.
-
-Since $\bigl[(p \Rightarrow q) \land r\bigr] \Rightarrow q$ is False, its conclusion $q$ must be False ($q \equiv F$) and its hypothesis $(p \Rightarrow q) \land r$ must be True.
-
-Next, a conjunction $X \land Y$ is True only when both $X$ and $Y$ are True. So both $r$ and $p \Rightarrow q$ must be True ($r \equiv T$). Finally, because $q$ is already known to be False, the implication $p \Rightarrow F$ can be True only when $p$ is False ($p \equiv F$). Thus we have deduced all three truth values:
-
-$$p \equiv F, \qquad q \equiv F, \qquad r \equiv T$$
-
-Be careful with the wording of the question: it asks for the choice whose *converse* is True! The converse of a conditional $U \Rightarrow V$ is $V \Rightarrow U$ (swapping hypothesis and conclusion):
-
-Converse of A ($p \Rightarrow \neg q$) is $\neg q \Rightarrow p$, which has truth value $T \Rightarrow F \equiv F$.
-
-Converse of B ($p \Rightarrow r$) is $r \Rightarrow p$, which has truth value $T \Rightarrow F \equiv F$.
-
-Converse of C ($r \Rightarrow q$) is $q \Rightarrow r$, which has truth value $F \Rightarrow T \equiv T$.
-
-Converse of D ($q \Rightarrow \neg p$) is $\neg p \Rightarrow q$, which has truth value $T \Rightarrow F \equiv F$.
-
-Only option C has a converse that evaluates to True.
+An implication $A \Rightarrow B$ is False only when $A$ is True and $B$ is False. For $\bigl[(p \Rightarrow q) \land r\bigr] \Rightarrow q$ to be False, $q \equiv F$ and $(p \Rightarrow q) \land r \equiv T$, which requires $r \equiv T$ and $p \Rightarrow F \equiv T$, so $p \equiv F$. The converse of $r \Rightarrow q$ is $q \Rightarrow r$, which has truth value $F \Rightarrow T \equiv T$.
 
 ## Q36
 
@@ -86,17 +54,7 @@ D. If people of Ethiopia would not go to other nations, then life in Ethiopia wa
 
 Answer: D
 
-Let $p$ be the hypothesis ("life in Ethiopia was simpler") and $q$ be the conclusion ("people in Ethiopia would not go to other nations"), so the original sentence is "If $p$, then $q$" ($p \Rightarrow q$).
-
-Do not confuse the three related conditional forms:
-
-The converse swaps the two clauses without negating either one: "If $q$, then $p$" ($q \Rightarrow p$).
-
-The inverse negates both clauses in their original order: "If $\neg p$, then $\neg q$" ($\neg p \Rightarrow \neg q$, which is option B).
-
-The contrapositive both swaps and negates the two clauses: "If $\neg q$, then $\neg p$" ($\neg q \Rightarrow \neg p$, which is option C).
-
-Simply swapping $p$ and $q$ to form the converse $q \Rightarrow p$ gives: "If people of Ethiopia would not go to other nations, then life in Ethiopia was simpler," which is option D.
+The converse of a conditional statement "If $p$, then $q$" ($p \Rightarrow q$) is "If $q$, then $p$" ($q \Rightarrow p$). Interchanging the hypothesis and conclusion gives: "If people of Ethiopia would not go to other nations, then life in Ethiopia was simpler."
 
 ## Q37
 
@@ -112,19 +70,9 @@ D. $(5i+9i)i^2=14i$
 
 Answer: B
 
-Powers of the imaginary unit $i$ repeat in a cycle of length $4$: $i^1 = i$, $i^2 = -1$, $i^3 = -i$ and $i^4 = 1$. To simplify any higher power $i^n$, divide the exponent $n$ by $4$ and keep only the remainder:
+Since $i^5 = i^{4+1} = i$ and $i^{10} = (i^4)^2 i^2 = -1$:
 
-$$i^5 = i^{4(1) + 1} = i^1 = i, \qquad i^{10} = i^{4(2) + 2} = i^2 = -1$$
-
-Now substitute $i^5 = i$ and $i^{10} = -1$ into the left-hand side of option B and group the real parts and imaginary parts together:
-
-$$(x + yi) + x i^5 - y i^{10} = x + yi + xi - y(-1)$$
-
-$$= (x + y) + (x + y)i$$
-
-which matches the right-hand side of B identically.
-
-Checking the others shows their sign errors: in A, $(b+bi)i = bi + bi^2 = -b + bi$, so the sum is $(a-b) + 2bi$; in C, $\sqrt{169} = 13$, so $(-7 - 13)i = -20i$ and the sum is $3 - 8i$; and in D, $(14i)i^2 = -14i$.
+$$(x + yi) + x i^5 - y i^{10} = x + yi + xi - y(-1) = (x + y) + (x + y)i$$
 
 ## Q38
 
@@ -140,17 +88,7 @@ D. $(a-bi)(-a-bi)=a^2+b^2$
 
 Answer: B
 
-To multiply two complex numbers, expand the product using the distributive property (FOIL) and replace $i^2$ with $-1$. Let us expand the product in option B:
-
-$$\left(\sqrt{5} - 2i\right)\left(-\sqrt{7} + 3i\right) = \sqrt{5}\left(-\sqrt{7}\right) + \sqrt{5}(3i) - 2i\left(-\sqrt{7}\right) - 2i(3i)$$
-
-$$= -\sqrt{35} + 3\sqrt{5}\,i + 2\sqrt{7}\,i - 6i^2$$
-
-Since $i^2 = -1$, the last term $-6i^2$ becomes $-6(-1) = +6$. Grouping the real terms and factoring $i$ out of the imaginary terms gives:
-
-$$(6 - \sqrt{35}) + \left(3\sqrt{5} + 2\sqrt{7}\right)i$$
-
-which is the exact expression in B. (Notice that in A, a complex number times its conjugate is $(x+yi)(x-yi) = x^2 + y^2$, whereas in D, $(a-bi)(-a-bi) = -(a^2 - b^2) + 2abi$.)
+$$\left(\sqrt{5} - 2i\right)\left(-\sqrt{7} + 3i\right) = -\sqrt{35} + 3\sqrt{5}\,i + 2\sqrt{7}\,i - 6i^2 = (6 - \sqrt{35}) + \left(3\sqrt{5} + 2\sqrt{7}\right)i$$
 
 ## Q39
 
@@ -166,21 +104,9 @@ D. $x=\frac{\begin{vmatrix}1&1&-1\\2&-1&2\\-1&1&1\end{vmatrix}}{\begin{vmatrix}3
 
 Answer: D
 
-Cramer's Rule expresses each unknown in a linear system $A\mathbf{x} = \mathbf{b}$ (when $|A| \neq 0$) as a ratio of two determinants:
+By Cramer's rule, $x = \frac{|A_x|}{|A|}$, where $|A|$ is the determinant of the coefficient matrix and $|A_x|$ is obtained by replacing the first column of $|A|$ with the column of constant terms $(1, 2, -1)^T$:
 
-$$x = \frac{|A_x|}{|A|}, \qquad y = \frac{|A_y|}{|A|}, \qquad z = \frac{|A_z|}{|A|}$$
-
-The denominator in every case is the determinant $|A|$ of the coefficient matrix, read straight from the left-hand sides of the three equations:
-
-$$|A| = \begin{vmatrix} 3 & 1 & -1 \\ 2 & -1 & 2 \\ -1 & 1 & 1 \end{vmatrix}$$
-
-Notice that choices A, B and C all printed $-2$ instead of $-1$ in the top-right corner of the denominator determinant!
-
-For the variable $x$ (the first unknown), the numerator determinant $|A_x|$ is obtained by replacing the *first column* of $|A|$ with the column of right-hand constants $\begin{pmatrix}1 \\ 2 \\ -1\end{pmatrix}$ while keeping the second and third columns untouched:
-
-$$|A_x| = \begin{vmatrix} 1 & 1 & -1 \\ 2 & -1 & 2 \\ -1 & 1 & 1 \end{vmatrix}$$
-
-Dividing $|A_x|$ by $|A|$ gives the exact ratio shown in option D.
+$$x = \frac{\begin{vmatrix} 1 & 1 & -1 \\ 2 & -1 & 2 \\ -1 & 1 & 1 \end{vmatrix}}{\begin{vmatrix} 3 & 1 & -1 \\ 2 & -1 & 2 \\ -1 & 1 & 1 \end{vmatrix}}$$
 
 ## Q40
 
@@ -196,15 +122,7 @@ D. Birr 1654
 
 Answer: B
 
-When principal $P$ is invested at a nominal annual rate $r$ compounded $m$ times per year for $t$ years, the interest rate per compounding period is $i = \frac{r}{m}$, the total number of compounding periods is $n = mt$, and the accumulated amount $A$ at the end of $t$ years is:
-
-$$A = P(1 + i)^n = P\left(1 + \frac{r}{m}\right)^{mt}$$
-
-Here $P = 5000\text{ Birr}$, $r = 14\% = 0.14$, compounding is semi-annual ($m = 2$ times per year), and $t = 2\text{ years}$. That gives a semi-annual interest rate of $i = \frac{0.14}{2} = 0.07$ ($7\%$ per half-year) over $n = 2 \times 2 = 4$ half-year periods:
-
-$$A = 5000(1.07)^4 = 5000(1.31079601) \approx 6553.98 \approx 6554\text{ Birr}$$
-
-Watch out for the trap in option A ($6554\text{ Birr}$)! That figure is the total balance (principal plus interest), whereas the question asks specifically for the *total interest earned* ($I = A - P$):
+$$A = P\left(1 + \frac{r}{m}\right)^{mt} = 5000\left(1 + \frac{0.14}{2}\right)^{2(2)} = 5000(1.07)^4 \approx 6553.98\text{ Birr}$$
 
 $$I = A - P \approx 6554 - 5000 = 1554\text{ Birr}$$
 
@@ -242,21 +160,9 @@ D. $1+16+81+256+\cdots=\sum_{n=0}^{\infty}(1+n)^4$
 
 Answer: D
 
-To check whether a sigma ($\sum$) expression matches an expanded series, plug in the starting value of the index and the next few integer values to see if it generates the exact terms on the left:
+Substituting $n = 0, 1, 2, 3, \dots$ into $\sum_{n=0}^{\infty}(1 + n)^4$ gives:
 
-In option D, the index $n$ starts at $n = 0$ in the formula $(1 + n)^4$:
-
-For $n = 0$: $(1 + 0)^4 = 1^4 = 1$
-
-For $n = 1$: $(1 + 1)^4 = 2^4 = 16$
-
-For $n = 2$: $(1 + 2)^4 = 3^4 = 81$
-
-For $n = 3$: $(1 + 3)^4 = 4^4 = 256$
-
-This produces $1 + 16 + 81 + 256 + \cdots$, so D is true.
-
-Why are A, B and C wrong? In A, starting $2k + 1$ at $k = 1$ gives $2(1) + 1 = 3$ as the first term, missing the initial $1$ (it would need $2k - 1$ for $k \geq 1$). In B and C, the upper limits of summation were wrongly doubled to $2n$ and $2k$ instead of keeping $n$ and factoring out the constant $2$: $(x_1+\cdots+x_n)+(y_1+\cdots+y_n) = \sum_{j=1}^n (x_j+y_j)$ and $2y_1+\cdots+2y_k = 2\sum_{i=1}^k y_i$.
+$$(1+0)^4 + (1+1)^4 + (1+2)^4 + (1+3)^4 + \cdots = 1^4 + 2^4 + 3^4 + 4^4 + \cdots = 1 + 16 + 81 + 256 + \cdots$$
 
 ## Q43
 
@@ -272,27 +178,11 @@ D. 0
 
 Answer: C
 
-By the Fundamental Theorem of Linear Programming, a linear objective function $Z = 2x - 5y$ on a bounded convex polygonal feasible region attains its maximum and minimum values at the corner points (vertices) of the feasible region.
+The corner points of the bounded feasible region in the first quadrant are $(0, 0)$, $(2, 0)$, $(0, 2)$ and the intersection of $3x + 2y = 6$ and $2x + 5y = 10$ at $\left(\frac{10}{11}, \frac{18}{11}\right)$. Evaluating $Z = 2x - 5y$ at each corner point gives:
 
-Let us find the corner points in the first quadrant ($x \geq 0, y \geq 0$) bounded by $3x + 2y \leq 6$ and $2x + 5y \leq 10$:
+$$Z(0, 0) = 0, \quad Z(2, 0) = 4, \quad Z(0, 2) = -10, \quad Z\left(\frac{10}{11}, \frac{18}{11}\right) = -\frac{70}{11}$$
 
-On the $x$-axis ($y = 0$), the two inequalities require $3x \leq 6 \implies x \leq 2$ and $2x \leq 10 \implies x \leq 5$, so the $x$-intercept corner of the feasible region is $(2, 0)$.
-
-On the $y$-axis ($x = 0$), the two inequalities require $2y \leq 6 \implies y \leq 3$ and $5y \leq 10 \implies y \leq 2$, so the $y$-intercept corner of the feasible region is $(0, 2)$.
-
-The two boundary lines $3x + 2y = 6$ and $2x + 5y = 10$ intersect where $11x = 5(6) - 2(10) = 10 \implies x = \frac{10}{11}$ and $y = \frac{18}{11}$.
-
-Now evaluate $Z = 2x - 5y$ at each of the four corner points $(0, 0)$, $(2, 0)$, $(0, 2)$ and $\left(\frac{10}{11}, \frac{18}{11}\right)$:
-
-At $(0, 0)$: $Z = 2(0) - 5(0) = 0$
-
-At $(2, 0)$: $Z = 2(2) - 5(0) = 4$
-
-At $(0, 2)$: $Z = 2(0) - 5(2) = -10$
-
-At $\left(\frac{10}{11}, \frac{18}{11}\right)$: $Z = 2\left(\frac{10}{11}\right) - 5\left(\frac{18}{11}\right) = \frac{20 - 90}{11} = -\frac{70}{11} \approx -6.36$
-
-Comparing $0, 4, -10$ and $-\frac{70}{11}$, the smallest (minimum) value is $-10$ at $(0, 2)$. (Option A, $-\frac{150}{11}$, is a trap from arithmetic error at the intersection point, and testing $(0, 3)$ would fail the second constraint $2(0) + 5(3) = 15 \not\leq 10$.)
+The minimum value of $Z$ is $-10$ at $(0, 2)$.
 
 ## Q44
 
@@ -308,19 +198,7 @@ D. $\sum_{n=1}^{\infty}(\sqrt3)^n$
 
 Answer: B
 
-An infinite geometric series $\sum_{n=1}^\infty a r^{n-1}$ (or $\sum_{n=1}^\infty r^n$) converges to a finite sum if and only if the absolute value of its common ratio $r$ is strictly less than $1$:
-
-$$|r| < 1 \iff -1 < r < 1$$
-
-Let us check the common ratio $r$ in each of the four series:
-
-In A, $r = -3$, so $|r| = 3 > 1$ (divergent).
-
-In B, $r = \frac{1}{2}$, so $|r| = \frac{1}{2} < 1$ (convergent, with sum $\frac{1/2}{1 - 1/2} = 1$).
-
-In C, beware of the negative exponent $-n$: $\left(\frac{1}{10}\right)^{-n} = \left[\left(\frac{1}{10}\right)^{-1}\right]^n = 10^n$, so the actual common ratio is $r = 10 > 1$ (divergent).
-
-In D, $r = \sqrt{3} \approx 1.732 > 1$ (divergent).
+An infinite geometric series $\sum_{n=1}^{\infty} r^n$ converges if and only if $|r| < 1$. For $\sum_{n=1}^{\infty}\left(\frac{1}{2}\right)^n$, the common ratio is $r = \frac{1}{2}$, which satisfies $|r| < 1$. (In option C, $\left(\frac{1}{10}\right)^{-n} = 10^n$ has $r = 10 > 1$.)
 
 ## Q45
 
@@ -336,13 +214,7 @@ D. Seven months.
 
 Answer: A
 
-First find the unpaid balance remaining after her initial down payment of $870{,}000\text{ Birr}$:
-
-$$\text{Remaining balance} = 1{,}100{,}000 - 870{,}000 = 230{,}000\text{ Birr}$$
-
-Because the interest rate is $0\%$, no extra interest accrues on the balance. Dividing the remaining balance of $230{,}000\text{ Birr}$ by the fixed monthly installment of $10{,}000\text{ Birr}$ gives the number of months needed to pay off the car:
-
-$$\text{Number of months} = \frac{230{,}000}{10{,}000} = 23\text{ months}$$
+$$\text{Number of months} = \frac{1{,}100{,}000 - 870{,}000}{10{,}000} = \frac{230{,}000}{10{,}000} = 23\text{ months}$$
 
 ## Q46
 
@@ -358,9 +230,7 @@ D. The function $hg$ is continuous on the interval $(-\infty,1]$.
 
 Answer: C
 
-By the algebra of continuous functions, if a function $g$ is continuous on a set or interval $I$ and $c$ is any real constant, then the constant multiple $c g$ is also continuous on that exact same set $I$. Therefore, $3g$ is continuous on every interval where $g$ is continuous, making C true without any exception.
-
-Why do A, B and D all fail? Look at the denominator of $g(x) = \frac{x}{x - 1}$: at $x = 1$, the denominator is $1 - 1 = 0$, so $g(x)$ is undefined and has a vertical asymptote (discontinuity) at $x = 1$. Every one of the intervals given in A, B and D—namely $[-1, 1]$ and $(-\infty, 1]$—includes the point $x = 1$ (written with a closed square bracket at $1$), where $f + g$, $h - g$ and $hg$ are all undefined and discontinuous.
+Any scalar multiple $cg$ of a continuous function $g$ is continuous on every interval where $g$ is continuous. Options A, B and D are false because $g(x) = \frac{x}{x - 1}$ is undefined and discontinuous at $x = 1$, which is included in the intervals $[-1, 1]$ and $(-\infty, 1]$.
 
 ## Q47
 
@@ -376,21 +246,7 @@ D. $\lim_{x\to\sqrt5}\frac{x^2-5}{x^4-25}=\frac15$
 
 Answer: B
 
-Let us evaluate each limit carefully, paying attention to signs and factoring:
-
-In option B, substituting $x = 1$ gives the indeterminate form $\frac{0}{0}$. Factor the numerator $1 - x^2$ as a difference of squares $(1 - x)(1 + x) = -(x - 1)(1 + x)$ and cancel $x - 1$ (since $x \neq 1$ as $x \to 1$):
-
-$$\lim_{x \to 1} \frac{1 - x^2}{x - 1} = \lim_{x \to 1} \frac{-(x - 1)(1 + x)}{x - 1} = \lim_{x \to 1} -(1 + x) = -(1 + 1) = -2$$
-
-That confirms B is right.
-
-Now see where the other three go wrong:
-
-In A, $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ while the denominator is $2 - x = -(x - 2)$, so canceling leaves $-(x^2 + 2x + 4) \to -(4 + 4 + 4) = -12$, not $+12$.
-
-In C, $\lim_{x \to 10} 2^x = 2^{10} = 1024$, not $10^2 = 100$.
-
-In D, $x^4 - 25 = (x^2 - 5)(x^2 + 5)$, so canceling $x^2 - 5$ leaves $\lim_{x \to \sqrt{5}} \frac{1}{x^2 + 5} = \frac{1}{5 + 5} = \frac{1}{10}$, not $\frac{1}{5}$.
+$$\lim_{x \to 1} \frac{1 - x^2}{x - 1} = \lim_{x \to 1} \frac{-(x - 1)(1 + x)}{x - 1} = \lim_{x \to 1} -(1 + x) = -2$$
 
 ## Q48
 
@@ -406,19 +262,7 @@ D. $\lim_{x\to0^+}g(x)=1$.
 
 Answer: B
 
-Examine the limit of $f(x) = \frac{x + 7}{x^2 + 9x + 14}$ as $x \to -7$ in option B. Direct substitution gives $\frac{0}{49 - 63 + 14} = \frac{0}{0}$, so we factor the quadratic denominator $x^2 + 9x + 14 = (x + 7)(x + 2)$ and cancel the common factor $x + 7$ for $x \neq -7$:
-
-$$\lim_{x \to -7} \frac{x + 7}{(x + 7)(x + 2)} = \lim_{x \to -7} \frac{1}{x + 2} = \frac{1}{-7 + 2} = -\frac{1}{5}$$
-
-Thus B is correct.
-
-Comparing the remaining choices shows why they fail:
-
-In A, using the standard limit $\lim_{x \to 0} \frac{\sin x}{x} = 1$, we get $\lim_{x \to 0} \left(\frac{\sin x}{x} \cdot \cos x\right) = 1 \cdot \cos 0 = 1 \cdot 1 = 1 \neq 0$.
-
-In C, as $x \to 3^+$, the numerator $5x - 1 \to 14$ while the denominator $x - 3 \to 0^+$, so $\sqrt{\frac{5x-1}{x-3}} \to +\infty$.
-
-In D, as $x \to 0^+$, $\cos x \to 1$ while $\sqrt{x} \to 0^+$, so $\frac{\cos x}{\sqrt{x}} \to +\infty$.
+$$\lim_{x \to -7} f(x) = \lim_{x \to -7} \frac{x + 7}{(x + 7)(x + 2)} = \lim_{x \to -7} \frac{1}{x + 2} = \frac{1}{-7 + 2} = -\frac{1}{5}$$
 
 ## Q49
 
@@ -434,13 +278,7 @@ D. If a function f is continuous on the interval $(a,b]$, then f is continuous f
 
 Answer: C
 
-For a function to be continuous on an interval, it must be continuous (have a two-sided limit equal to the function value) at every interior point of the interval, and at any included endpoint of the interval it must be one-sided continuous from the side that lies *inside* the interval:
-
-At an included left endpoint $a$ (as in $[a, \infty)$ or $[a, b]$), numbers in the interval lie to the right of $a$, so continuity at $a$ means continuity *from the right* ($\lim_{x \to a^+} m(x) = m(a)$).
-
-At an included right endpoint $b$ (as in $(a, b]$ or $[a, b]$), numbers in the interval lie to the left of $b$, so continuity at $b$ means continuity *from the left* ($\lim_{x \to b^-} g(x) = g(b)$).
-
-Option C applies this definition accurately to $[a, \infty)$: $m$ is continuous at every interior point in $(a, \infty)$ and continuous from the right at the left endpoint $a$. Option B gets the side backwards at the right endpoint $b$ (saying "from the right of $b$" instead of "from the left of $b$"), and options A and D wrongly require continuity at excluded endpoints where the function need not even be defined.
+By definition, a function $m$ is continuous on the half-closed interval $[a, \infty)$ if and only if $m$ is continuous at every point of the open interval $(a, \infty)$ and is continuous from the right at the left endpoint $a$ ($\lim_{x \to a^+} m(x) = m(a)$).
 
 ## Q50
 
@@ -456,15 +294,7 @@ D. The derivative of a function f at a point x is the slope of a line tangent to
 
 Answer: A
 
-The two main branches of calculus—differentiation and integration—solve two different geometric and physical problems:
-
-The derivative of a function at a point is defined by the limit of the difference quotient:
-
-$$g'(t) = \lim_{x \to t} \frac{g(x) - g(t)}{x - t}$$
-
-(which is stated in words in C), measures the instantaneous rate of change of the function at that point (stated in B), and geometrically gives the slope of the line tangent to the graph at that point (stated in D).
-
-Finding the *area* of a region bounded by the graph of a function and the coordinate axes is the geometric meaning of a definite integral, not a derivative. Therefore, statement A is NOT true.
+The derivative of a function at a point is defined by the limit of the difference quotient and gives the instantaneous rate of change and the slope of the tangent line at that point. The area of a region enclosed by the graph of a function and the coordinate axes is given by a definite integral, not a derivative.
 
 ## Q51
 
@@ -502,19 +332,11 @@ D. $(-g)^{(n)}(x)=(-1)^n2^{n+1}e^{-2x},\ \forall n\in\mathbb N$.
 
 Answer: B
 
-Let us check how repeated differentiation works on both functions:
+By repeated application of the chain rule to $g(x) = e^{-2x}$, the $n$-th derivative is:
 
-First, $f(x) = x^7 - 10x^5 + x^3$ is a polynomial of degree $7$. When you differentiate $x^7$ repeatedly, its $7\text{th}$ derivative is $7! = 5040 \neq 0$, and only for $n \geq 8$ do the $n$-th derivatives of $f(x)$ (and of $\frac{1}{2}f(x)$) become zero. At $n = 6$ and $n = 7$, $f^{(6)}(x) = 5040x \neq 0$ and $f^{(7)}(x) = 5040 \neq 0$, which makes both A and C false.
+$$g^{(n)}(x) = (-2)^n e^{-2x} = (-1)^n 2^n e^{-2x}, \quad \forall n \in \mathbb{N}$$
 
-Second, for the exponential function $g(x) = e^{-2x}$, the chain rule brings down a factor of $-2$ each time we differentiate:
-
-$$g^{(1)}(x) = -2e^{-2x}$$
-
-$$g^{(2)}(x) = (-2)^2 e^{-2x}$$
-
-$$g^{(n)}(x) = (-2)^n e^{-2x} = (-1)^n 2^n e^{-2x} \quad \forall n \in \mathbb{N}$$
-
-That matches option B. (In option D, $(-g)^{(n)}(x) = -g^{(n)}(x) = (-1)^{n+1} 2^n e^{-2x}$, where the extra $+1$ belongs on the exponent of $-1$, not on the exponent of $2$.)
+For the degree-$7$ polynomial $f(x)$, $f^{(n)}(x) = 0$ only for $n \geq 8$.
 
 ## Q53
 
@@ -530,15 +352,9 @@ D. $x=32$ and $y=2$
 
 Answer: B
 
-We want to minimize the perimeter $P = 2x + 2y$ of a rectangle whose area is fixed at $xy = 64$ (with $x > 0, y > 0$). Express $y$ in terms of $x$ using the area constraint, $y = \frac{64}{x}$, and substitute into the perimeter function:
+$$xy = 64 \implies y = \frac{64}{x} \implies P(x) = 2x + 2y = 2x + \frac{128}{x}$$
 
-$$P(x) = 2x + \frac{128}{x}, \qquad x > 0$$
-
-Differentiate $P(x)$ with respect to $x$ and set $P'(x) = 0$ to find the critical point:
-
-$$P'(x) = 2 - \frac{128}{x^2} = 0 \implies x^2 = 64 \implies x = 8\text{ m}$$
-
-Since the second derivative $P''(x) = \frac{256}{x^3} > 0$ for all $x > 0$, $x = 8\text{ m}$ gives the absolute minimum perimeter, and the corresponding width is $y = \frac{64}{8} = 8\text{ m}$. This illustrates a classic geometric principle: among all rectangles with a given fixed area, the square always has the smallest perimeter.
+$$P'(x) = 2 - \frac{128}{x^2} = 0 \implies x^2 = 64 \implies x = 8\text{ m}, \quad y = \frac{64}{8} = 8\text{ m}$$
 
 ## Q54
 
@@ -554,17 +370,7 @@ D. The zeros of a given function f and cf for $c\neq0$ are identical, if it exis
 
 Answer: D
 
-A zero (or root) of a function $f$ is an input value $r$ in the domain of $f$ for which the output is zero: $f(r) = 0$.
-
-If $c \neq 0$ is any nonzero constant, then $(cf)(x) = c \cdot f(x) = 0$ if and only if $f(x) = 0$ (because a product of two numbers is zero only when at least one factor is zero, and $c \neq 0$). Scaling a graph vertically by a nonzero constant $c$ stretches or reflects the graph without ever moving where it crosses the $x$-axis, so $f$ and $cf$ have the exact same zeros.
-
-Notice the misconceptions in the other options:
-
-Option A describes the $y$-intercept $f(0)$, not a zero of $f$.
-
-In option B, $x = 3$ makes the denominator $x - 3$ equal to zero, so $3$ is not even in the domain of $h$ (and simplifying $h(x) = x^2 + 3x + 9$ for $x \neq 3$ shows $h$ has no real zeros at all).
-
-In option C, $g(x) = 0$ at $x = \pm 1$, whereas $h(x) = \frac{1}{\sqrt{1-x^2}}$ has numerator $1 \neq 0$ and is undefined at $x = \pm 1$, so $h$ has no zeros.
+For any non-zero constant $c \neq 0$, $(cf)(x) = c \cdot f(x) = 0 \iff f(x) = 0$, so $f$ and $cf$ have identical zeros whenever zeros exist.
 
 ## Q55
 
@@ -580,21 +386,9 @@ D. If $h(x)=\sqrt[3]{x}\,e^x$, then $\left.\frac{d}{dx}h(x)\right|_{x=27}=\frac{
 
 Answer: D
 
-Apply the product rule $(uv)' = u'v + uv'$ to $h(x) = \sqrt[3]{x}\,e^x = x^{1/3}e^x$ in option D:
+$$h'(x) = \frac{d}{dx}\left(x^{1/3}e^x\right) = \frac{1}{3}x^{-2/3}e^x + x^{1/3}e^x = \left(\frac{1}{3(\sqrt[3]{x})^2} + \sqrt[3]{x}\right)e^x$$
 
-$$h'(x) = \frac{d}{dx}\left(x^{1/3}\right)e^x + x^{1/3}\frac{d}{dx}\left(e^x\right) = \frac{1}{3}x^{-2/3}e^x + x^{1/3}e^x$$
-
-Factor out $e^x$ and rewrite $x^{-2/3} = \frac{1}{(\sqrt[3]{x})^2}$:
-
-$$h'(x) = \left(\frac{1}{3(\sqrt[3]{x})^2} + \sqrt[3]{x}\right)e^x$$
-
-Now evaluate at $x = 27$, using $\sqrt[3]{27} = 3$:
-
-$$h'(27) = \left(\frac{1}{3(3)^2} + 3\right)e^{27} = \left(\frac{1}{27} + 3\right)e^{27} = \frac{1 + 81}{27}e^{27} = \frac{82}{27}e^{27}$$
-
-which confirms D is true.
-
-Checking the other choices briefly: in A, $\frac{d}{dx}(x\sin x) = \sin x + x\cos x$; in B, simplifying to $x^{-3} - x^{-4}\ln x$ gives derivative $\frac{-3x - 1 + 4\ln x}{x^5} = \frac{-3x^2 - x + 4x\ln x}{x^6}$; and in C, $f'(\pi) = \frac{-1}{1 + \sin \pi} = -1 \neq 0$.
+$$h'(27) = \left(\frac{1}{3(3)^2} + 3\right)e^{27} = \left(\frac{1}{27} + 3\right)e^{27} = \frac{82}{27}e^{27}$$
 
 ## Q56
 
@@ -610,17 +404,7 @@ D. $y=2x-2$
 
 Answer: C
 
-To write the equation of the tangent line to $y = f(x)$ at the given point $(x_0, y_0) = (1, 0)$, we need the slope of the tangent line, which is the derivative $m = f'(1)$.
-
-Differentiate $f(x) = x^3 - 3x^2 + x + 1$ term by term using the power rule:
-
-$$f'(x) = 3x^2 - 6x + 1$$
-
-Evaluate $f'(x)$ at $x = 1$:
-
-$$m = f'(1) = 3(1)^2 - 6(1) + 1 = 3 - 6 + 1 = -2$$
-
-Now substitute the point $(1, 0)$ and slope $m = -2$ into the point-slope line equation $y - y_0 = m(x - x_0)$:
+$$f'(x) = 3x^2 - 6x + 1 \implies m = f'(1) = 3(1)^2 - 6(1) + 1 = -2$$
 
 $$y - 0 = -2(x - 1) \implies y = -2x + 2$$
 
@@ -640,25 +424,9 @@ D. Birr 7,094.32
 
 Answer: C
 
-Walk through the mortgage payment formula step by step:
+$$P = (1 - 0.20)(3{,}550{,}000) = 2{,}840{,}000\text{ Birr}, \quad n = 12 \times 15 = 180, \quad i = \frac{0.08}{12} \approx 0.006$$
 
-First, find the mortgage loan amount $P$ (the unpaid balance after the $20\%$ down payment). Paying $20\%$ down leaves $100\% - 20\% = 80\%$ of the purchase price to be financed:
-
-$$P = 0.80 \times 3{,}550{,}000 = 2{,}840{,}000\text{ Birr}$$
-
-Second, match the monthly interest rate $i$ and the total number of monthly payments $n$ to the four helper values supplied in the problem:
-
-With $12$ monthly payments per year over $t = 15\text{ years}$, the total number of monthly payments is:
-
-$$n = 12 \times 15 = 180\text{ months}$$
-
-With an annual rate of $r = 8\% = 0.08$, the monthly rate is $i = \frac{0.08}{12} = 0.00666\ldots$, which the problem truncated to three decimal places as $i = 0.006$.
-
-Selecting the supplied factor with $i = 0.006$ and $n = 180$ gives $\frac{0.006}{1 - (1.006)^{-180}} = 0.003656$, and multiplying the loan principal $P$ by that factor gives the monthly payment $R$:
-
-$$R = P \cdot \left(\frac{i}{1 - (1 + i)^{-n}}\right) = 2{,}840{,}000 \times 0.003656 = 10{,}383.04\text{ Birr}$$
-
-(Note that the four helper values printed in the exam paper match each of the four choices when multiplied by $2{,}840{,}000$, so picking the entry with $i = 0.006$ and $n = 180$ leads straight to C.)
+$$R = P\left(\frac{i}{1 - (1 + i)^{-n}}\right) = 2{,}840{,}000 \times 0.003656 = 10{,}383.04\text{ Birr}$$
 
 ## Q58
 
@@ -674,9 +442,7 @@ D. Any continuous function has only one anti-derivative.
 
 Answer: C
 
-By the Fundamental Theorem of Calculus, differentiation and integration are inverse (reverse) operations of one another: differentiation takes a function $F(x)$ and finds its rate of change $F'(x) = f(x)$, while indefinite integration takes $f(x)$ and recovers the family of antiderivatives $F(x) + C$ whose derivative is $f(x)$.
-
-Look at why the other statements are flawed: in B, recovering the integrand $f(x)$ from the integral $\int f(x)\,dx$ is differentiation, whereas finding $\int f(x)\,dx$ from $f(x)$ is integration; and in D, because the derivative of any constant $C$ is zero, any continuous function has *infinitely many* antiderivatives $F(x) + C$ differing by an arbitrary constant $C$, not just one.
+By the Fundamental Theorem of Calculus, integration (antidifferentiation) is the reverse process of differentiation. Every continuous function has infinitely many antiderivatives $F(x) + C$ differing by an arbitrary constant $C$.
 
 ## Q59
 
@@ -692,17 +458,9 @@ D. A person earns Birr 175.00 commission per service he provides. If he provided
 
 Answer: C
 
-A percentage decrease is always calculated relative to the original (starting) value:
+$$\text{Total selling price} = 75 \times 325 = 24{,}375\text{ Birr}$$
 
-$$\text{Percent decrease} = \frac{\text{Original value} - \text{New value}}{\text{Original value}} \times 100\%$$
-
-Let us test option C: the shop owner bought $75$ T-shirts for a total of $25{,}000\text{ Birr}$ and sold them at $325\text{ Birr}$ each, meaning his total selling revenue for all $75$ T-shirts was $75 \times 325 = 24{,}375\text{ Birr}$ (or per shirt, an original cost of $\frac{25{,}000}{75} = \frac{1000}{3}\text{ Birr}$ reduced to $325\text{ Birr}$). The percentage decrease (whether computed per shirt or on all $75$ shirts together) is:
-
-$$\frac{25{,}000 - 24{,}375}{25{,}000} \times 100\% = \frac{625}{25{,}000} \times 100\% = 2.5\%$$
-
-which is exact, making C true.
-
-Compare the other three: in A, $\frac{13 - 11.25}{13} \times 100\% = \frac{1.75}{13} \times 100\% \approx 13.46\%$ (not $0.142\%$); in B, the purchase cost per kg is $\frac{2000}{20} = 100\text{ Birr}$, so selling at $85\text{ Birr}$ is a $15\%$ decrease (not $30\%$); and in D, $13 \times 175 = 2275\text{ Birr}$, so receiving $2000\text{ Birr}$ is a $\frac{275}{2275} \times 100\% \approx 12.09\%$ decrease.
+$$\text{Percent decrease} = \frac{25{,}000 - 24{,}375}{25{,}000} \times 100\% = \frac{625}{25{,}000} \times 100\% = 2.5\%$$
 
 ## Q60
 
@@ -718,17 +476,9 @@ D. $\int\cos(-5x)\,dx=\frac15\sin(5x)+C$
 
 Answer: D
 
-Remember the signs of trigonometric antiderivatives (which are the reverse of derivatives): since $\frac{d}{dx}(\sin kx) = k\cos kx$ and $\frac{d}{dx}(\cos kx) = -k\sin kx$, we have:
-
-$$\int \cos(kx)\,dx = \frac{1}{k}\sin(kx) + C, \qquad \int \sin(kx)\,dx = -\frac{1}{k}\cos(kx) + C$$
-
-In option D, because cosine is an even function ($\cos(-\theta) = \cos\theta$), we can first rewrite $\cos(-5x) = \cos(5x)$ and then integrate:
+Since $\cos(-5x) = \cos(5x)$:
 
 $$\int \cos(-5x)\,dx = \int \cos(5x)\,dx = \frac{1}{5}\sin(5x) + C$$
-
-(Even if you keep $-5x$ inside, $\frac{1}{-5}\sin(-5x) + C = \frac{1}{5}\sin(5x) + C$ because sine is odd!)
-
-Choices A, B and C all have the wrong sign on the trigonometric antiderivative (and C also drops the $\int 15\,dx = 15x$ term).
 
 ## Q61
 
@@ -753,13 +503,7 @@ D. Test result of class S students is more consistent than class R students.
 
 Answer: D
 
-In statistics, "more consistent" means "less spread out" (lower dispersion or variability). When comparing groups that have the exact same mean ($\bar{x} = 16$ for all four classes), consistency is measured directly by the standard deviation $\sigma$: a *smaller* standard deviation means the scores cluster more tightly around the mean and are *more consistent*, while a *larger* standard deviation means greater variability.
-
-Ranking the four classes from smallest standard deviation (most consistent) to largest standard deviation (most variable):
-
-$$\sigma_Q = 2.62 < \sigma_S = 3.02 < \sigma_P = \sigma_R = 3.05$$
-
-From this ordering: class Q has the smallest standard deviation ($2.62$), so Q is the most consistent class (making A and B false); classes P and R have the exact same standard deviation ($3.05$), so they are equally consistent (making C false); and class S ($\sigma_S = 3.02$) has a smaller standard deviation than class R ($\sigma_R = 3.05$), so class S is more consistent than class R, making D true.
+When distributions have equal means, the distribution with the smaller standard deviation is more consistent (less variable). Because $\sigma_S = 3.02 < \sigma_R = 3.05$, the test result of class S students is more consistent than that of class R students.
 
 ## Q62
 
@@ -775,19 +519,9 @@ D. 21.5
 
 Answer: B
 
-When computing the geometric area bounded between a graph $y = f(x)$ and the $x$-axis ($y = 0$) over an interval $[a, b]$, we must check whether $f(x)$ crosses the $x$-axis inside the interval, because any part of the region lying below the $x$-axis has $f(x) < 0$ and must be integrated with a minus sign (using $|f(x)|$) so its area counts positively:
+$$\text{Area} = \int_{-1}^4 |2x + 1|\,dx = \int_{-1}^{-1/2} -(2x + 1)\,dx + \int_{-1/2}^4 (2x + 1)\,dx$$
 
-$$\text{Area} = \int_{-1}^4 |2x + 1|\,dx$$
-
-Setting $2x + 1 = 0$ gives the $x$-intercept $x = -\frac{1}{2}$, which lies inside $[-1, 4]$. On $\left[-1, -\frac{1}{2}\right]$, $2x + 1 \leq 0$; on $\left[-\frac{1}{2}, 4\right]$, $2x + 1 \geq 0$. Split the integral at $x = -\frac{1}{2}$:
-
-$$\text{Area} = \int_{-1}^{-1/2} -(2x + 1)\,dx + \int_{-1/2}^4 (2x + 1)\,dx$$
-
-$$= \Bigl[-(x^2 + x)\Bigr]_{-1}^{-1/2} + \Bigl[x^2 + x\Bigr]_{-1/2}^4$$
-
-$$= \left[\left(\frac{1}{4}\right) - 0\right] + \left[(16 + 4) - \left(-\frac{1}{4}\right)\right] = \frac{1}{4} + 20 + \frac{1}{4} = 20.5\text{ square units}$$
-
-(You can also see this immediately from two right triangles: a small triangle below the axis from $x = -1$ to $-\frac{1}{2}$ with base $\frac{1}{2}$ and height $1$, area $\frac{1}{2}\left(\frac{1}{2}\right)(1) = 0.25$, plus a large triangle above the axis from $x = -\frac{1}{2}$ to $4$ with base $4.5$ and height $9$, area $\frac{1}{2}(4.5)(9) = 20.25$, giving $0.25 + 20.25 = 20.5$.)
+$$= \Bigl[-(x^2 + x)\Bigr]_{-1}^{-1/2} + \Bigl[x^2 + x\Bigr]_{-1/2}^4 = \frac{1}{4} + \left(20 + \frac{1}{4}\right) = 20.5\text{ square units}$$
 
 ## Q63
 
@@ -803,31 +537,9 @@ D. 17
 
 Answer: A
 
-First find where the parabola $f(x) = x^2 - 4x + 3$ crosses the $x$-axis by factoring:
+$$\text{Area} = \int_{-1}^3 |x^2 - 4x + 3|\,dx = \int_{-1}^1 (x^2 - 4x + 3)\,dx - \int_1^3 (x^2 - 4x + 3)\,dx$$
 
-$$x^2 - 4x + 3 = (x - 1)(x - 3) = 0 \implies x = 1 \text{ or } x = 3$$
-
-On the interval $[-1, 3]$, the curve crosses the $x$-axis at $x = 1$:
-
-For $-1 \leq x \leq 1$, both factors $(x - 1)$ and $(x - 3)$ are negative (or zero), so their product $f(x) \geq 0$ (the curve lies above the $x$-axis).
-
-For $1 \leq x \leq 3$, $(x - 1) \geq 0$ and $(x - 3) \leq 0$, so $f(x) \leq 0$ (the curve dips below the $x$-axis).
-
-Using the antiderivative $F(x) = \int (x^2 - 4x + 3)\,dx = \frac{x^3}{3} - 2x^2 + 3x$, evaluate $F(x)$ at the three boundary points $x = -1$, $x = 1$ and $x = 3$:
-
-$$F(-1) = -\frac{1}{3} - 2 - 3 = -\frac{16}{3}$$
-
-$$F(1) = \frac{1}{3} - 2 + 3 = \frac{4}{3}$$
-
-$$F(3) = \frac{27}{3} - 18 + 9 = 9 - 18 + 9 = 0$$
-
-Now add the areas of the two parts above and below the $x$-axis:
-
-$$\text{Area} = \int_{-1}^1 f(x)\,dx + \left|\int_1^3 f(x)\,dx\right| = \bigl[F(1) - F(-1)\bigr] + \bigl|F(3) - F(1)\bigr|$$
-
-$$= \left(\frac{4}{3} - \left(-\frac{16}{3}\right)\right) + \left|0 - \frac{4}{3}\right| = \frac{20}{3} + \frac{4}{3} = \frac{24}{3} = 8\text{ square units}$$
-
-Notice that if you failed to split the integral at $x = 1$, the negative part would subtract from the positive part to give $\frac{20}{3} - \frac{4}{3} = \frac{16}{3}$.
+$$= \left[\frac{x^3}{3} - 2x^2 + 3x\right]_{-1}^1 - \left[\frac{x^3}{3} - 2x^2 + 3x\right]_1^3 = \left(\frac{4}{3} - \left(-\frac{16}{3}\right)\right) - \left(0 - \frac{4}{3}\right) = \frac{20}{3} + \frac{4}{3} = 8\text{ square units}$$
 
 ## Q64
 
@@ -850,17 +562,9 @@ D. The inter quartile range of data Y is 4.5
 
 Answer: A
 
-The Interquartile Range ($\text{IQR}$) is a measure of dispersion (variability) that gives the spread of the middle $50\%$ of a data set, defined as the difference between the third quartile and the first quartile:
+$$\text{IQR}_X = Q_3 - Q_1 = 9 - 5 = 4, \qquad \text{IQR}_Y = Q_3 - Q_1 = 6 - 3 = 3$$
 
-$$\text{IQR} = Q_3 - Q_1$$
-
-Calculate the interquartile range for data set $X$ and data set $Y$:
-
-$$\text{IQR}_X = 9 - 5 = 4$$
-
-$$\text{IQR}_Y = 6 - 3 = 3$$
-
-(Choices C and D took the averages $\frac{9+5}{2} = 7$ and $\frac{6+3}{2} = 4.5$ instead of the differences $Q_3 - Q_1$.) Because $\text{IQR}_X = 4 > \text{IQR}_Y = 3$ (and even by the relative coefficient of quartile deviation $\frac{Q_3 - Q_1}{Q_3 + Q_1}$, notice both have close ratios while in absolute quartile spread $\text{IQR}_X > \text{IQR}_Y$), data set $X$ has the larger interquartile range and therefore possesses higher variability than data set $Y$.
+Since $\text{IQR}_X = 4 > \text{IQR}_Y = 3$, data set X possesses higher variability than data set Y.
 
 ## Q65
 
@@ -880,24 +584,8 @@ D. Mean deviation about the mean of the data is 4.7
 
 Answer: D
 
-First notice that options A and D make contradictory claims about the exact same quantity ("Mean deviation about the mean of the data" cannot be both $4.8$ and $4.7$), so one of those two must be the false statement!
+Ordered data ($n = 10$): $49, 52, 55, 60, 61, 61, 63, 64, 67, 68$.
 
-Let us calculate the mean $\bar{x}$ of the $n = 10$ weights by first arranging them in ascending order:
+$$\bar{x} = \frac{600}{10} = 60, \qquad \text{MD}(\bar{x}) = \frac{1}{10}\sum_{i=1}^{10} |x_i - 60| = \frac{11 + 8 + 5 + 0 + 1 + 1 + 3 + 4 + 7 + 8}{10} = \frac{48}{10} = 4.8$$
 
-$$49,\ 52,\ 55,\ 60,\ 61,\ 61,\ 63,\ 64,\ 67,\ 68$$
-
-Their sum is $49 + 52 + 55 + 60 + 61 + 61 + 63 + 64 + 67 + 68 = 600$, so the mean is:
-
-$$\bar{x} = \frac{600}{10} = 60\text{ kg}$$
-
-The mean deviation about the mean, $\text{MD}(\bar{x}) = \frac{1}{n}\sum_{i=1}^n |x_i - \bar{x}|$, is the average of the absolute distances of the $10$ data values from $60$:
-
-$$\sum |x_i - 60| = |49-60| + |52-60| + |55-60| + |60-60| + |61-60| + |61-60| + |63-60| + |64-60| + |67-60| + |68-60|$$
-
-$$= 11 + 8 + 5 + 0 + 1 + 1 + 3 + 4 + 7 + 8 = 48$$
-
-$$\text{MD}(\bar{x}) = \frac{48}{10} = 4.8$$
-
-That proves A is true and D ($4.7$) is NOT true.
-
-To double-check B and C: in the ordered list of $10$ weights, both the fifth and sixth values are $61$ (so the median is $\frac{61 + 61}{2} = 61$) and the only repeated value is $61$ (so the mode is also $61$). The sum of absolute deviations from $61$ is $12 + 9 + 6 + 1 + 0 + 0 + 2 + 3 + 6 + 7 = 46$, giving $\text{MD}(\text{median}) = \text{MD}(\text{mode}) = \frac{46}{10} = 4.6$, confirming B and C are both true.
+The median and mode are both $61$, with $\text{MD}(61) = \frac{46}{10} = 4.6$. Therefore, statement D ($4.7$) is false.

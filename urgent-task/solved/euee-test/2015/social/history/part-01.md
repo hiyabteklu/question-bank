@@ -22,9 +22,7 @@ D. The demand to establish political control over new areas.
 
 Answer: B
 
-Population movements among pastoral communities are driven above all by demographic and environmental pressures. By the early sixteenth century, the growth of both the human population and cattle herds in the original Oromo heartland around Madda Walabu (along the Genale and Dawa valleys) strained existing grazing lands and water points. Finding fresh pastures and water for their livestock was therefore a primary force behind the movement.
-
-The egalitarian Gadaa society of the sixteenth century did not collect state taxes, launch missionary campaigns to convert neighbors to Waaqeffanna, or set out to build a centralized tributary empire.
+Demographic and livestock growth in the Oromo cradleland around Madda Walabu created acute pressure on existing grazing lands and water points, making the search for new pastures for cattle a primary cause of the sixteenth-century Oromo population movement.
 
 ## Q2
 
@@ -40,9 +38,7 @@ D. Rebellion by local people
 
 Answer: A
 
-After the Ottoman Turks occupied the Red Sea port of Massawa in 1557, they pushed inland onto the northern highland plateau beyond the Mereb River (the Mereb Melash) and formed an alliance with the rebellious governor of the coast, Bahre Negash Yeshaq. Throughout the 1570s, Emperor Sarsa Dingil (r. 1563–1597) had to march north to confront this combined Ottoman Turkish expansion and local defection, defeating Yeshaq and his Turkish allies in 1578 and driving the Turks back down to the coastal strip.
-
-The local *na'ibs* of Arkiko became coastal deputies under Turkish suzerainty only later, after the Ottomans withdrew their main garrison from the interior.
+After occupying Massawa in 1557, the Ottoman Turks expanded inland across the Mereb River (*Mereb Melash*) in alliance with the rebellious coastal governor *Bahre Negash* Yeshaq. Emperor Sarsa Dingil campaigned in the north during the 1570s and defeated the Ottoman forces and Yeshaq in 1578.
 
 ## Q3
 
@@ -58,9 +54,7 @@ D. Restoration of Gonderine rule over south-western Ethiopia.
 
 Answer: B
 
-Emperor Iyasu I (r. 1682–1706) was the last energetic monarch of the Gondarine period before the court slid into the political instability that led to the *Zemene Mesafint*. Among his lasting domestic achievements were reforming the traditional system of land taxation and customs duties to encourage trade, and commissioning a scholarly revision of the *Fetha Negest* (the Law of the Kings), Ethiopia's civil and religious legal code.
-
-While Iyasu I did march across the Abay to Shewa and as far as the Gibe frontier, he did not permanently restore Gondarine rule over southwestern Ethiopia, and the disastrous campaign against the Funj Sultanate of Sinnar in 1744 was fought decades later by Iyasu II, not Iyasu I.
+Emperor Iyasu I (r. 1682–1706), the last strong monarch of the Gondarine period before its decline, earned the epithet "Iyasu the Great" for his military campaigns as far as Shewa and the Gibe border, his reform of customs and land taxation, and his revision of the civil and religious legal code, the *Fetha Negest*.
 
 ## Q4
 
@@ -76,9 +70,7 @@ D. The opening of China for foreign trade and civilization by the Ching.
 
 Answer: A
 
-When the Manchus from northeast of the Great Wall overthrew the Ming dynasty and founded the Qing (Ching) dynasty in 1644, they were a small minority governing a vast Han Chinese population. To win the loyalty of the indigenous Han gentry and scholar-officials, the Qing emperors preserved traditional Chinese administrative institutions, upheld Confucian philosophy as the state ideology, and kept the imperial civil service examination system through which Han scholars entered high government office.
-
-The "Unequal Treaties" and the forced opening of Chinese ports to Western trade happened two centuries later in the 1840s, when the Qing failed to repel British gunboats during the Opium Wars.
+After conquering China in 1644, the Manchu rulers of the Qing (Ching) dynasty gained the cooperation of the majority Han scholar-gentry by preserving traditional Chinese bureaucratic institutions, Confucian state ideology and the civil service examination system.
 
 ## Q5
 
@@ -94,7 +86,7 @@ D. Dispute over raising taxes to suppress the rebellion in Scotland.
 
 Answer: D
 
-From 1629 to 1640, King Charles I ruled England without calling Parliament. When he tried to impose the Anglican prayer book on Presbyterian Scotland, the Scots rose in rebellion (the Bishops' Wars) and invaded northern England. Desperate for money to pay an army against the Scottish rebels, Charles summoned Parliament in April 1640. When the members refused to vote him war taxes until he first redressed their long list of grievances over royal abuses, Charles dissolved the assembly after only three weeks—earning it the name the Short Parliament.
+King Charles I convened the Short Parliament in April 1640 after eleven years of personal rule in order to raise tax revenues to fund a war against the Scottish Presbyterian rebellion, and he dissolved it after three weeks when Parliament refused to vote funds before royal abuses were redressed.
 
 ## Q6
 
@@ -110,9 +102,7 @@ D. Religion is important for social cohesion.
 
 Answer: B
 
-The eighteenth-century Enlightenment—often called the Age of Reason—grew out of the Scientific Revolution. Thinkers such as Voltaire, Montesquieu, Diderot and Rousseau argued that human beings could understand the world and continuously improve society, law and government by applying critical reason and scientific inquiry rather than relying on blind tradition or church dogma.
-
-Most Enlightenment *philosophes* actually distrusted full mass democracy, preferring constitutional monarchy or rule by an "enlightened despot" guided by reason, and their focus was earthly human progress rather than religious salvation.
+Eighteenth-century Enlightenment thinkers held that human reason and scientific inquiry are the primary instruments for understanding nature and achieving continuous social, legal and political progress.
 
 ## Q7
 
@@ -128,9 +118,7 @@ D. Ideas generated by the Enlightenment thinkers.
 
 Answer: D
 
-In the early nineteenth century, Creole elites in Spanish and Portuguese America—leaders such as Simón Bolívar, José de San Martín and Miguel Hidalgo—led independence wars against Iberian colonial rule. Their intellectual inspiration came directly from the European Enlightenment's teachings on natural rights, liberty, popular sovereignty and constitutional government, reinforced by the examples of the American and French Revolutions and triggered when Napoleon invaded Spain and Portugal in 1807–1808.
-
-The US Monroe Doctrine was issued in 1823 after most of Latin America had already won its independence, and the continent was ruled mainly by Spain and Portugal rather than France.
+The Latin American wars of independence in the early nineteenth century were ideologically inspired by European Enlightenment principles of natural rights, liberty and popular sovereignty, together with the examples of the American and French Revolutions.
 
 ## Q8
 
@@ -146,9 +134,7 @@ D. They ultimately failed because of divisions among the leadership on future go
 
 Answer: D
 
-In the spring of 1848, a wave of revolutions swept across France, the German states, the Austrian Empire and Italy. In each country, an initial coalition of liberal middle-class reformers, nationalists and urban working-class radicals forced monarchs to grant constitutions or flee. Yet outside a short-lived republic in France, every one of the 1848 revolutions collapsed within a year because the revolutionary leaders split over their goals: moderate liberals wanted limited constitutional monarchy and property rights, radicals demanded social and economic reforms for workers, and competing national groups within the Austrian Empire fought against one another, allowing conservative monarchs and their armies to retake control.
-
-While liberal and nationalist demands (option A) were widespread among the revolutionaries, the split among the revolutionary leadership and coalition over future political and social goals was the defining pattern that determined the fate of the 1848 revolutions across the continent.
+Across Europe, the revolutions of 1848 were carried out by fragile coalitions of moderate liberals, radical democrats, socialists and competing nationalist groups. Once initial concessions were won, deep divisions among the revolutionary leadership over political and social objectives allowed conservative monarchies to reassert control.
 
 ## Q9
 
@@ -164,7 +150,7 @@ D. Mohammed Ali
 
 Answer: D
 
-The Funj Sultanate, with its capital at Sinnar on the Blue Nile in Sudan, was founded in 1504 by Amara Dunqas after defeating the rival Abdallabi Arabs. In the eighteenth century it successfully repelled an invasion by the Ethiopian Emperor Iyasu II in 1744. Weakened by internal factionalism in the early nineteenth century, the sultanate was finally conquered and brought to an end in 1820–1821 when Muhammad Ali Pasha, the ruler of Egypt, sent an invading army under his son Ismail into Sudan in search of gold and slave soldiers.
+Founded in 1504 by Amara Dunqas at Sinnar, the Funj Sultanate in Sudan was conquered and brought to an end in 1820–1821 by the invading Egyptian army sent by Muhammad Ali Pasha of Egypt.
 
 ## Q10
 
@@ -180,9 +166,7 @@ D. The construction of a canal across the Red Sea.
 
 Answer: C
 
-Under the Mamluk Dynasty (1250–1517), Egypt sat at the crossroads of Afro-Eurasian commerce. Cairo and Alexandria grew wealthy from long-distance trade networks—both the Red Sea transit trade in Eastern spices and Egypt's active participation in the trans-Saharan caravan trade that brought gold, ivory and enslaved people from West and Sudanic Africa to Mediterranean markets.
-
-The other choices are historically backwards: the Mamluks fought to expel the Crusaders from the Levant rather than joining the Crusades, Ottoman power was rising rather than declining (the Ottomans conquered Mamluk Egypt in 1517), and the Suez Canal was dug in the nineteenth century.
+Under Mamluk rule (1250–1517), Egypt derived great commercial wealth from its position in long-distance trade networks, including the Red Sea spice trade and the trans-Saharan caravan trade linking West and Sudanic Africa with the Mediterranean.
 
 ## Q11
 
@@ -198,9 +182,7 @@ D. The Huns
 
 Answer: C
 
-During the fourteenth century, the Delhi Sultanate in northern India faced repeated invasions from Central Asian Mongol armies, culminating in the devastating 1398 invasion and sack of Delhi by the Turco-Mongol conqueror Timur (Tamerlane).
-
-The Huns (Hephthalites) invaded Gupta India much earlier in the fifth and sixth centuries, Arab forces under Muhammad bin Qasim conquered Sindh in the eighth century (711–712 AD), and the Han were an ancient Chinese dynasty that never invaded India.
+During the fourteenth century, the Delhi Sultanate in northern India was repeatedly invaded by Mongol forces from Central Asia, culminating in Timur's devastating invasion and sack of Delhi in 1398.
 
 ## Q12
 
@@ -216,9 +198,7 @@ D. Bilen
 
 Answer: D
 
-The Cushitic language family of the Horn of Africa is divided into four branches: Northern, Central, Eastern and Southern Cushitic. Central Cushitic consists of the Agaw languages spoken in pockets of the northern and north-central highlands: Awngi, Khamtanga, Qimant and Bilen (spoken around Keren in Eritrea).
-
-Beja belongs to Northern Cushitic, while Gedeo and Burji belong to the Highland East Cushitic sub-branch.
+The Central Cushitic branch consists of the Agaw languages—Awngi, Khamtanga, Qimant and Bilen (spoken in Eritrea). Beja belongs to Northern Cushitic, while Gedeo and Burji belong to Highland East Cushitic.
 
 ## Q13
 
@@ -234,9 +214,7 @@ D. Along the Ethio-Sudan borderlands.
 
 Answer: B
 
-Egyptian hieroglyphic records from the Old, Middle and New Kingdoms—most famously Queen Hatshepsut's fifteenth-century BC expedition reliefs at Deir el-Bahri—describe trading voyages southward along the Red Sea to the Land of Punt, bringing back myrrh, frankincense, gold, ebony, ivory and leopard skins. Although its exact borders remain debated by archaeologists, the flora, fauna and products depicted place Punt in Northeast Africa (the Horn of Africa, encompassing the African coast of the southern Red Sea and Gulf of Aden).
-
-The eastern coast of the Red Sea is Arabia rather than Africa.
+Ancient Egyptian records of Red Sea trading expeditions for myrrh, frankincense, gold, ivory and ebony place the Land of Punt in Northeast Africa (the Horn of Africa).
 
 ## Q14
 
@@ -252,9 +230,7 @@ D. The shift of the major trade routes from Massawa to Zeila.
 
 Answer: B
 
-As the Aksumite Empire lost control of the Red Sea coast from the seventh century onward, its political center shifted southward into the interior highlands of Lasta and Bugna, an area inhabited by the Agaw people. Over generations, the Agaw converted to Christianity and their local nobility became deeply integrated into the Aksumite court, bureaucracy and military command, even intermarrying with the Aksumite royal house. When Aksumite royal power finally collapsed around 1150, this well-established Agaw elite was already in position to take over the reins of state and found the Zagwe Dynasty under Mara Takla Haymanot.
-
-The famous rock-hewn churches of Lalibela were carved during the height of Zagwe rule rather than before the dynasty came to power.
+As the Aksumite political center shifted southward into the Agaw-inhabited highlands of Lasta and Bugna, the Agaw nobility became closely integrated into the Aksumite court, administration and military, enabling the Agaw leader Mara Takla Haymanot to take power around 1150 and found the Zagwe Dynasty.
 
 ## Q15
 
@@ -270,7 +246,7 @@ D. Interest in everyday human conditions.
 
 Answer: D
 
-Renaissance Humanism was an intellectual and cultural movement that began in fourteenth-century Italy through the revival of classical Greek and Roman (not Islamic) literature, history and moral philosophy. Where medieval scholasticism had focused almost exclusively on theology and salvation in the next world, humanists turned their attention to earthly human experience, individual potential, civic life and everyday human conditions—a shift visible in Renaissance literature and lifelike painting and sculpture.
+Renaissance Humanism revived classical Greco-Roman literature and shifted intellectual inquiry from medieval scholastic theology toward secular human experience, civic life and everyday human conditions.
 
 ## Q16
 
@@ -286,7 +262,7 @@ D. By establishing a clear rule of succession.
 
 Answer: C
 
-After Yikuno Amlak restored the "Solomonic" dynasty in 1270, a series of succession disputes broke out among his sons and grandsons in the late 1290s. Because Ethiopian monarchy lacked a strict law of primogeniture (where only the eldest son inherits), any male descendant of the royal line could claim the throne and start a civil war. Around 1300, during the reign of Wedem Arad, the court solved this problem by establishing a royal mountain prison at Amba Gishen in Wollo: all male princes of the royal blood except the reigning emperor and his immediate sons were confined on the flat-topped mountain under royal guard, and when a king died, the court dignitaries brought down the chosen successor from the mountain to be crowned.
+To prevent succession wars among royal claimants after 1270, the Solomonic monarchy established a royal mountain prison at Amba Gishen around 1300, where all male descendants of the royal line except the reigning monarch and his immediate sons were confined under guard.
 
 ## Q17
 
@@ -302,9 +278,7 @@ D. Their ruling class were immigrants from Arabia.
 
 Answer: A
 
-Beginning with the Sultanate of Shewa in the ninth century and followed by Ifat, Dawaro, Fatagar, Bali, Hadya, Arababni, Sharkha and Adal, a string of Muslim sultanates emerged along the trade routes linking the interior of the Horn of Africa with the Gulf of Aden port of Zeila. Although their populations practiced mixed farming and pastoralism, the lifeblood of these states and the principal source of royal revenue was long-distance trade.
-
-Even though some ruling families—such as the Makhzumite dynasty of Shewa and the Walasma dynasty of Ifat—claimed Arab genealogies for prestige, both the rulers and the subjects of these sultanates were indigenous peoples of the Ethiopian region.
+The medieval Muslim sultanates of the Ethiopian region—such as Shewa, Ifat, Dawaro, Fatagar, Bali, Hadya and Adal—emerged along the caravan routes connecting the interior with the port of Zeila, and their state revenues and economy depended primarily on long-distance trade.
 
 ## Q18
 
@@ -320,9 +294,7 @@ D. It had developed an efficient system of defending its territory.
 
 Answer: D
 
-Founded in the fourteenth century south of the Gojeb River, the Kingdom of Kaffa maintained its independence until 1897 largely because of its formidable defense system. In addition to its dense mountain forests, Kaffa dug deep, wide defensive trenches (*Hiriyoo*) along its frontiers, fortified the entry gates and stationed permanent border lookouts overseen by the council of state (*Mikrecho*).
-
-Its ruling dynasty was the Minjo clan (not the marginalized Manjo hunter-forager group), it was indigenous rather than founded by invaders from Enarya, and its king, who held the title *Tato*, wielded strong royal authority advised by the *Mikrecho*.
+The medieval and early modern Kingdom of Kaffa, ruled by the Minjo dynasty under a king titled *Tato* and a state council called the *Mikrecho*, maintained an effective frontier defense system consisting of deep border trenches (*Hiriyoo*), fortified gates and permanent watchmen.
 
 ## Q19
 
@@ -338,7 +310,7 @@ D. The need to expand Christianity.
 
 Answer: C
 
-During the fourteenth and fifteenth centuries—beginning vigorously under Emperor Amda Seyon (r. 1314–1344)—the Christian highland kingdom expanded southward and eastward into Damot, Hadya, Gojjam, Ifat, Dawaro, Bali and Fatagar. The driving motive behind these campaigns was economic: the monarchy and nobility sought to enlarge their resource base by bringing fertile agricultural lands, tribute-paying populations (producing gold, ivory, civet, horses and cattle) and the lucrative Zeila trade routes under imperial control.
+The fourteenth- and fifteenth-century territorial expansion of the Christian highland kingdom was driven primarily by the economic goal of enlarging the state's resource base through control of fertile lands, tribute-paying territories and the Zeila trade routes.
 
 ## Q20
 
@@ -354,9 +326,7 @@ D. The pressure created by the migration of lowland pastoralists
 
 Answer: D
 
-While the long-standing rivalry between the Christian highland kingdom and the Sultanate of Adal centered on control of the Zeila trade route, the conflict reached a new intensity in the early sixteenth century because of demographic and ecological pressure among the Afar and Somali pastoralists of the eastern lowlands. Seeking wider grazing lands and relief from internal clan raids, these pastoralist groups rallied behind the religious and political leadership of Imam Ahmad ibn Ibrahim al-Ghazi (Ahmad Gragn), giving Adal a unified, mobile army capable of conquering the highlands.
-
-Ottoman Turkish and Portuguese troops bringing matchlock muskets entered the war only in the 1540s, after Adal had already overrun most of the Christian kingdom.
+In the early sixteenth century, the long-standing rivalry between the Christian kingdom and the Sultanate of Adal over the Zeila trade was intensified by demographic and ecological pressures among the Afar and Somali pastoralists of the eastern lowlands, who rallied behind Imam Ahmad ibn Ibrahim al-Ghazi (Ahmad Gragn) to expand into the highlands.
 
 ## Q21
 
@@ -372,9 +342,7 @@ D. The conquest of the region by the forces of Menelik.
 
 Answer: C
 
-In the early nineteenth century, five Oromo monarchical states (*Mootummaa*)—Limmu-Enarya, Jimma, Gumma, Gomma and Gera—emerged in the Gibe basin as the traditional republican *Gadaa* system gave way to hereditary kingship. As the Oromo settled down to mixed farming and long-distance trade, frequent wars over land and rich trade routes elevated the status of elected military commanders, the *Abbaa Duulaa*. Ambitious war leaders used the wealth gained from war booty, vast landed estates and trade customs to build permanent private followings, refuse to step down at the end of their eight-year *Gadaa* term, and declare themselves hereditary kings (*Mootii*).
-
-While the shift from pastoralism to sedentary agriculture laid the economic foundation for class differentiation, it was continuous warfare and the political rise of the *Abbaa Duulaa* war leaders that directly overthrew the *Gadaa* system—long before Menelik's forces incorporated the Gibe states in the 1880s.
+In the Gibe basin during the early nineteenth century, frequent warfare over land and trade routes enabled elected military leaders (*Abbaa Duulaa*) to accumulate land, war booty, trade wealth and private armies, allowing them to overthrow the periodic rotation of the *Gadaa* system and establish hereditary monarchies (*Mootummaa*).
 
 ## Q22
 
@@ -390,9 +358,7 @@ D. Bonga-Jiren-Asendabo-Darita
 
 Answer: A
 
-Nineteenth-century Ethiopia had two major long-distance trade lines starting from the southwestern region (Bonga in Kaffa, Seka in Limmu-Enarya and Jiren in Jimma). One trunk ran northward through Asendabo, Basso (in Gojjam), Darita and Gondar, branching either northwest to Metemma on the Sudanese border or northeast through Adwa to the Red Sea port of Massawa. The second trunk ran eastward from Jiren and Seka through Soddo and Rogge to Aliyu Amba in Shewa, and from there continued east via Harar to the Gulf of Aden ports of Zeila and Berbera.
-
-Choice A mixes the two separate routes together: caravan traffic passing east through Rogge and Harar went to Zeila and Berbera on the Gulf of Aden, not back north to Massawa.
+In nineteenth-century Ethiopia, the eastern trade trunk running from Jiren through Rogge and Aliyu Amba to Harar terminated at the Gulf of Aden ports of Zeila and Berbera, whereas the northern trade trunk passing through Basso, Darita, Gondar and Adwa led to the Red Sea port of Massawa.
 
 ## Q23
 
@@ -408,7 +374,7 @@ D. He deepened Italian national consciousness through his writings.
 
 Answer: B
 
-Italian unification (*Il Risorgimento*) relied on three distinct leaders often called the "brain", the "soul" and the "sword" of unification. Count Camillo di Cavour was the diplomat ("the brain") who modernized Piedmont-Sardinia and secured Napoleon III's military backing against Austria; Giuseppe Mazzini was the writer and ideologue ("the soul") who founded Young Italy to awaken national consciousness; and Giuseppe Garibaldi was the popular guerrilla commander ("the sword") who in 1860 led his volunteer "Red Shirts" (the Expedition of the Thousand) in a popular armed uprising that liberated Sicily and Naples and handed southern Italy over to King Victor Emmanuel II.
+During Italian unification in 1860, Giuseppe Garibaldi led his volunteer corps, the "Red Shirts" (the Expedition of the Thousand), in a popular armed uprising that overthrew Bourbon rule in Sicily and Naples and united southern Italy with Piedmont-Sardinia.
 
 ## Q24
 
@@ -424,9 +390,7 @@ D. It created a German confederation led by Austria.
 
 Answer: D
 
-Before the Napoleonic Wars, the Holy Roman Empire had consisted of more than 300 fragmented German principalities, bishoprics and free cities. After Napoleon's defeat, the Congress of Vienna (1814–1815) did not restore those hundreds of tiny states; instead, it consolidated them into a German Confederation (*Deutscher Bund*) of 39 states placed under the permanent presidency of Austria. Although the Confederation was loose and Austria opposed full national unity, reducing over 300 entities to 39 states and giving them a common federal diet at Frankfurt created an institutional stepping-stone toward later German unification.
-
-The *Zollverein* customs union was organized later by Prussia between 1818 and 1834, not by the Congress of Vienna.
+Instead of restoring the more than 300 fragmented states of the former Holy Roman Empire, the Congress of Vienna (1815) consolidated them into a German Confederation (*Deutscher Bund*) of 39 states under the presidency of Austria.
 
 ## Q25
 
@@ -442,9 +406,7 @@ D. End of racism across the whole of the United States.
 
 Answer: A
 
-The Union victory in the American Civil War (1861–1865) preserved the United States as a single nation, abolished slavery throughout the country via the Thirteenth Amendment, and broke the political power of the southern planter class. With northern industrialists and financiers now shaping federal policy—through protective tariffs, a national banking system and transcontinental railways—the post-war decades witnessed the rapid, large-scale industrialization of the American economy, turning the United States into the world's leading industrial power by the end of the nineteenth century.
-
-Slavery was outlawed nationwide rather than tolerated in parts of the South, and racial discrimination persisted long after the war under Jim Crow laws.
+The Union victory in the American Civil War (1861–1865) preserved the United States, abolished slavery nationwide and shifted political and economic leadership to the industrial North, accelerating the rapid industrialization of the American economy.
 
 ## Q26
 
@@ -460,7 +422,7 @@ D. The expansion of the Austrian Empire to lands that were previously under the 
 
 Answer: C
 
-In nineteenth-century European diplomacy, the "Eastern Question" referred to the international crisis over what would happen to the territories of the declining Ottoman Empire (the "Sick Man of Europe") in southeastern Europe and the Near East. Two forces drove this question: internally, the spread of nationalism and independence struggles among the Christian Balkan peoples—Greeks, Serbs, Bulgarians, Romanians and other Slavic groups—under Ottoman rule; and externally, the competing imperial ambitions of Russia, Britain, Austria-Hungary and France over the Balkans and the Turkish Straits.
+The "Eastern Question" in nineteenth-century European diplomacy arose from the decline of the Ottoman Empire, driven internally by rising nationalist independence movements among the Slavic and other Christian peoples of the Balkans and externally by great-power rivalry over Ottoman territories.
 
 ## Q27
 
@@ -476,9 +438,7 @@ D. By using British diplomatic support.
 
 Answer: A
 
-Kassa Hailu of Qwara brought an end to the era of the princes (*Zemene Mesafint*) through a brilliant series of military victories over the regional warlords who dominated northern and central Ethiopia. Between 1852 and 1855, he defeated Dejjach Goshu Zewde of Gojjam at Gur Amba (November 1852), four allied vassal commanders at Gorgora Bichen (April 1853), the Yejju regent Ras Ali II at Ayshal (June 1853), and finally Dejjach Wube Haile Maryam of Semien and Tigray at Deresge (February 9, 1855). Days after his victory at Deresge, he was crowned Emperor Tewodros II.
-
-While taking the throne name Tewodros echoed the popular messianic prophecy of the *Fikare Iyesus*, it was his battlefield victories—not church backing or foreign diplomacy—that put him on the throne.
+Kassa Hailu ended the *Zemene Mesafint* and rose to the imperial throne as Emperor Tewodros II by defeating the leading regional lords in a series of pitched battles at Gur Amba (1852), Gorgora Bichen (1853), Ayshal (1853) and Deresge (1855).
 
 ## Q28
 
@@ -494,7 +454,7 @@ D. It helped him become the sole governor of the province of Tigray.
 
 Answer: B
 
-Following the death of Emperor Tewodros II at Maqdala in 1868, Wagshum Gobeze of Lasta proclaimed himself Emperor Tekle Giyorgis II, while Dejjach Kassa Mircha in Tigray—who had received a large supply of modern rifles and artillery from the British Napier expedition in return for his cooperation—refused to recognize him. When Tekle Giyorgis marched into Tigray with a much larger army in July 1871, Kassa Mircha's disciplined, well-armed troops crushed the imperial force and captured Tekle Giyorgis at the Battle of Assam near Adwa. Defeating his primary rival cleared the way for Kassa Mircha to be crowned Emperor Yohannes IV at Aksum in January 1872.
+At the Battle of Assam near Adwa in July 1871, *Dejjach* Kassa Mircha defeated and captured his primary rival for the imperial throne, Emperor Tekle Giyorgis II (*Wagshum* Gobeze), clearing the way for his coronation as Emperor Yohannes IV in January 1872.
 
 ## Q29
 
@@ -510,9 +470,7 @@ D. Peaceful methods among Christians but force in non-Christian areas.
 
 Answer: C
 
-During his territorial expansion into the regions south, southwest and southeast of Shewa between the 1870s and 1890s, King (later Emperor) Menelik II consistently used a two-pronged strategy combining peaceful persuasion and military force. Before marching into a region, he offered its rulers peaceful submission: those who accepted peacefully—such as Abba Jifar II of Jimma, Kumsa Moroda of Leqa Naqamte, Jote Tullu of Leqa Qellam and the rulers of the Gibe states and northern Gurage (Kistane)—retained their hereditary internal autonomy and paid a fixed annual tribute. Those that rejected peaceful submission and resisted militarily—such as the Arsi Oromo, the Emirate of Harar, the southern Gurage led by Hassan Enjamo, and later Walayta and Kaffa—were conquered by force and placed under direct administration through the *neftegna-gabbar* system.
-
-Whether a society was a kingdom or non-state, or Christian, Muslim or traditional in faith, did not determine the method; the response to the offer of peaceful submission did.
+In his territorial expansion to the south, southwest and southeast, Menelik II employed a dual strategy of peaceful diplomacy and military force: states and peoples that submitted peacefully (such as Jimma and Leqa Naqamte) retained local autonomy as tributaries, while those that resisted (such as Arsi, Harar, Walayta and Kaffa) were conquered by force and placed under direct administration.
 
 ## Q30
 
@@ -528,7 +486,7 @@ D. Because the Amharic and Italian versions did not agree how long Italy should 
 
 Answer: A
 
-Signed on May 2, 1889 between King Menelik of Shewa and Count Pietro Antonelli of Italy, the Treaty of Wuchale was written in two languages: Amharic and Italian. In Article XVII, which dealt with Ethiopia's conduct of foreign relations, the Amharic text stated that the Emperor of Ethiopia *could* (had the option to) use the good offices of the Italian government for business with other European powers. The Italian text, however, deliberately replaced the permissive verb with an obligatory one, stating that the Emperor *consents to use* (must conduct) all foreign affairs through the Italian government. Italy immediately notified European powers under the Berlin Act that this clause made Ethiopia an Italian protectorate—a claim Emperor Menelik II firmly rejected, leading to the Battle of Adwa in 1896.
+In Article XVII of the 1889 Treaty of Wuchale, the Amharic version stated that Emperor Menelik *could* use the Italian government as an intermediary in foreign relations, whereas the Italian version stated that he *must* conduct all foreign affairs through Italy, which Italy used to claim a protectorate over Ethiopia.
 
 ## Q31
 
@@ -544,7 +502,7 @@ D. Enarea
 
 Answer: A
 
-Before the expansion of the Christian kingdom under Emperor Amda Seyon in 1316–1317, the Kingdom of Damot was the strongest state in the region south of the Abay (Blue Nile) and west of the Awash headwaters. Under its famous thirteenth-century ruler Motalami, Damot dominated neighboring territories, controlled the gold and slave trade routes from the southwest, and even projected its power northward into Shewa before Amda Seyon subdued and annexed it.
+Prior to its subjugation by Emperor Amda Seyon in 1316–1317, the Kingdom of Damot—especially under its thirteenth-century ruler Motalami—was the most powerful state south of the Abay River, extending its influence across neighboring territories and northward into Shewa.
 
 ## Q32
 
@@ -560,7 +518,7 @@ D. The shift of regional political power from Italy northwards to Scandinavia.
 
 Answer: C
 
-In early medieval Western Europe (often called the "Dark Ages", roughly from 500 to 1000 AD following the collapse of the Western Roman Empire), long-distance trade and Roman urban life broke down, and waves of invasions by Germanic tribes, Vikings, Magyars and Saracens left central kings too weak to protect their subjects. As people fled towns for the safety of rural estates, political and military authority fragmented into feudalism: local feudal lords, dukes and counts built castles, raised private knights, and exercised effective rule over their lands at the expense of distant kings.
+Following the collapse of the Western Roman Empire, early medieval Western Europe (c. 500–1000 AD) experienced urban and commercial decline and foreign invasions, leading to the rise of feudalism in which local feudal lords exercised decentralized political and military authority at the expense of kings.
 
 ## Q33
 
@@ -576,7 +534,7 @@ D. The rise in importance of the bourgeoisie in economic and cultural life.
 
 Answer: D
 
-As towns, long-distance commerce, banking and craft production revived in late medieval and early modern Europe, a new urban social class—the bourgeoisie, made up of wealthy merchants, bankers, shipowners and master artisans—grew in wealth and influence. Under early capitalism, the bourgeoisie became a driving force not only in trade, finance and royal taxation (often allying with monarchs against feudal lords in exchange for royal charters), but also in cultural and intellectual life as patrons of Renaissance art, printing and secular education.
+Under early capitalism in late medieval and early modern Europe, the expansion of towns, long-distance trade, banking and craft manufacture elevated the urban bourgeoisie (merchants, bankers and master artisans) to a leading role in both economic activity and Renaissance cultural life.
 
 ## Q34
 
@@ -592,7 +550,7 @@ D. The need to control the salt producing regions of Afar.
 
 Answer: C
 
-Throughout the fourteenth, fifteenth and early sixteenth centuries, the Christian highland kingdom and the chain of Muslim sultanates in the east and southeast—led first by Ifat and later by Adal—fought repeated wars. Although both sides used religious loyalty to rally their soldiers, historians agree that the fundamental root of the conflict was economic: both the Christian monarchy and the Muslim sultans wanted to monopolize the rich long-distance caravan trade routes running from the interior highlands down to the Gulf of Aden port of Zeila, and to collect the heavy tribute and customs duties that flowed along that corridor.
+The recurring wars between the medieval Christian highland kingdom and the Muslim sultanates (led first by Ifat and later by Adal) were driven primarily by economic competition to control the lucrative long-distance trade routes linking the interior highlands to the port of Zeila.
 
 ## Q35
 
@@ -608,9 +566,7 @@ D. The loss of territory by the Christian highland kingdom.
 
 Answer: A
 
-The sixteenth-century Oromo population movement reshaped the demographic, political and cultural map of Ethiopia and the Horn. As the Oromo expanded across wide territories, many groups settled in fertile highlands and shifted from pure pastoralism to sedentary mixed farming (B); large numbers of non-Oromo populations were integrated into Oromo clans through the adoption mechanisms of *Moggasa* and *Guddifacha* (C); and both the Christian highland kingdom and the Sultanate of Adal lost extensive territories and were pushed into smaller core regions (D).
-
-While Oromo warriors and nobles later entered the Gondarine royal court, the Christian highland state itself remained a hereditary monarchy and never adopted the age-grade republican *Gadaa* system as part of its state constitution.
+The sixteenth-century Oromo population movement resulted in territorial losses for both the Christian kingdom and the Sultanate of Adal, the assimilation of non-Oromo populations through *Moggasa* and *Guddifacha*, and the transition of many settled Oromo groups to sedentary farming, but the Christian monarchy did not adopt the republican *Gadaa* system.
 
 ## Q36
 
@@ -626,7 +582,7 @@ D. they disagreed with Susenyos over the abolition of the tabot (Ark).
 
 Answer: B
 
-In 1622, Emperor Susenyos openly converted to Roman Catholicism and declared it the official state religion of Ethiopia. Soon afterward, the fanatical Spanish Jesuit Alfonso Mendez arrived as Catholic Patriarch and demanded a sweeping replacement of centuries-old Ethiopian Orthodox traditions: priests had to be re-ordained, the population re-baptized, churches re-consecrated, the Saturday Sabbath and traditional fasts abolished, and circumcision banned. These measures alienated not only the clergy and nobility but the broad mass of the peasantry, sparking nationwide rebellions and bloody civil wars. After a single battle against rebel peasants in 1632 left thousands dead, Susenyos realized he was fighting his own people, proclaimed the restoration of the Orthodox faith, and abdicated in favor of his son Fasiladas, who expelled the Jesuits.
+After Emperor Susenyos declared Catholicism the state religion in 1622, the rigid measures imposed by Jesuit Patriarch Alfonso Mendez—banning age-old Ethiopian Orthodox practices and demanding re-baptism and re-ordination—provoked mass rebellions by the peasantry, clergy and nobility, forcing Susenyos to restore the Orthodox faith and abdicate in 1632.
 
 ## Q37
 
@@ -642,9 +598,7 @@ D. The San
 
 Answer: A
 
-Before European colonization, the southwestern part of southern Africa was inhabited by two closely related indigenous groups collectively called the Khoisan: the San (called "Bushmen" by Dutch settlers), who lived by hunting wild game and gathering edible plants, and the Khoikhoi or Khoi (called "Hottentots" by the Dutch), who were pastoralists herding long-horned cattle and fat-tailed sheep.
-
-The Hausa lived in city-states in northern Nigeria in West Africa, and the Swahili built trading cities along the East African coast.
+In pre-colonial southern Africa, the Khoikhoi (Khoi) were pastoralists who herded cattle and sheep, whereas the related San were hunter-gatherers. The Hausa lived in West Africa and the Swahili along the East African coast.
 
 ## Q38
 
@@ -660,13 +614,7 @@ D. Monopolistic slave trade
 
 Answer: D
 
-Historians divide the Trans-Atlantic slave trade into three distinct phases based on how European powers organized the commerce:
-
-The first phase, from the fifteenth to the late sixteenth century, is called the Piratic Slave Trade because individual adventurers, sea captains and pirates raided coasts and traded captives on a small scale.
-
-The second phase, beginning in the seventeenth century as plantation agriculture boomed in the Americas, is called the Monopolistic Slave Trade (and also the Triangular Trade) because European governments granted exclusive trading charters to large state-backed joint-stock companies—such as the Dutch West India Company and the British Royal African Company—which enjoyed a legal monopoly over the trade and shipped enormous numbers of enslaved Africans across the Atlantic.
-
-The third phase, starting in the late seventeenth century after Britain ended the Royal African Company's monopoly in 1689–1698, is known as the Free Slave Trade, when the business was thrown open to unrestricted competition among private slave-trading merchants. ("Legitimate trade" refers to the nineteenth-century trade in palm oil, groundnuts and cotton that replaced the slave trade after abolition.)
+The three chronological phases of the Trans-Atlantic slave trade were the Piratic Slave Trade (fifteenth to sixteenth centuries), the Monopolistic Slave Trade (seventeenth century, dominated by state-chartered monopoly companies), and the Free Slave Trade (late seventeenth to eighteenth centuries, open to private merchants).
 
 ## Q39
 
@@ -682,9 +630,7 @@ D. The shift of production from the factory to household workshops.
 
 Answer: C
 
-The defining technological leap of the Industrial Revolution and nineteenth-century industrial capitalism was the shift from muscle, wind and water power to inanimate energy—above all coal-fired steam engines—to drive factory machinery, locomotives and steamships. That new power source multiplied output far beyond what human and animal labor could achieve.
-
-Look closely at why the other options fail: global trading share companies (like the East India companies) belonged to the earlier mercantile era of the seventeenth century; production moved *out* of household workshops *into* centralized factories, not the reverse; and while railways transformed nineteenth-century transport, commercial air transportation belongs to the twentieth century.
+Nineteenth-century industrial capitalism was defined by the factory system and the replacement of human and animal muscle power with inanimate energy sources, principally coal-fired steam power driving industrial machinery, locomotives and steamships.
 
 ## Q40
 
@@ -700,7 +646,7 @@ D. The unpopularity of George III in the colonies.
 
 Answer: B
 
-For well over a century before 1763, Britain governed its thirteen North American colonies with a light hand, allowing colonial assemblies wide self-rule and rarely enforcing trade laws strictly. After defeating France in the Seven Years' War (1756–1763), however, the British government faced a huge war debt and tried to tighten imperial control: it restricted colonial settlement west of the Appalachians (the Proclamation of 1763), strictly enforced mercantilist Navigation Acts, and imposed new direct taxes—such as the Sugar Act, Stamp Act and Townshend Acts—to make the colonies pay for imperial defense. Because the colonists had no representatives in the London Parliament ("no taxation without representation"), these attempts to tighten political and economic control provoked the resistance that erupted into the War of Independence in 1775.
+Following the Seven Years' War (1756–1763), Britain abandoned its earlier policy of salutary neglect and attempted to tighten political and economic control over the thirteen North American colonies by restricting westward settlement, enforcing trade regulations and imposing new taxes without colonial representation in Parliament.
 
 ## Q41
 
@@ -716,7 +662,7 @@ D. It was limited to the building of schools by foreign missionaries.
 
 Answer: C
 
-Following the victory of Adwa, Emperor Menelik II introduced a wide range of modern institutions to Ethiopia, including a modern postal service, telegraph and telephone lines, the Addis Ababa–Djibouti railway, the Bank of Abyssinia (1905), the first modern state school (Menelik II School, 1908), a modern hospital (Menelik II Hospital) and a printing press. To modernize the central government and ensure institutional continuity as his health declined, Menelik established Ethiopia's first European-style Cabinet (Council of Ministers) in October 1907, assigning specific portfolios—such as War, Justice, Finance, Commerce, Foreign Affairs and the Interior—to appointed ministers.
+Emperor Menelik II introduced modern infrastructure and institutions—including a railway, postal and telecommunications services, banking, modern schools and hospitals—and advanced institutional modernization by establishing Ethiopia's first European-style Council of Ministers (Cabinet) in October 1907.
 
 ## Q42
 
@@ -732,7 +678,7 @@ D. It led to the establishment of two hostile military camps in Europe.
 
 Answer: D
 
-After unifying Germany in 1871 and annexing Alsace-Lorraine from France, Chancellor Otto von Bismarck feared a French war of revenge and built a web of defensive military alliances to keep France diplomatically isolated—forming the Dual Alliance with Austria-Hungary in 1879 and the Triple Alliance with Italy in 1882. Instead of securing lasting peace, this alliance-building alarmed other powers and triggered a counter-alliance system: France allied with Russia in 1894 and settled its colonial disputes with Britain in the Entente Cordiale of 1904, creating the Triple Entente (Britain, France and Russia) by 1907. Europe was thus split into two heavily armed, rival military blocs whose confrontation dragged the continent into the First World War in 1914.
+German Chancellor Otto von Bismarck's alliance system (the Dual Alliance of 1879 and Triple Alliance of 1882), designed to isolate France after 1871, prompted rival powers to form the counter-alliance of the Triple Entente (France, Russia and Britain), dividing Europe into two hostile military blocs prior to World War I.
 
 ## Q43
 
@@ -748,9 +694,7 @@ D. The complete break-up of the German army and navy.
 
 Answer: A
 
-The First World War shattered four great empires: the German, Austro-Hungarian, Russian Czarist and Ottoman empires. When the Ottoman Empire collapsed, the victorious Allied powers partitioned its former Arab provinces in the Middle East under the League of Nations mandate system (in line with their secret 1916 Sykes-Picot understanding): Britain took control of Iraq, Palestine and Transjordan, while France took control of Syria and Lebanon, establishing British and French dominance across the Middle East.
-
-Poland was recreated as an independent state rather than partitioned, the Austrian and Russian empires collapsed rather than grew stronger, and the Treaty of Versailles reduced the German army to 100,000 men rather than dissolving it completely.
+Following the defeat and collapse of the Ottoman Empire in the First World War, its former Arab territories in the Middle East were partitioned into League of Nations mandates administered by Britain (Iraq, Palestine and Transjordan) and France (Syria and Lebanon).
 
 ## Q44
 
@@ -766,7 +710,7 @@ D. the Czar had imposed a war tax on workers
 
 Answer: B
 
-By early 1917, Russia's industrial workers in cities such as Petrograd and Moscow faced unbearable living conditions. Even before 1914, factory workers endured long hours, low wages and crowded slums; three years of total war in World War I then disrupted rail transport and diverted grain and coal to the front, causing severe bread and fuel shortages, runaway inflation and falling real wages in the cities. When women textile workers and striking factory hands took to the streets of Petrograd in February/March 1917 demanding bread and an end to autocracy, their worsening daily living conditions were the immediate catalyst for the revolution.
+Severe wartime inflation, falling real wages and acute shortages of bread and fuel in Russian cities during the First World War drastically worsened the already harsh living and working conditions of the urban industrial working class, driving mass strikes and demonstrations in 1917.
 
 ## Q45
 
@@ -782,7 +726,7 @@ D. Supporting Ethiopia's application to the League of Nations.
 
 Answer: C
 
-In the late 1920s and early 1930s, even while outwardly signing the 1928 Treaty of Peace and Friendship with Ethiopia, Mussolini's Fascist regime pursued a covert "peripheral policy" (*politica periferica*) designed to weaken Ethiopia from within before launching an invasion. Using Italian colonial officials in Eritrea and Italian Somaliland as well as Italian consulates stationed inside provincial Ethiopian towns, Rome distributed bribes, money, gifts and weapons to disgruntled regional lords and local chiefs—such as Haile Selassie Gugsa in eastern Tigray—hoping to stir up regional and ethnic divisions and prevent a united national defense around Emperor Haile Selassie.
+Under its pre-1935 "peripheral policy" (*politica periferica*), Fascist Italy used its colonial bases in Eritrea and Somaliland and its consulates inside Ethiopia to distribute bribes, gifts and weapons to dissatisfied regional lords—such as *Dejjach* Haile Selassie Gugsa—in order to foment internal subversion and weaken the central imperial government.
 
 ## Q46
 
@@ -798,7 +742,7 @@ D. Italian soldiers hated service in the countryside.
 
 Answer: B
 
-Throughout the five-year Italian occupation of Ethiopia (1936–1941), the Fascist administration never achieved full control over the country. Although Italy stationed a large army equipped with aircraft, artillery and armored cars, Ethiopian Patriots (*Arbegnoch*) organized a nationwide guerrilla resistance rooted in the rural highlands, mountain gorges and countryside, where the rural peasantry supplied them with food, shelter and intelligence. Because Patriot forces constantly ambushed roads and attacked isolated outposts in the rural interior, effective Italian rule was largely bottled up inside fortified towns and along heavily guarded main highways.
+Throughout the 1936–1941 occupation, Ethiopian Patriots (*Arbegnoch*) waged continuous guerrilla warfare from bases in the rural countryside with the support of the peasantry, confining effective Italian administration largely to fortified urban centers and major highways.
 
 ## Q47
 
@@ -814,9 +758,7 @@ D. The policy of appeasement pursued by Britain and France.
 
 Answer: C
 
-The deep roots of the Second World War reach back to the peace settlement that ended the First World War. The 1919 Treaty of Versailles forced Germany to accept sole "war guilt" (Article 231), pay heavy financial reparations, disarm its military and surrender territory in Europe as well as all of its overseas colonies. Across German society, this harsh settlement created a bitter sense of national humiliation and victimhood—the belief that Germany had been betrayed and treated unjustly by the Allies. Adolf Hitler and the Nazi Party exploited that grievance to win power, rearm Germany, tear up the Versailles settlement and embark on aggressive territorial expansion (*Lebensraum*) in Europe.
-
-The Triple Alliance and Triple Entente belong to the First World War rather than the Second, and while British and French appeasement failed to stop Hitler in the late 1930s, the resentment and revisionist drive born out of the Versailles Treaty was the underlying root cause.
+The harsh territorial, military, war-guilt and reparation terms imposed on Germany by the 1919 Treaty of Versailles generated deep national resentment and a sense of victimhood in Germany, which Adolf Hitler and the Nazi Party exploited to win power and launch aggressive wars of expansion.
 
 ## Q48
 
@@ -832,9 +774,7 @@ D. The invasion of Poland by the German army.
 
 Answer: D
 
-After Britain and France had appeased Hitler over the Rhineland, Austria and Czechoslovakia, they finally drew a line in March 1939 by guaranteeing the independence of Poland. Once Hitler secured his eastern flank with the Nazi-Soviet Non-Aggression Pact in August 1939, German forces invaded Poland on September 1, 1939. Two days later, on September 3, 1939, Britain and France declared war on Germany, marking the immediate outbreak of the Second World War in Europe.
-
-Japan's invasion of Manchuria in 1931 was an early prelude to aggression in Asia, the Nazi-Soviet pact of August 23, 1939 cleared the diplomatic path just before the attack, and the Japanese attack on Pearl Harbor took place more than two years after the war had begun, in December 1941.
+Germany's invasion of Poland on September 1, 1939 caused Britain and France—which had guaranteed Polish independence—to declare war on Germany on September 3, 1939, marking the immediate outbreak of the Second World War in Europe.
 
 ## Q49
 
@@ -850,11 +790,7 @@ D. The idea of creating the UN was first discussed there.
 
 Answer: C
 
-The creation of the United Nations unfolded across several wartime conferences:
-
-The general idea of a post-war peace organization was first raised by Roosevelt and Churchill in the Atlantic Charter (August 1941) and the Declaration by United Nations (January 1942). At the Moscow Foreign Ministers' Conference (October 1943) and the Tehran Summit Conference (November–December 1943)—the first face-to-face meeting of the "Big Three" Allied leaders, Roosevelt, Churchill and Stalin—the great powers formally pledged their joint support for establishing a new international organization to maintain peace after the war.
-
-The organizational structure of the UN (the Security Council, General Assembly, Secretariat and International Court of Justice) was drafted later at the Dumbarton Oaks Conference in 1944, voting rules were finalized at Yalta in February 1945, and the UN Charter was signed by 50 nations at the San Francisco Conference in June 1945.
+At the Tehran Conference (November–December 1943), the Allied leaders of the United States, Britain and the Soviet Union (Roosevelt, Churchill and Stalin) met together for the first time and formally endorsed the creation of a post-war international organization to maintain global peace. The UN's structure was drafted later at Dumbarton Oaks (1944) and its Charter was signed at San Francisco (1945).
 
 ## Q50
 
@@ -870,6 +806,4 @@ D. Norway
 
 Answer: A
 
-During the Cold War, Europe split into two rival military alliances: the North Atlantic Treaty Organization (NATO), formed by the United States and Western European allies in 1949, and the Warsaw Pact, established in May 1955 by the Soviet Union and its Eastern European socialist satellite states (Albania, Bulgaria, Czechoslovakia, East Germany, Hungary, Poland and Romania) after West Germany joined NATO.
-
-Hungary was a founding member of the Warsaw Pact, whereas Norway (1949) and Greece and Turkey (1952) were all members of NATO.
+Established in 1955 as the Soviet-led socialist military alliance in Eastern Europe, the Warsaw Pact included the USSR, Albania, Bulgaria, Czechoslovakia, East Germany, Hungary, Poland and Romania. Norway, Greece and Turkey were members of NATO.

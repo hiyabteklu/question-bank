@@ -20,9 +20,7 @@ D. It emphasizes the physical arrangements of the universe.
 
 Answer: A
 
-Geography studies the earth as the home of people, and the earth is read through its four geospheres: the lithosphere (land), the hydrosphere (water), the atmosphere (air) and the biosphere (living things). The subject looks at how these spheres are arranged and how they interact with each other and with human society, so the geospheres mark out its scope.
-
-Watch the word "merely" in option C. Geography does describe the distribution of physical features, but it also studies people, their activities and their relationship with the environment, so "merely" makes the statement false. The arrangement of the universe belongs to astronomy.
+The scope of geography encompasses the study of the earth's surface and its four interacting geospheres—the lithosphere, hydrosphere, atmosphere and biosphere—together with human-environment relationships.
 
 ## Q2
 
@@ -38,9 +36,7 @@ D. By sharing methods and contents with different fields of studies.
 
 Answer: D
 
-Geography has two halves. Physical geography deals with land, climate, water and living things, so it uses the content and methods of natural sciences such as geology, meteorology and biology. Human geography deals with population, settlement, economy and culture, so it uses the content and methods of social sciences such as economics, sociology and history. Because it shares methods and contents with both groups, it sits between them and links them.
-
-Option B is a reversal of what happens. Spatial models (maps, location and distribution analysis) are geography's own tools, which other fields borrow from it.
+Geography bridges the natural and social sciences because physical geography shares subject matter and methods with natural sciences (such as geology, meteorology and biology), while human geography shares subject matter and methods with social sciences (such as economics, sociology and demography).
 
 ## Q3
 
@@ -56,9 +52,7 @@ D. Cultural geography
 
 Answer: A
 
-Historical geography follows a place through time. It asks how settlements, boundaries, land use and landscapes were different in the past and how and why they changed. The phrase "over time" is the signal.
-
-The other branches are defined by what they study, not by when: political geography studies states and boundaries, urban geography studies cities and their growth, and cultural geography studies the way of life, language and religion of peoples.
+Historical geography is the branch of human geography that examines the human and physical geography of past periods and how places and landscapes change over time.
 
 ## SECTION
 
@@ -114,9 +108,7 @@ D. Histogram
 
 Answer: C
 
-A pie chart is a circle divided into slices, and each slice is drawn in proportion to its share of the total. The whole circle stands for 100 percent, so the eye reads at once how large each part is compared with the whole and with the other parts.
-
-A bar graph compares separate values side by side, a line graph shows how a value changes over time, and a histogram shows how often values fall in each class of continuous data. None of them shows parts of one whole.
+A pie chart (circular graph) divides a $360^\circ$ circle into sectors proportional to each component's percentage share of a single total, making it the standard statistical diagram for displaying parts in relation to a whole.
 
 ## SECTION
 
@@ -136,9 +128,7 @@ D. Stream erosion
 
 Answer: B
 
-Along a coast the main working force is the sea itself. Waves hurl water, sand and pebbles against the shore, which breaks the rock apart and wears it down. Over time this carves cliffs, caves, arches and stacks.
-
-Glaciers belong to high mountains and polar regions, wind erosion is strongest in deserts, and streams erode along river courses.
+Along coastlines, the primary agent of erosion is the hydraulic action, abrasion and attrition of breaking sea waves, which carve coastal landforms such as cliffs, sea caves, arches and stacks.
 
 ## Q2
 
@@ -154,9 +144,7 @@ D. Sand dune
 
 Answer: C
 
-Wind carries sand grains and drops them where the wind slows down. When the wind blows steadily from one direction and the supply of sand is limited, the heap takes a crescent shape with its two horns pointing downwind. That particular shape is called a barchan.
-
-"Sand dune" is the general name for any wind-built sand hill, so it is too broad to describe the crescent form. A loess deposit is a layer of very fine wind-blown silt, and a beach is a shore deposit made by water.
+A barchan is a crescent-shaped sand dune formed by wind blowing predominantly from one direction over a desert surface with a limited sand supply, with its two horns pointing downwind.
 
 ## Q3
 
@@ -172,9 +160,7 @@ D. Thermosphere
 
 Answer: D
 
-Gravity pulls air toward the earth's surface, so the atmosphere is densest at the bottom and thins out steadily with height. The troposphere, the lowest layer, holds about three quarters of all the air, the stratosphere holds most of the rest, and the mesosphere holds only a very small fraction.
-
-The thermosphere lies above the mesosphere, and its air is so thin that it carries the smallest share of the atmosphere's mass of the four layers listed. The troposphere is the opposite case, the layer with the largest share.
+Atmospheric density and pressure decrease rapidly with altitude because of gravity. The thermosphere is the highest of the four listed layers (lying above the troposphere, stratosphere and mesosphere) and therefore contains the smallest fraction of total atmospheric mass.
 
 ## Q4
 
@@ -190,9 +176,7 @@ D. Conduction
 
 Answer: A
 
-Between the sun and the earth there is almost empty space, with no air or other matter to carry heat. Only radiation can cross such a gap, because it moves as electromagnetic waves and needs no medium. That is how sunlight reaches the earth's surface.
-
-Conduction passes heat through direct contact, convection moves heat by the vertical rising and sinking of air or water, and advection is horizontal movement of air carrying heat. All three work inside the atmosphere, after the energy has arrived.
+Solar energy travels through the vacuum of space to the earth's surface in the form of electromagnetic waves, a heat-transfer process called radiation. Conduction, convection and advection require a material medium and operate within the earth-atmosphere system after solar radiation arrives.
 
 ## Q5
 
@@ -208,9 +192,7 @@ D. They are common along the coastal areas.
 
 Answer: C
 
-Planetary winds, the trade winds, the westerlies and the polar easterlies, are produced by the global pressure belts, so they blow in the same general direction through the year and across very large parts of the earth.
-
-Options A, B and D describe local winds. Land and sea breezes change direction daily, affect small areas, and occur along coasts.
+Planetary (prevailing) winds—the trade winds, westerlies and polar easterlies—blow year-round across broad latitudinal belts between the global pressure zones, covering wide areas of the earth's surface.
 
 ## Q6
 
@@ -226,9 +208,7 @@ D. Warm ocean currents tend to reduce the surrounding temperature.
 
 Answer: B
 
-An ocean current is a steady horizontal flow of surface water, so option A is wrong (the vertical movement is called upwelling). A warm current carries heat from the tropics toward higher latitudes. It warms the air above it and increases evaporation, and this moist, warm air gives rain to the nearby coast. The Gulf Stream, which helps give western Europe its mild, wet climate, is an example.
-
-A cold current does the reverse: it cools the air above it, the air becomes stable and holds little moisture, and the coast beside it is dry. The Namib and Atacama deserts lie next to cold currents.
+Warm ocean currents raise the temperature and moisture content of the overlying air, promoting evaporation and instability that bring higher precipitation to adjacent coastal lands. Cold ocean currents cool and stabilize the overlying air, producing dry coastal conditions.
 
 ## Q7
 
@@ -244,9 +224,7 @@ D. When the sun is overhead at the Tropic of Capricorn, pressure belts shift sou
 
 Answer: D
 
-Pressure belts are controlled by the heating of the earth's surface, and the heating is strongest where the sun is overhead. As the overhead sun moves between the Tropic of Cancer and the Tropic of Capricorn during the year, the pressure belts follow it by a few degrees of latitude.
-
-So when the sun is overhead at the Tropic of Capricorn (around December) the belts shift southward, and when it is overhead at the Tropic of Cancer (around June) they shift northward. Options A and C state the shift in the wrong direction.
+Global pressure belts shift seasonally following the apparent migration of the overhead sun. When the sun is overhead at the Tropic of Capricorn ($23.5^\circ\text{S}$) in December, the global pressure belts shift southward; when the sun is overhead at the Tropic of Cancer ($23.5^\circ\text{N}$) in June, they shift northward.
 
 ## Q8
 
@@ -262,9 +240,7 @@ D. A region has a clear boundary.
 
 Answer: B
 
-A region is an area that has one or more features that set it apart from the areas around it. Some regions are natural, defined by physical features such as the Ethiopian highlands or the Rift Valley. Others are artificial, drawn by people for a purpose, such as the administrative regions of a country or the market area of a town. So both kinds exist.
-
-The other statements are too strict. A region can be defined by human features instead of physical ones, it can be small (a district) or huge (a continental climate region), and its boundaries are often gradual transition zones instead of sharp lines.
+In geography, a region is an area defined by one or more unifying characteristics. Regions may be natural (defined by physical criteria such as climate, relief or vegetation) or artificial/human-made (defined by administrative, political or socioeconomic criteria).
 
 ## Q9
 
@@ -280,9 +256,7 @@ D. It is dominated by manufacturing economic activity.
 
 Answer: A
 
-The tropical zone, or torrid zone, is the belt of low latitudes that lies between the Tropic of Cancer (23.5°N) and the Tropic of Capricorn (23.5°S). The sun is overhead at some time of the year anywhere in this belt, so the sun's rays are high and the zone is warm throughout the year, the opposite of option C.
-
-The zone holds rainforests, savannas and deserts, so no single vegetation type covers most of it, and many of its countries depend on farming more than on manufacturing.
+The tropical (torrid) zone is the latitudinal belt located between the Tropic of Cancer ($23.5^\circ\text{N}$) and the Tropic of Capricorn ($23.5^\circ\text{S}$), characterized by high solar angles and warm temperatures throughout the year.
 
 ## Q10
 
@@ -298,9 +272,7 @@ D. It is inhabited by people whose life style is advanced.
 
 Answer: C
 
-The tundra lies in the high latitudes near the poles, mostly north of about 60°N in North America, Europe and Asia. At these latitudes the length of day changes sharply with the season. In summer the sun stays above the horizon for many hours, and near the pole it does not set at all, which gives the long daily sunshine.
-
-The sun stays low in the sky even then, so daily temperature range is small, not the highest. Very little land lies at these latitudes in the southern hemisphere, and the few people living in the tundra follow a traditional way of life, such as herding.
+The tundra region lies in high latitudes along the Arctic margins of North America and Eurasia. Because of the tilt of the earth's axis, these polar latitudes experience continuous or very long daily durations of daylight during the summer season.
 
 ## SECTION
 
@@ -332,13 +304,11 @@ D. Station I
 
 Answer: A
 
-The annual range of temperature is the highest monthly temperature minus the lowest monthly temperature in the year. We read it for each station from the temperature rows:
+$$\text{Annual range of temperature} = T_{\max} - T_{\min}$$
 
-$$\text{I: } 27 - 26 = 1\ ^\circ\text{C} \qquad \text{II: } 35 - 25 = 10\ ^\circ\text{C}$$
+$$\text{Station I} = 27 - 26 = 1\ ^\circ\text{C}, \quad \text{Station II} = 35 - 25 = 10\ ^\circ\text{C}, \quad \text{Station III} = 23 - 11 = 12\ ^\circ\text{C}, \quad \text{Station IV} = 34 - 24 = 10\ ^\circ\text{C}$$
 
-$$\text{III: } 23 - 11 = 12\ ^\circ\text{C} \qquad \text{IV: } 34 - 24 = 10\ ^\circ\text{C}$$
-
-Station III has the largest range, 12 °C, so the answer is option A. Station I, with almost no change through the year, is the typical pattern near the equator, where the sun's heating hardly varies.
+Station III has the highest annual range of temperature at $12\ ^\circ\text{C}$.
 
 ## Q12
 
@@ -354,13 +324,7 @@ D. Alpine
 
 Answer: C
 
-Station II is hot all year (25 °C to 35 °C) and very dry. Adding its monthly rainfall gives
-
-$$7 + 12 + 33 + 42 + 19 + 2 + 29 + 62 + 24 + 15 + 8 + 7 = 260\ \text{mm}$$
-
-for the whole year, and no month is wet. This is a hot desert or semi-desert climate. Plants that survive here are xerophytes, plants adapted to drought, with features such as small or thorny leaves, waxy coverings, thick stems that store water and long roots.
-
-Conifers belong to cool, high-latitude or mountain areas, maquis is the shrubby vegetation of Mediterranean climates, and alpine vegetation grows on cold high mountains.
+Station II has high temperatures ($25\ ^\circ\text{C}$ to $35\ ^\circ\text{C}$) and very low total annual rainfall ($260\text{ mm}$), which characterizes a hot desert or semi-desert climate. The predominant plants in arid climates are xerophytes—drought-adapted plants with deep roots, thick bark, waxy surfaces or thorny leaves.
 
 ## Q13
 
@@ -376,11 +340,7 @@ D. Coniferous forest
 
 Answer: B
 
-Station I has two signs of an equatorial climate. The temperature stays between 26 °C and 27 °C in every month, and the rain is heavy in all months, with no dry season. The yearly total is
-
-$$228 + 132 + 205 + 242 + 229 + 187 + 175 + 178 + 181 + 256 + 339 + 337 = 2689\ \text{mm}$$
-
-Constant heat together with so much water supports tall, dense, evergreen forest with many layers, which is the tropical rainforest. Grasslands and deciduous forests need a dry season, and coniferous forests need cool conditions.
+Station I exhibits uniformly high monthly temperatures ($26\ ^\circ\text{C}$–$27\ ^\circ\text{C}$, annual range $1\ ^\circ\text{C}$) and heavy rainfall in every month totaling $2{,}689\text{ mm}$. This hot, wet equatorial climate supports the tropical rainforest ecosystem.
 
 ## Q14
 
@@ -396,9 +356,7 @@ D. Station IV
 
 Answer: D
 
-A winter rainfall region is one whose rain falls mostly in the cool season, December to February, and whose summer is dry. In Station IV the three wettest months are January (41 mm), February (39 mm) and December (37 mm), while June and July have almost nothing (1 mm and 4 mm). In Ethiopia the dry-season (Bega) winds that come from the Red Sea bring this kind of winter rain to the north-eastern lowlands and the Red Sea side of the country.
-
-Station III is the opposite pattern: its rain peaks in June to August (153, 134 and 110 mm), the same months as the main summer rainy season (Kiremt) of the highlands. Station I is wet in every month, and Station II is dry throughout.
+The winter rainfall region of Ethiopia (along the Red Sea coast and Afar margin) receives its maximum rainfall during the northern winter months of December, January and February. Station IV receives its highest monthly rainfall in January ($41\text{ mm}$), February ($39\text{ mm}$) and December ($37\text{ mm}$) while remaining nearly dry in June and July.
 
 ## SECTION
 
@@ -418,9 +376,7 @@ D. Urban areas have a low division of labor.
 
 Answer: C
 
-Urban settlements are compact and large, and most of their people work in trade, industry and services, not farming. Because they are built in an organised way, with laid-out streets, blocks, public squares and services, their layout is usually planned.
-
-Rural settlements depend on farming, so their houses are spread over the land and their population density is low, the reverse of option B. Urban areas have a high division of labor because many different kinds of jobs exist side by side, which makes option D false.
+Urban settlements are characterized by non-agricultural economic activities, high population density, a high division of labor, and organized morphology featuring planned streets and infrastructure.
 
 ## Q2
 
@@ -436,9 +392,7 @@ D. Environmental conditions
 
 Answer: A
 
-Land use is the way land is used by people, for farming, grazing, housing, industry and so on. It is shaped by two groups of factors. Physical factors are the natural conditions of the land, such as soil quality, moisture and the general environment. Human factors are the decisions and activities of people, such as government programs, technology, population pressure and policy.
-
-An agricultural program is a human plan that directs how land is used, so it is the human influence. The other three are natural conditions.
+Land-use patterns are shaped by physical factors (soil quality, moisture availability and environmental conditions) and human factors (government policies, agricultural programs, capital and technology). Agricultural programs are a direct human influence on land use.
 
 ## Q3
 
@@ -454,9 +408,7 @@ D. Coal
 
 Answer: C
 
-A renewable resource can be replaced by natural processes within a human lifetime. Soil forms slowly by the weathering of rock and the decay of plant and animal matter, and with care (terracing, crop rotation, manure, fallowing) its fertility is restored.
-
-Petroleum, natural gas and coal are fossil fuels. They formed from buried organic matter over millions of years, so once they are used up they are not replaced within any time that matters to people. That makes them non-renewable.
+Soil is a renewable natural resource whose fertility and structure can be maintained and regenerated through proper conservation practices, whereas fossil fuels (petroleum, natural gas and coal) are non-renewable resources formed over geological time.
 
 ## Q4
 
@@ -472,9 +424,7 @@ D. Zigba
 
 Answer: A
 
-Bamboo is a woody grass whose stems are hollow, straight, jointed and strong, yet light and easy to split into thin strips. The hollow stem can be used as a pipe for carrying water, and the strips can be woven into baskets. Both highland and lowland bamboo grow in Ethiopia and are used in this traditional way, as well as for fences and furniture.
-
-The other three are timber trees whose wood is solid and is valued for building and furniture, not for pipes or weaving.
+Bamboo (*Kerkeha*) has hollow, jointed stems that can be used as traditional water pipes and flexible fibers that can be split and woven into baskets, mats and traditional furniture.
 
 ## Q5
 
@@ -490,9 +440,7 @@ D. Working for companies without physically being there
 
 Answer: D
 
-Faster transport and communication shrink the effect of distance. Information, money and goods can move quickly and cheaply, so a worker no longer has to sit in the company's office. With the internet and telephone, people can work for a firm from home or from another country, which is called teleworking.
-
-Options A, B and C describe the earlier situation, when distance and time were costly, so firms had to produce fresh goods near the city market and had to sit near their raw materials and energy. Option A is the exact opposite of what improved transport brings.
+Modern telecommunications and information technologies reduce the friction of distance, enabling teleworking—working remotely for companies without being physically present at a central workplace.
 
 ## Q6
 
@@ -508,9 +456,7 @@ D. Processing raw materials
 
 Answer: B
 
-Economic activities are grouped by what they do. Primary activities take resources from nature (farming, mining, forestry), secondary activities process them into finished goods, and tertiary activities provide services, such as trade, transport, banking, education, health and tourism. These services keep the other sectors working and raise people's living standards.
-
-Making high-level decisions belongs to the quinary level. Crop production is primary and processing raw materials is secondary.
+Tertiary economic activities comprise the service sector—including trade, transportation, communication, banking, health, education and tourism—which provides services to consumers and to the primary and secondary sectors.
 
 ## SECTION
 
@@ -530,9 +476,7 @@ D. Policy allied to forest, woodland and tree resources
 
 Answer: D
 
-The Green Legacy Initiative, launched in 2019, is a national campaign of planting very large numbers of tree seedlings each year. Its aim is to restore forest cover that had been lost, reduce land degradation and help the country face climate change. Since planting and protecting trees is its work, the policy area is forest, woodland and tree resources.
-
-Soil, water and energy benefit from more trees, but they are results of the program, not its focus.
+The Ethiopian Green Legacy Initiative is a nationwide afforestation and reforestation program aimed at restoring forest cover and combating deforestation, placing it under the environmental policy sector for forest, woodland and tree resources.
 
 ## SECTION
 
@@ -612,9 +556,7 @@ D. Basalt
 
 Answer: B
 
-The size of crystals in an igneous rock records how quickly the molten rock cooled. Magma that cools slowly deep underground gives crystals time to grow, so an intrusive rock has large, clearly visible crystals and a coarse grain. Granite is the standard example.
-
-Basalt is an extrusive rock that cooled quickly at the surface and is fine-grained. Obsidian cooled so fast that it forms a glass with no crystals. Marble is not igneous at all; it is a metamorphic rock formed from limestone.
+Granite is an intrusive (plutonic) igneous rock formed when magma cools slowly deep beneath the earth's surface, allowing large, coarse-grained mineral crystals to develop. Basalt and obsidian are extrusive rocks that cool rapidly at the surface, and marble is a metamorphic rock.
 
 ## Q2
 
@@ -630,9 +572,7 @@ D. Sandy soils
 
 Answer: C
 
-Drainage and aeration depend on the size of the soil particles and the pores between them. Clay particles are the finest, so they pack tightly and leave very small pores. Water passes through very slowly and little air can enter, so clay soils become waterlogged and heavy.
-
-Sandy soils are the opposite, with large pores that drain quickly. Loam is a balanced mixture with good drainage and air, and silt lies between sand and clay.
+Clay soils consist of very fine particles (< $0.002\text{ mm}$) packed with microscopic pore spaces, resulting in low permeability, poor water drainage and poor aeration.
 
 ## Q3
 
@@ -648,9 +588,7 @@ D. Ocean currents via releasing water vapor have a net cooling effect.
 
 Answer: A
 
-Over millions of years the continents have moved. When land masses change position, the shape and connections of the oceans change, and so do the paths of ocean currents and the wind systems that depend on the arrangement of land and sea. Heat and moisture are redistributed, and the climate of regions changes with them.
-
-Large volcanic eruptions throw fine ash and sulfur compounds into the upper atmosphere, which reflect sunlight, so they usually cause cooling for a few years, not heating. Today the main cause of climate change is human activity, which adds greenhouse gases. Water vapor is itself a greenhouse gas, so it does not give a net cooling effect.
+According to the continental drift theory, the gradual movement of landmasses alters the distribution of continents and ocean basins, redirecting ocean currents and global wind circulation and thereby changing regional and global climates over geological time.
 
 ## Q4
 
@@ -666,9 +604,7 @@ D. Highlands exhibit the highest annual range of temperature.
 
 Answer: C
 
-Ethiopia lies in the tropics, where the sun's angle is high all year, so the temperature of the months is nearly the same and the annual range is small. The day-to-night difference, however, is large. In the dry winter season (Bega) the sky is clear, so the ground heats strongly by day and loses heat quickly at night. The daily range is therefore at its highest in winter.
-
-Option A is reversed for the same reason. Temperature rises, not falls, from the highlands in the center toward the hot lowlands at the edges, such as Afar and Gambella, so B is wrong. The highlands are the cool areas with a small annual range, so D is wrong too.
+Because Ethiopia lies in the tropics, its annual temperature range is small while its diurnal (daily) temperature range is large. During the dry winter season (*Bega*), clear and cloud-free skies permit strong daytime solar heating and rapid nighttime radiative cooling, producing the highest daily range of temperature.
 
 ## Q5
 
@@ -684,9 +620,7 @@ D. Wurch
 
 Answer: B
 
-Ethiopia's traditional climatic zones follow altitude. Bereha is the lowest and hottest zone, below about 500 m, with an annual mean temperature above 27 °C, little rainfall and little cloud, and strong winds across open lowland plains. That matches every clue given.
-
-Woina dega is the mild zone at middle altitude, dega is the cool highland zone, and wurch is the cold zone on the highest mountains.
+*Bereha* is the hot arid lowland agro-climatic zone of Ethiopia lying below $500\text{ m}$ above sea level, characterized by mean annual temperatures above $27.5\ ^\circ\text{C}$, very low rainfall, minimal cloud cover, high evapotranspiration and strong winds.
 
 ## Q6
 
@@ -702,9 +636,7 @@ D. Transgression and regression of the sea
 
 Answer: B
 
-The Cenozoic is the most recent era, covering about the last 66 million years. In Ethiopia it was the time of great volcanic activity. Lava poured out and built the thick basalt layers of the plateau and the volcanic mountains such as Mount Ras Dashen, and the crust was uplifted and split to form the Rift Valley with its lakes.
-
-Laurasia and Gondwanaland came from the breakup of the single supercontinent in the earlier Mesozoic era. The sea advancing over and retreating from Ethiopia (transgression and regression) and the slow sinking and rising of land are also events of the earlier eras.
+In Ethiopia and the Horn of Africa, the Cenozoic Era was marked by epeirogenic uplift, the outpouring of Trappean lava (flood basalts) that built the high plateaus and volcanic mountains, and major faulting that created the Rift Valley.
 
 ## Q7
 
@@ -720,7 +652,7 @@ D. Earth
 
 Answer: D
 
-The planets in order outward from the sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth is the third, and the rocky inner planets lie close to the sun. Jupiter, Saturn and Uranus are giant outer planets far beyond it, so Earth is the closest of the four listed.
+In order of distance outward from the Sun, the planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Among the four choices, Earth is an inner terrestrial planet situated closest to the Sun.
 
 ## Q8
 
@@ -736,9 +668,7 @@ D. It accounts for the largest volume of the earth.
 
 Answer: B
 
-The core is the innermost layer of the earth and is made mostly of iron and nickel. Its temperature is estimated at about 5,000 °C to 6,000 °C, which is close to the temperature of the sun's surface.
-
-Silicate minerals are what the crust and mantle are made of. The outer core is liquid but the inner core is solid, since the enormous pressure there keeps the metal from melting, which makes C wrong. The mantle, not the core, takes up the largest share of the earth's volume.
+The earth's core is composed mainly of iron and nickel (*Nife*), with a liquid outer core and a solid inner core, and reaches temperatures of about $5{,}000\ ^\circ\text{C}$ to $6{,}000\ ^\circ\text{C}$, comparable to the temperature at the surface of the Sun.
 
 ## Q9
 
@@ -754,9 +684,7 @@ D. The drifting of continents was centered upon Europe.
 
 Answer: A
 
-Alfred Wegener proposed in 1912 that all the continents were once joined in one super-continent called Pangaea. It later split into two large parts: Laurasia in the north, which held North America, Europe and most of Asia, and Gondwanaland in the south, which held South America, Africa, India, Australia and Antarctica.
-
-Thomas Malthus is known for his population theory, not for continental drift. Gondwanaland was only the southern part, not the whole super-continent, and the theory is not centered on Europe.
+In Alfred Wegener's Continental Drift Theory, the single super-continent Pangaea split during the Mesozoic Era into two major landmasses: Laurasia in the north (comprising North America and Eurasia) and Gondwanaland in the south.
 
 ## Q10
 
@@ -772,9 +700,7 @@ D. Hydrosphere
 
 Answer: C
 
-The earth's sub-systems are the lithosphere (rock and land), hydrosphere (water), atmosphere (air), biosphere (living things) and the anthroposphere, the part of the environment that people have made or changed. Cities, roads, farms, buildings, languages and traditions all belong to it, so human cultural marks are found on this sphere.
-
-The other three are natural spheres that exist without people.
+The anthroposphere (technosphere) is the part of the earth system created or modified by human beings for habitation and cultural, economic and social activities, where human cultural imprints are found.
 
 ## Q11
 
@@ -790,9 +716,7 @@ D. When two different forces act towards each other.
 
 Answer: D
 
-Folding is a result of compression. When two forces push toward each other, the rock layers between them are squeezed and bend into upfolds (anticlines) and downfolds (synclines). Fold mountains such as the Alps and the Himalayas formed this way.
-
-Forces that pull apart (A) stretch the crust and produce faulting and rift valleys. Molten material forced to the surface (B) is volcanism, and plates sliding past each other (C) produce transform movement.
+Folding occurs when compressional forces act horizontally toward each other from opposite directions, causing sedimentary rock strata to bend into anticlines (upfolds) and synclines (downfolds).
 
 ## SECTION
 
@@ -814,9 +738,7 @@ D. Existence of rugged topography.
 
 Answer: D
 
-People settle where they can grow food, find water and move around easily. Rugged land, with steep slopes, thin soil and no easy routes, makes farming, building and transport hard, so few people live there and population density is low. The Ethiopian highlands' steepest mountain areas are a local example.
-
-Fertile soil, a favorable climate and farming all draw people in and lead to dense settlement, the opposite of what the question asks.
+Rugged mountain topography has steep slopes, thin soils, cold temperatures at high elevations and difficult transport access, which hinder agriculture and settlement and result in sparse population distribution.
 
 ## Q2
 
@@ -832,9 +754,7 @@ D. Refugee
 
 Answer: A
 
-Forced migration means moving because of danger and not by free choice. An evacuee is a person whom the government moves out of an area hit by war or a natural disaster, such as a flood or an earthquake, to a safer place. The key feature is that the authorities organise the move.
-
-A refugee crosses an international border to escape danger, by his or her own effort. Transhumance is the seasonal movement of herders with their animals, and resettlement is the planned movement of people from crowded or food-insecure areas to new farmland, which is a development program, not a response to a war or disaster.
+Evacuation is the government-organized movement of people away from an area threatened or struck by war or natural disasters (such as floods, volcanic eruptions or earthquakes) to a place of safety; the people moved in this way are evacuees.
 
 ## Q3
 
@@ -850,9 +770,7 @@ D. There is a high level of urbanization in the developing world.
 
 Answer: C
 
-The level of urbanization is the share of a population living in towns and cities. It is highest in the economically developed regions, where industry and services pulled people into cities long ago. North America, with more than four fifths of its people in urban areas, is the most urbanized continent.
-
-Africa is the least urbanized of the continents, and its cities are growing fast but from a low base. Latin America is highly urbanized, more than Asia, which makes B wrong. In the developing world as a whole the level is still low compared with the developed world, which makes D wrong.
+Among the world's continents, North America has the highest level of urbanization (the highest percentage of total population residing in urban centers, at over 80%), whereas Africa has the lowest level of urbanization (though the highest rate of urban growth).
 
 ## Q4
 
@@ -868,9 +786,7 @@ D. Raise the economic and social status of women
 
 Answer: D
 
-An anti-natalist policy aims to slow population growth by lowering fertility. Ethiopia's National Population Policy of 1993 was written because rapid growth was outrunning the growth of the economy. One of its main aims is to raise the status of women, through education, health care, employment and a larger role in decisions, because women who are educated and have their own income marry later and choose to have fewer children.
-
-Option B is the aim of the opposite, pro-natalist policy. Neither the balance of males and females nor the direction of migration is the reason for the policy.
+Ethiopia's 1993 National Population Policy is an anti-natalist policy designed to harmonize population growth with economic capacity by lowering fertility rates, with one of its core objectives being to raise the economic, educational and social status of women.
 
 ## Q5
 
@@ -886,9 +802,7 @@ D. Census
 
 Answer: C
 
-Population data are gathered in several ways. A census counts every person in the country at one time. A sample survey questions only a selected part of the population, chosen so that it represents the whole, which saves time and money. The phrase "a segment of the whole population" points to this.
-
-Vital registration records births, deaths and marriages continuously as they happen, and divorce records are one kind of such events.
+A sample survey collects detailed demographic and socioeconomic data from a representative subset (segment) of a population to make inferences about the entire population, whereas a census enumerates every person in the country.
 
 ## Q6
 
@@ -935,11 +849,7 @@ D. The region has higher number of female population than male.
 
 Answer: C
 
-Population structure describes how a population divides by age and sex. Each statement can be tested against the table.
-
-The old population is 19% and the child population 16%, so the region has more elderly people than children. Typical developing countries have the opposite, with 40% or more children and only about 3% to 5% old people, so this region has a much higher percentage of old people than they do. That makes C correct and A wrong.
-
-The economically active (working-age) group is $100 - 19 - 16 = 65\%$. That is higher than in Sub-Saharan Africa, where children make up a large share, so B is wrong. The number of females is $37{,}742{,}154 - 19{,}570{,}000 = 18{,}172{,}154$, which is less than the 19,570,000 males, so D is wrong.
+In the table, the old-age population accounts for $19\%$ while the child population accounts for $16\%$ (leaving $65\%$ in the working-age group), and males ($19{,}570{,}000$) outnumber females ($18{,}172{,}154$). Developing countries typically have less than $5\%$ old-age population, so this region has a much higher percentage of old population than developing countries.
 
 ## Q8
 
@@ -955,15 +865,7 @@ D. 25/1000
 
 Answer: B
 
-The crude birth rate is the number of live births in a year for every 1,000 people of the total population:
-
-$$\text{CBR} = \frac{\text{live births}}{\text{total population}} \times 1000$$
-
-Substituting the table values:
-
-$$\text{CBR} = \frac{380{,}139}{37{,}742{,}154} \times 1000 \approx 10.07$$
-
-The rate is about 10 births per 1,000 people, which is option B. It is called crude because it uses the whole population and not only the women who can give birth.
+$$\text{CBR} = \frac{\text{Live births}}{\text{Total population}} \times 1000 = \frac{380{,}139}{37{,}742{,}154} \times 1000 \approx 10.07 \approx 10/1000$$
 
 ## Q9
 
@@ -979,15 +881,11 @@ D. 1.14%
 
 Answer: D
 
-A population grows or shrinks through natural increase (births minus deaths) and through net migration. The growth rate is their sum, and rates per 1,000 are turned into percentages by dividing by 10. So we need the crude death rate as well as the birth rate from the previous question:
+$$\text{CDR} = \frac{323{,}220}{37{,}742{,}154} \times 1000 \approx 8.56/1000$$
 
-$$\text{CDR} = \frac{323{,}220}{37{,}742{,}154} \times 1000 \approx 8.56$$
+$$\text{RNI} = \text{CBR} - \text{CDR} = 10 - 8.56 = 1.44/1000 = 0.144\%$$
 
-The natural increase is the birth rate minus the death rate, $10 - 8.56 = 1.44$ per 1,000, which is $0.144\%$. The net migration rate of 10 per 1,000 is $1.0\%$. Adding them:
-
-$$0.144\% + 1.0\% \approx 1.14\%$$
-
-That is option D. Using the unrounded birth rate of 10.07 gives 1.15%, and the other options are far from either figure.
+$$\text{PGR} = \text{RNI} + \text{NMR} = \frac{1.44 + 10}{10}\% = 1.144\% \approx 1.14\%$$
 
 ## Q10
 
@@ -1003,8 +901,4 @@ D. 3/1000
 
 Answer: A
 
-The table lists the "reproductive women population", which is the group exposed to the risk, so the rate is the number of mothers who died divided by the number of women of reproductive age, per 1,000:
-
-$$\text{rate} = \frac{9{,}619}{9{,}061{,}821} \times 1000 \approx 1.06$$
-
-That is about 1 death for every 1,000 women of reproductive age, option A. Rates of this kind are usually quoted against live births, but the data supplied here, and the options, only fit the calculation above.
+$$\text{Maternal mortality rate} = \frac{\text{Death of mothers}}{\text{Reproductive women population}} \times 1000 = \frac{9{,}619}{9{,}061{,}821} \times 1000 \approx 1.06 \approx 1/1000$$
